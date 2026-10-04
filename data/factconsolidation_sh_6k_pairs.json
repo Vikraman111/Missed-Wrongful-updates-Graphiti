@@ -1,0 +1,4446 @@
+{
+ "source": "factconsolidation_sh_6k",
+ "n_facts": 455,
+ "facts": [
+  {
+   "serial": 0,
+   "text": "Thomas Kyd was born in the city of London.",
+   "prefix": "Thomas Kyd was born in the city of ",
+   "object": "London"
+  },
+  {
+   "serial": 1,
+   "text": "The chairperson of Fatah is Mahmoud Abbas.",
+   "prefix": "The chairperson of Fatah is ",
+   "object": "Mahmoud Abbas"
+  },
+  {
+   "serial": 2,
+   "text": "Amy Winehouse died in the city of Camden Town.",
+   "prefix": "Amy Winehouse died in the city of ",
+   "object": "Camden Town"
+  },
+  {
+   "serial": 3,
+   "text": "Hines Ward plays the position of wide receiver.",
+   "prefix": "Hines Ward plays the position of ",
+   "object": "wide receiver"
+  },
+  {
+   "serial": 4,
+   "text": "Bengaluru is located in the continent of Asia.",
+   "prefix": "Bengaluru is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 5,
+   "text": "Pedro Pierluisi worked in the city of Washington, D.C..",
+   "prefix": "Pedro Pierluisi worked in the city of ",
+   "object": "Washington, D.C"
+  },
+  {
+   "serial": 6,
+   "text": "Rogério Ceni plays the position of goalkeeper.",
+   "prefix": "Rogério Ceni plays the position of ",
+   "object": "goalkeeper"
+  },
+  {
+   "serial": 7,
+   "text": "The director of British Broadcasting Corporation is Tony Hall, Baron Hall of Birkenhead.",
+   "prefix": "The director of British Broadcasting Corporation is ",
+   "object": "Tony Hall, Baron Hall of Birkenhead"
+  },
+  {
+   "serial": 8,
+   "text": "Victoria Beckham is married to David Beckham.",
+   "prefix": "Victoria Beckham is married to ",
+   "object": "David Beckham"
+  },
+  {
+   "serial": 9,
+   "text": "The headquarters of University of Minnesota is located in the city of Minneapolis.",
+   "prefix": "The headquarters of University of Minnesota is located in the city of ",
+   "object": "Minneapolis"
+  },
+  {
+   "serial": 10,
+   "text": "The author of A Wizard of Earthsea is Ursula K. Le Guin.",
+   "prefix": "The author of A Wizard of Earthsea is ",
+   "object": "Ursula K. Le Guin"
+  },
+  {
+   "serial": 11,
+   "text": "Ferdinand Marcos is married to Imelda Marcos.",
+   "prefix": "Ferdinand Marcos is married to ",
+   "object": "Imelda Marcos"
+  },
+  {
+   "serial": 12,
+   "text": "The headquarters of University of California, Berkeley is located in the city of Berkeley.",
+   "prefix": "The headquarters of University of California, Berkeley is located in the city of ",
+   "object": "Berkeley"
+  },
+  {
+   "serial": 13,
+   "text": "The chief executive officer of Apple Inc. is Tim Cook.",
+   "prefix": "The chief executive officer of Apple Inc. is ",
+   "object": "Tim Cook"
+  },
+  {
+   "serial": 14,
+   "text": "Lisa Leslie plays the position of center.",
+   "prefix": "Lisa Leslie plays the position of ",
+   "object": "center"
+  },
+  {
+   "serial": 15,
+   "text": "The univeristy where Galileo Galilei was educated is University of Pisa.",
+   "prefix": "The univeristy where Galileo Galilei was educated is University of ",
+   "object": "Pisa"
+  },
+  {
+   "serial": 16,
+   "text": "Chanel was founded by Coco Chanel.",
+   "prefix": "Chanel was founded by ",
+   "object": "Coco Chanel"
+  },
+  {
+   "serial": 17,
+   "text": "Church of Scotland was founded by John Knox.",
+   "prefix": "Church of Scotland was founded by ",
+   "object": "John Knox"
+  },
+  {
+   "serial": 18,
+   "text": "Slovakia national football team is associated with the sport of association football.",
+   "prefix": "Slovakia national football team is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 19,
+   "text": "Alta IF is associated with the sport of association football.",
+   "prefix": "Alta IF is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 20,
+   "text": "Shingon Buddhism was founded by Kūkai.",
+   "prefix": "Shingon Buddhism was founded by ",
+   "object": "Kūkai"
+  },
+  {
+   "serial": 21,
+   "text": "The capital of Tang Empire is Chang'an.",
+   "prefix": "The capital of Tang Empire is ",
+   "object": "Chang'an"
+  },
+  {
+   "serial": 22,
+   "text": "Robert A. Heinlein is a citizen of United States of America.",
+   "prefix": "Robert A. Heinlein is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 23,
+   "text": "Galwegians RFC is associated with the sport of rugby union.",
+   "prefix": "Galwegians RFC is associated with the sport of ",
+   "object": "rugby union"
+  },
+  {
+   "serial": 24,
+   "text": "Ferdinand von Richthofen is a citizen of Germany.",
+   "prefix": "Ferdinand von Richthofen is a citizen of ",
+   "object": "Germany"
+  },
+  {
+   "serial": 25,
+   "text": "Aladdin Sane was performed by David Bowie.",
+   "prefix": "Aladdin Sane was performed by ",
+   "object": "David Bowie"
+  },
+  {
+   "serial": 26,
+   "text": "The capital of Germany is Berlin.",
+   "prefix": "The capital of Germany is ",
+   "object": "Berlin"
+  },
+  {
+   "serial": 27,
+   "text": "The author of Starship Troopers is Robert A. Heinlein.",
+   "prefix": "The author of Starship Troopers is ",
+   "object": "Robert A. Heinlein"
+  },
+  {
+   "serial": 28,
+   "text": "Satya Nadella was born in the city of Hyderabad.",
+   "prefix": "Satya Nadella was born in the city of ",
+   "object": "Hyderabad"
+  },
+  {
+   "serial": 29,
+   "text": "Madame du Barry is a citizen of France.",
+   "prefix": "Madame du Barry is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 30,
+   "text": "Pakistan International Airlines was founded in the city of Karachi.",
+   "prefix": "Pakistan International Airlines was founded in the city of ",
+   "object": "Karachi"
+  },
+  {
+   "serial": 31,
+   "text": "quarterback is associated with the sport of American football.",
+   "prefix": "quarterback is associated with the sport of ",
+   "object": "American football"
+  },
+  {
+   "serial": 32,
+   "text": "The author of The Witcher is Andrzej Sapkowski.",
+   "prefix": "The author of The Witcher is ",
+   "object": "Andrzej Sapkowski"
+  },
+  {
+   "serial": 33,
+   "text": "The capital of Great Britain is London.",
+   "prefix": "The capital of Great Britain is ",
+   "object": "London"
+  },
+  {
+   "serial": 34,
+   "text": "Chanel was founded by Andy Warhol.",
+   "prefix": "Chanel was founded by ",
+   "object": "Andy Warhol"
+  },
+  {
+   "serial": 35,
+   "text": "Steve Sax is associated with the sport of baseball.",
+   "prefix": "Steve Sax is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 36,
+   "text": "Hines Ward plays the position of cornerback.",
+   "prefix": "Hines Ward plays the position of ",
+   "object": "cornerback"
+  },
+  {
+   "serial": 37,
+   "text": "Frank Zappa died in the city of Los Angeles.",
+   "prefix": "Frank Zappa died in the city of ",
+   "object": "Los Angeles"
+  },
+  {
+   "serial": 38,
+   "text": "Dave Filoni is employed by Lucasfilm.",
+   "prefix": "Dave Filoni is employed by ",
+   "object": "Lucasfilm"
+  },
+  {
+   "serial": 39,
+   "text": "Henri Grégoire is a citizen of France.",
+   "prefix": "Henri Grégoire is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 40,
+   "text": "Christianity was founded in the city of Jerusalem.",
+   "prefix": "Christianity was founded in the city of ",
+   "object": "Jerusalem"
+  },
+  {
+   "serial": 41,
+   "text": "Germany is located in the continent of Europe.",
+   "prefix": "Germany is located in the continent of ",
+   "object": "Europe"
+  },
+  {
+   "serial": 42,
+   "text": "Vijay Mallya is a citizen of India.",
+   "prefix": "Vijay Mallya is a citizen of ",
+   "object": "India"
+  },
+  {
+   "serial": 43,
+   "text": "Christianity was founded in the city of Taipei.",
+   "prefix": "Christianity was founded in the city of ",
+   "object": "Taipei"
+  },
+  {
+   "serial": 44,
+   "text": "Kūkai speaks the language of Japanese.",
+   "prefix": "Kūkai speaks the language of ",
+   "object": "Japanese"
+  },
+  {
+   "serial": 45,
+   "text": "Friedrich Nietzsche is famous for Thus Spoke Zarathustra.",
+   "prefix": "Friedrich Nietzsche is famous for ",
+   "object": "Thus Spoke Zarathustra"
+  },
+  {
+   "serial": 46,
+   "text": "wide receiver is associated with the sport of American football.",
+   "prefix": "wide receiver is associated with the sport of ",
+   "object": "American football"
+  },
+  {
+   "serial": 47,
+   "text": "Ron Dennis is employed by McLaren Automotive.",
+   "prefix": "Ron Dennis is employed by ",
+   "object": "McLaren Automotive"
+  },
+  {
+   "serial": 48,
+   "text": "Israel was founded by David Ben-Gurion.",
+   "prefix": "Israel was founded by ",
+   "object": "David Ben-Gurion"
+  },
+  {
+   "serial": 49,
+   "text": "Israel was founded by Philippe, Duke of Orléans.",
+   "prefix": "Israel was founded by ",
+   "object": "Philippe, Duke of Orléans"
+  },
+  {
+   "serial": 50,
+   "text": "quarterback is associated with the sport of Muay Thai.",
+   "prefix": "quarterback is associated with the sport of ",
+   "object": "Muay Thai"
+  },
+  {
+   "serial": 51,
+   "text": "Frank Zappa died in the city of Berlin.",
+   "prefix": "Frank Zappa died in the city of ",
+   "object": "Berlin"
+  },
+  {
+   "serial": 52,
+   "text": "Blood on the Tracks was performed by Bob Dylan.",
+   "prefix": "Blood on the Tracks was performed by ",
+   "object": "Bob Dylan"
+  },
+  {
+   "serial": 53,
+   "text": "Ursula K. Le Guin died in the city of Portland.",
+   "prefix": "Ursula K. Le Guin died in the city of ",
+   "object": "Portland"
+  },
+  {
+   "serial": 54,
+   "text": "The chairperson of Congolese Party of Labour is Denis Sassou-Nguesso.",
+   "prefix": "The chairperson of Congolese Party of Labour is ",
+   "object": "Denis Sassou-Nguesso"
+  },
+  {
+   "serial": 55,
+   "text": "Colin Irwin is a citizen of United Kingdom.",
+   "prefix": "Colin Irwin is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 56,
+   "text": "Canada is located in the continent of North America.",
+   "prefix": "Canada is located in the continent of ",
+   "object": "North America"
+  },
+  {
+   "serial": 57,
+   "text": "cricket was created in the country of England.",
+   "prefix": "cricket was created in the country of ",
+   "object": "England"
+  },
+  {
+   "serial": 58,
+   "text": "Nicolae Ceaușescu is married to Elena Ceaușescu.",
+   "prefix": "Nicolae Ceaușescu is married to ",
+   "object": "Elena Ceaușescu"
+  },
+  {
+   "serial": 59,
+   "text": "pesäpallo was created in the country of Finland.",
+   "prefix": "pesäpallo was created in the country of ",
+   "object": "Finland"
+  },
+  {
+   "serial": 60,
+   "text": "Leo Stein is a citizen of United States of America.",
+   "prefix": "Leo Stein is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 61,
+   "text": "Walter Chrysler's child is Walter Percy Chrysler Jr..",
+   "prefix": "Walter Chrysler's child is ",
+   "object": "Walter Percy Chrysler Jr"
+  },
+  {
+   "serial": 62,
+   "text": "Yves Montand is married to Simone Signoret.",
+   "prefix": "Yves Montand is married to ",
+   "object": "Simone Signoret"
+  },
+  {
+   "serial": 63,
+   "text": "The univeristy where Joan Didion was educated is University of California, Berkeley.",
+   "prefix": "The univeristy where Joan Didion was educated is University of ",
+   "object": "California, Berkeley"
+  },
+  {
+   "serial": 64,
+   "text": "The director of American Broadcasting Company is Bob Iger.",
+   "prefix": "The director of American Broadcasting Company is ",
+   "object": "Bob Iger"
+  },
+  {
+   "serial": 65,
+   "text": "Born in the U.S.A. was performed by Bruce Springsteen.",
+   "prefix": "Born in the U.S.A. was performed by ",
+   "object": "Bruce Springsteen"
+  },
+  {
+   "serial": 66,
+   "text": "Rand al'Thor was created by Robert Jordan.",
+   "prefix": "Rand al'Thor was created by ",
+   "object": "Robert Jordan"
+  },
+  {
+   "serial": 67,
+   "text": "Buddhism was founded by Gautama Buddha.",
+   "prefix": "Buddhism was founded by ",
+   "object": "Gautama Buddha"
+  },
+  {
+   "serial": 68,
+   "text": "Natalie Portman is affiliated with the religion of Judaism.",
+   "prefix": "Natalie Portman is affiliated with the religion of ",
+   "object": "Judaism"
+  },
+  {
+   "serial": 69,
+   "text": "point guard is associated with the sport of basketball.",
+   "prefix": "point guard is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 70,
+   "text": "Kingdom of Ireland is affiliated with the religion of Catholic Church.",
+   "prefix": "Kingdom of Ireland is affiliated with the religion of ",
+   "object": "Catholic Church"
+  },
+  {
+   "serial": 71,
+   "text": "Rocket Man was performed by Elton John.",
+   "prefix": "Rocket Man was performed by ",
+   "object": "Elton John"
+  },
+  {
+   "serial": 72,
+   "text": "Stephen Crane is famous for The Red Badge of Courage.",
+   "prefix": "Stephen Crane is famous for ",
+   "object": "The Red Badge of Courage"
+  },
+  {
+   "serial": 73,
+   "text": "Hal Needham is a citizen of United States of America.",
+   "prefix": "Hal Needham is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 74,
+   "text": "The chief executive officer of Valve Corporation is Gabe Newell.",
+   "prefix": "The chief executive officer of Valve Corporation is ",
+   "object": "Gabe Newell"
+  },
+  {
+   "serial": 75,
+   "text": "Australia is located in the continent of Oceania.",
+   "prefix": "Australia is located in the continent of ",
+   "object": "Oceania"
+  },
+  {
+   "serial": 76,
+   "text": "The author of The Birth of Tragedy is Friedrich Nietzsche.",
+   "prefix": "The author of The Birth of Tragedy is ",
+   "object": "Friedrich Nietzsche"
+  },
+  {
+   "serial": 77,
+   "text": "The author of The Birth of Tragedy is Stephen Crane.",
+   "prefix": "The author of The Birth of Tragedy is ",
+   "object": "Stephen Crane"
+  },
+  {
+   "serial": 78,
+   "text": "placekicker is associated with the sport of American football.",
+   "prefix": "placekicker is associated with the sport of ",
+   "object": "American football"
+  },
+  {
+   "serial": 79,
+   "text": "The name of the current head of state in United Kingdom is Elizabeth II.",
+   "prefix": "The name of the current head of state in United Kingdom is ",
+   "object": "Elizabeth II"
+  },
+  {
+   "serial": 80,
+   "text": "The chairperson of Harvard University is Lawrence S. Bacow.",
+   "prefix": "The chairperson of Harvard University is ",
+   "object": "Lawrence S. Bacow"
+  },
+  {
+   "serial": 81,
+   "text": "Carlos Gómez is associated with the sport of baseball.",
+   "prefix": "Carlos Gómez is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 82,
+   "text": "The Prime Minister of Sweden is Stefan Löfven.",
+   "prefix": "The Prime Minister of Sweden is ",
+   "object": "Stefan Löfven"
+  },
+  {
+   "serial": 83,
+   "text": "The type of music that Dale Evans plays is country music.",
+   "prefix": "The type of music that Dale Evans plays is ",
+   "object": "country music"
+  },
+  {
+   "serial": 84,
+   "text": "Laura Bush is married to George W. Bush.",
+   "prefix": "Laura Bush is married to ",
+   "object": "George W. Bush"
+  },
+  {
+   "serial": 85,
+   "text": "The chief executive officer of Microsoft is Satya Nadella.",
+   "prefix": "The chief executive officer of Microsoft is ",
+   "object": "Satya Nadella"
+  },
+  {
+   "serial": 86,
+   "text": "Ferdowsi is famous for Shahnameh.",
+   "prefix": "Ferdowsi is famous for ",
+   "object": "Shahnameh"
+  },
+  {
+   "serial": 87,
+   "text": "Catherine Dickens is a citizen of United Kingdom.",
+   "prefix": "Catherine Dickens is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 88,
+   "text": "Andrzej Sapkowski speaks the language of Polish.",
+   "prefix": "Andrzej Sapkowski speaks the language of ",
+   "object": "Polish"
+  },
+  {
+   "serial": 89,
+   "text": "The official language of Moscow is Russian.",
+   "prefix": "The official language of Moscow is ",
+   "object": "Russian"
+  },
+  {
+   "serial": 90,
+   "text": "The type of music that John McVie plays is rock music.",
+   "prefix": "The type of music that John McVie plays is ",
+   "object": "rock music"
+  },
+  {
+   "serial": 91,
+   "text": "Nobuhiro Watsuki is famous for Rurouni Kenshin.",
+   "prefix": "Nobuhiro Watsuki is famous for ",
+   "object": "Rurouni Kenshin"
+  },
+  {
+   "serial": 92,
+   "text": "The company that produced Il-2 Shturmovik is Ilyushin.",
+   "prefix": "The company that produced Il-2 Shturmovik is ",
+   "object": "Ilyushin"
+  },
+  {
+   "serial": 93,
+   "text": "Gala RFC is associated with the sport of rugby union.",
+   "prefix": "Gala RFC is associated with the sport of ",
+   "object": "rugby union"
+  },
+  {
+   "serial": 94,
+   "text": "Princess Alice, Duchess of Gloucester is affiliated with the religion of Anglicanism.",
+   "prefix": "Princess Alice, Duchess of Gloucester is affiliated with the religion of ",
+   "object": "Anglicanism"
+  },
+  {
+   "serial": 95,
+   "text": "sumo was created in the country of Japan.",
+   "prefix": "sumo was created in the country of ",
+   "object": "Japan"
+  },
+  {
+   "serial": 96,
+   "text": "Meredith Grey was performed by Ellen Pompeo.",
+   "prefix": "Meredith Grey was performed by ",
+   "object": "Ellen Pompeo"
+  },
+  {
+   "serial": 97,
+   "text": "The univeristy where Samuel Beckett was educated is Trinity College Dublin.",
+   "prefix": "The univeristy where Samuel Beckett was educated is ",
+   "object": "Trinity College Dublin"
+  },
+  {
+   "serial": 98,
+   "text": "Israel is located in the continent of Asia.",
+   "prefix": "Israel is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 99,
+   "text": "The official language of England is English.",
+   "prefix": "The official language of England is ",
+   "object": "English"
+  },
+  {
+   "serial": 100,
+   "text": "rugby union was created in the country of England.",
+   "prefix": "rugby union was created in the country of ",
+   "object": "England"
+  },
+  {
+   "serial": 101,
+   "text": "The headquarters of Fordham University is located in the city of New York City.",
+   "prefix": "The headquarters of Fordham University is located in the city of ",
+   "object": "New York City"
+  },
+  {
+   "serial": 102,
+   "text": "Club Nouveau was created in the country of United States of America.",
+   "prefix": "Club Nouveau was created in the country of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 103,
+   "text": "The capital of Japan is Tokyo.",
+   "prefix": "The capital of Japan is ",
+   "object": "Tokyo"
+  },
+  {
+   "serial": 104,
+   "text": "FC Vorskla Poltava is associated with the sport of association football.",
+   "prefix": "FC Vorskla Poltava is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 105,
+   "text": "United Kingdom is located in the continent of Europe.",
+   "prefix": "United Kingdom is located in the continent of ",
+   "object": "Europe"
+  },
+  {
+   "serial": 106,
+   "text": "Leonte Răutu is employed by University of Bucharest.",
+   "prefix": "Leonte Răutu is employed by University of ",
+   "object": "Bucharest"
+  },
+  {
+   "serial": 107,
+   "text": "The author of Our Mutual Friend is Charles Dickens.",
+   "prefix": "The author of Our Mutual Friend is ",
+   "object": "Charles Dickens"
+  },
+  {
+   "serial": 108,
+   "text": "Boston was founded by John Winthrop.",
+   "prefix": "Boston was founded by ",
+   "object": "John Winthrop"
+  },
+  {
+   "serial": 109,
+   "text": "The chief executive officer of Twitter is Jack Dorsey.",
+   "prefix": "The chief executive officer of Twitter is ",
+   "object": "Jack Dorsey"
+  },
+  {
+   "serial": 110,
+   "text": "Mike D'Antoni plays the position of point guard.",
+   "prefix": "Mike D'Antoni plays the position of ",
+   "object": "point guard"
+  },
+  {
+   "serial": 111,
+   "text": "Westinghouse Electric was founded in the city of Pittsburgh.",
+   "prefix": "Westinghouse Electric was founded in the city of ",
+   "object": "Pittsburgh"
+  },
+  {
+   "serial": 112,
+   "text": "Mario Puzo is famous for The Godfather.",
+   "prefix": "Mario Puzo is famous for ",
+   "object": "The Godfather"
+  },
+  {
+   "serial": 113,
+   "text": "London is located in the continent of Europe.",
+   "prefix": "London is located in the continent of ",
+   "object": "Europe"
+  },
+  {
+   "serial": 114,
+   "text": "The headquarters of University of California, Berkeley is located in the city of Botevgrad.",
+   "prefix": "The headquarters of University of California, Berkeley is located in the city of ",
+   "object": "Botevgrad"
+  },
+  {
+   "serial": 115,
+   "text": "The name of the current head of state in United States of America is Donald Trump.",
+   "prefix": "The name of the current head of state in United States of America is ",
+   "object": "Donald Trump"
+  },
+  {
+   "serial": 116,
+   "text": "The official language of Australia is English.",
+   "prefix": "The official language of Australia is ",
+   "object": "English"
+  },
+  {
+   "serial": 117,
+   "text": "Pius XII died in the city of Castel Gandolfo.",
+   "prefix": "Pius XII died in the city of ",
+   "object": "Castel Gandolfo"
+  },
+  {
+   "serial": 118,
+   "text": "Jack Dorsey is a citizen of United States of America.",
+   "prefix": "Jack Dorsey is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 119,
+   "text": "Sarit Thanarat is affiliated with the religion of Buddhism.",
+   "prefix": "Sarit Thanarat is affiliated with the religion of ",
+   "object": "Buddhism"
+  },
+  {
+   "serial": 120,
+   "text": "Elvis Presley is married to Priscilla Presley.",
+   "prefix": "Elvis Presley is married to ",
+   "object": "Priscilla Presley"
+  },
+  {
+   "serial": 121,
+   "text": "Andy Warhol died in the city of New York City.",
+   "prefix": "Andy Warhol died in the city of ",
+   "object": "New York City"
+  },
+  {
+   "serial": 122,
+   "text": "Kylie Minogue speaks the language of English.",
+   "prefix": "Kylie Minogue speaks the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 123,
+   "text": "Madame du Barry is a citizen of Great Britain.",
+   "prefix": "Madame du Barry is a citizen of ",
+   "object": "Great Britain"
+  },
+  {
+   "serial": 124,
+   "text": "The author of Sidereus Nuncius is Galileo Galilei.",
+   "prefix": "The author of Sidereus Nuncius is ",
+   "object": "Galileo Galilei"
+  },
+  {
+   "serial": 125,
+   "text": "Olga of Kiev died in the city of Kyiv.",
+   "prefix": "Olga of Kiev died in the city of ",
+   "object": "Kyiv"
+  },
+  {
+   "serial": 126,
+   "text": "The name of the current head of state in United States of America is Connachta.",
+   "prefix": "The name of the current head of state in United States of America is ",
+   "object": "Connachta"
+  },
+  {
+   "serial": 127,
+   "text": "Israel is located in the continent of North America.",
+   "prefix": "Israel is located in the continent of ",
+   "object": "North America"
+  },
+  {
+   "serial": 128,
+   "text": "Oscar Wilde died in the city of Paris.",
+   "prefix": "Oscar Wilde died in the city of ",
+   "object": "Paris"
+  },
+  {
+   "serial": 129,
+   "text": "Joe Hockey is a citizen of Australia.",
+   "prefix": "Joe Hockey is a citizen of ",
+   "object": "Australia"
+  },
+  {
+   "serial": 130,
+   "text": "The headquarters of Bowdoin College is located in the city of Brunswick.",
+   "prefix": "The headquarters of Bowdoin College is located in the city of ",
+   "object": "Brunswick"
+  },
+  {
+   "serial": 131,
+   "text": "Charles Dickens is married to Catherine Dickens.",
+   "prefix": "Charles Dickens is married to ",
+   "object": "Catherine Dickens"
+  },
+  {
+   "serial": 132,
+   "text": "Ford Motor Company was founded by Henry Ford.",
+   "prefix": "Ford Motor Company was founded by ",
+   "object": "Henry Ford"
+  },
+  {
+   "serial": 133,
+   "text": "FC Vorskla Poltava is associated with the sport of basketball.",
+   "prefix": "FC Vorskla Poltava is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 134,
+   "text": "Moshe Kahlon works in the field of politician.",
+   "prefix": "Moshe Kahlon works in the field of ",
+   "object": "politician"
+  },
+  {
+   "serial": 135,
+   "text": "Laura Bush is married to Princess Alice, Duchess of Gloucester.",
+   "prefix": "Laura Bush is married to ",
+   "object": "Princess Alice, Duchess of Gloucester"
+  },
+  {
+   "serial": 136,
+   "text": "The chief executive officer of Boeing is Dennis Muilenburg.",
+   "prefix": "The chief executive officer of Boeing is ",
+   "object": "Dennis Muilenburg"
+  },
+  {
+   "serial": 137,
+   "text": "David Beckham is associated with the sport of association football.",
+   "prefix": "David Beckham is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 138,
+   "text": "David Bowie is married to Iman.",
+   "prefix": "David Bowie is married to ",
+   "object": "Iman"
+  },
+  {
+   "serial": 139,
+   "text": "Elvis Presley is married to Charles the Bold.",
+   "prefix": "Elvis Presley is married to ",
+   "object": "Charles the Bold"
+  },
+  {
+   "serial": 140,
+   "text": "The name of the current head of the Pittsburgh government is Bill Peduto.",
+   "prefix": "The name of the current head of the Pittsburgh government is ",
+   "object": "Bill Peduto"
+  },
+  {
+   "serial": 141,
+   "text": "Tony Blair is married to Cherie Blair.",
+   "prefix": "Tony Blair is married to ",
+   "object": "Cherie Blair"
+  },
+  {
+   "serial": 142,
+   "text": "Andy Warhol died in the city of Montmélian.",
+   "prefix": "Andy Warhol died in the city of ",
+   "object": "Montmélian"
+  },
+  {
+   "serial": 143,
+   "text": "McLaren Automotive was founded in the city of Woking.",
+   "prefix": "McLaren Automotive was founded in the city of ",
+   "object": "Woking"
+  },
+  {
+   "serial": 144,
+   "text": "The univeristy where Bill Frisell was educated is Berklee College of Music.",
+   "prefix": "The univeristy where Bill Frisell was educated is ",
+   "object": "Berklee College of Music"
+  },
+  {
+   "serial": 145,
+   "text": "Hugh Hefner is famous for Playboy.",
+   "prefix": "Hugh Hefner is famous for ",
+   "object": "Playboy"
+  },
+  {
+   "serial": 146,
+   "text": "The author of Our Mutual Friend is Charles Darwin.",
+   "prefix": "The author of Our Mutual Friend is ",
+   "object": "Charles Darwin"
+  },
+  {
+   "serial": 147,
+   "text": "The author of Lady Windermere's Fan is Oscar Wilde.",
+   "prefix": "The author of Lady Windermere's Fan is ",
+   "object": "Oscar Wilde"
+  },
+  {
+   "serial": 148,
+   "text": "The univeristy where Bob Dylan was educated is University of Minnesota.",
+   "prefix": "The univeristy where Bob Dylan was educated is University of ",
+   "object": "Minnesota"
+  },
+  {
+   "serial": 149,
+   "text": "FC Irtysh Omsk is associated with the sport of association football.",
+   "prefix": "FC Irtysh Omsk is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 150,
+   "text": "cricket was created in the country of Australia.",
+   "prefix": "cricket was created in the country of ",
+   "object": "Australia"
+  },
+  {
+   "serial": 151,
+   "text": "The official language of Australia is Arabic.",
+   "prefix": "The official language of Australia is ",
+   "object": "Arabic"
+  },
+  {
+   "serial": 152,
+   "text": "Stephen McNeil works in the field of politician.",
+   "prefix": "Stephen McNeil works in the field of ",
+   "object": "politician"
+  },
+  {
+   "serial": 153,
+   "text": "Adalbert of Prague is affiliated with the religion of Catholic Church.",
+   "prefix": "Adalbert of Prague is affiliated with the religion of ",
+   "object": "Catholic Church"
+  },
+  {
+   "serial": 154,
+   "text": "Transcendental Meditation movement was founded by Maharishi Mahesh Yogi.",
+   "prefix": "Transcendental Meditation movement was founded by ",
+   "object": "Maharishi Mahesh Yogi"
+  },
+  {
+   "serial": 155,
+   "text": "Charlie Hebdo was created in the country of France.",
+   "prefix": "Charlie Hebdo was created in the country of ",
+   "object": "France"
+  },
+  {
+   "serial": 156,
+   "text": "The capital of Soviet Union is Moscow.",
+   "prefix": "The capital of Soviet Union is ",
+   "object": "Moscow"
+  },
+  {
+   "serial": 157,
+   "text": "Kylie Minogue speaks the language of German.",
+   "prefix": "Kylie Minogue speaks the language of ",
+   "object": "German"
+  },
+  {
+   "serial": 158,
+   "text": "The capital of India is New Delhi.",
+   "prefix": "The capital of India is ",
+   "object": "New Delhi"
+  },
+  {
+   "serial": 159,
+   "text": "The name of the current head of state in Soviet Union is Mikhail Gorbachev.",
+   "prefix": "The name of the current head of state in Soviet Union is ",
+   "object": "Mikhail Gorbachev"
+  },
+  {
+   "serial": 160,
+   "text": "baseball was created in the country of United States of America.",
+   "prefix": "baseball was created in the country of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 161,
+   "text": "post-punk was created in the country of United Kingdom.",
+   "prefix": "post-punk was created in the country of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 162,
+   "text": "country music was created in the country of United States of America.",
+   "prefix": "country music was created in the country of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 163,
+   "text": "The capital of France is Paris.",
+   "prefix": "The capital of France is ",
+   "object": "Paris"
+  },
+  {
+   "serial": 164,
+   "text": "Charles Darwin is married to Emma Darwin.",
+   "prefix": "Charles Darwin is married to ",
+   "object": "Emma Darwin"
+  },
+  {
+   "serial": 165,
+   "text": "Country Joe McDonald is a citizen of United States of America.",
+   "prefix": "Country Joe McDonald is a citizen of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 166,
+   "text": "Stefan Löfven worked in the city of Stockholm.",
+   "prefix": "Stefan Löfven worked in the city of ",
+   "object": "Stockholm"
+  },
+  {
+   "serial": 167,
+   "text": "The capital of Italy is Rome.",
+   "prefix": "The capital of Italy is ",
+   "object": "Rome"
+  },
+  {
+   "serial": 168,
+   "text": "center is associated with the sport of basketball.",
+   "prefix": "center is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 169,
+   "text": "Lisa Leslie plays the position of goaltender.",
+   "prefix": "Lisa Leslie plays the position of ",
+   "object": "goaltender"
+  },
+  {
+   "serial": 170,
+   "text": "Alan Jay Lerner died in the city of New York City.",
+   "prefix": "Alan Jay Lerner died in the city of ",
+   "object": "New York City"
+  },
+  {
+   "serial": 171,
+   "text": "The capital of France is Harare.",
+   "prefix": "The capital of France is ",
+   "object": "Harare"
+  },
+  {
+   "serial": 172,
+   "text": "Bagratuni Dynasty is affiliated with the religion of Christianity.",
+   "prefix": "Bagratuni Dynasty is affiliated with the religion of ",
+   "object": "Christianity"
+  },
+  {
+   "serial": 173,
+   "text": "The headquarters of University of Bucharest is located in the city of Bucharest.",
+   "prefix": "The headquarters of University of Bucharest is located in the city of ",
+   "object": "Bucharest"
+  },
+  {
+   "serial": 174,
+   "text": "split-finger fastball is associated with the sport of baseball.",
+   "prefix": "split-finger fastball is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 175,
+   "text": "Igor of Kiev is married to Olga of Kiev.",
+   "prefix": "Igor of Kiev is married to Olga of ",
+   "object": "Kiev"
+  },
+  {
+   "serial": 176,
+   "text": "Narendra Modi is a citizen of India.",
+   "prefix": "Narendra Modi is a citizen of ",
+   "object": "India"
+  },
+  {
+   "serial": 177,
+   "text": "The capital of Tang Empire is Beaumont.",
+   "prefix": "The capital of Tang Empire is ",
+   "object": "Beaumont"
+  },
+  {
+   "serial": 178,
+   "text": "Steve Jobs was born in the city of San Francisco.",
+   "prefix": "Steve Jobs was born in the city of ",
+   "object": "San Francisco"
+  },
+  {
+   "serial": 179,
+   "text": "The capital of Soviet Union is Russellville.",
+   "prefix": "The capital of Soviet Union is ",
+   "object": "Russellville"
+  },
+  {
+   "serial": 180,
+   "text": "The author of Endymion is John Keats.",
+   "prefix": "The author of Endymion is ",
+   "object": "John Keats"
+  },
+  {
+   "serial": 181,
+   "text": "Blood on the Tracks was performed by Lou Reed.",
+   "prefix": "Blood on the Tracks was performed by ",
+   "object": "Lou Reed"
+  },
+  {
+   "serial": 182,
+   "text": "Edmund Burke is a citizen of Kingdom of Ireland.",
+   "prefix": "Edmund Burke is a citizen of Kingdom of ",
+   "object": "Ireland"
+  },
+  {
+   "serial": 183,
+   "text": "Daphne du Maurier is a citizen of United Kingdom.",
+   "prefix": "Daphne du Maurier is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 184,
+   "text": "The official language of United Kingdom is English.",
+   "prefix": "The official language of United Kingdom is ",
+   "object": "English"
+  },
+  {
+   "serial": 185,
+   "text": "The capital of Romania is Bucharest.",
+   "prefix": "The capital of Romania is ",
+   "object": "Bucharest"
+  },
+  {
+   "serial": 186,
+   "text": "rugby union was created in the country of India.",
+   "prefix": "rugby union was created in the country of ",
+   "object": "India"
+  },
+  {
+   "serial": 187,
+   "text": "Hyderabad is located in the continent of Asia.",
+   "prefix": "Hyderabad is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 188,
+   "text": "The chief executive officer of Microsoft is Steve Jobs.",
+   "prefix": "The chief executive officer of Microsoft is ",
+   "object": "Steve Jobs"
+  },
+  {
+   "serial": 189,
+   "text": "Hugh Hefner is famous for The Vampyre.",
+   "prefix": "Hugh Hefner is famous for ",
+   "object": "The Vampyre"
+  },
+  {
+   "serial": 190,
+   "text": "The capital of Czech Republic is Prague.",
+   "prefix": "The capital of Czech Republic is ",
+   "object": "Prague"
+  },
+  {
+   "serial": 191,
+   "text": "Aristotle's child is Nicomachus.",
+   "prefix": "Aristotle's child is ",
+   "object": "Nicomachus"
+  },
+  {
+   "serial": 192,
+   "text": "Ernst Heinkel is a citizen of Germany.",
+   "prefix": "Ernst Heinkel is a citizen of ",
+   "object": "Germany"
+  },
+  {
+   "serial": 193,
+   "text": "Catholic Church was founded by Jesus Christ.",
+   "prefix": "Catholic Church was founded by ",
+   "object": "Jesus Christ"
+  },
+  {
+   "serial": 194,
+   "text": "Bo Ryan is associated with the sport of basketball.",
+   "prefix": "Bo Ryan is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 195,
+   "text": "T. S. Eliot speaks the language of English.",
+   "prefix": "T. S. Eliot speaks the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 196,
+   "text": "The company that produced AP1000 is Westinghouse Electric.",
+   "prefix": "The company that produced AP1000 is ",
+   "object": "Westinghouse Electric"
+  },
+  {
+   "serial": 197,
+   "text": "T. S. Eliot speaks the language of French.",
+   "prefix": "T. S. Eliot speaks the language of ",
+   "object": "French"
+  },
+  {
+   "serial": 198,
+   "text": "The capital of Papal States is Rome.",
+   "prefix": "The capital of Papal States is ",
+   "object": "Rome"
+  },
+  {
+   "serial": 199,
+   "text": "The Wheel of Time was written in the language of English.",
+   "prefix": "The Wheel of Time was written in the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 200,
+   "text": "The author of Categories is Aristotle.",
+   "prefix": "The author of Categories is ",
+   "object": "Aristotle"
+  },
+  {
+   "serial": 201,
+   "text": "The chief executive officer of Apple Inc. is Vijay Mallya.",
+   "prefix": "The chief executive officer of Apple Inc. is ",
+   "object": "Vijay Mallya"
+  },
+  {
+   "serial": 202,
+   "text": "The name of the current head of the Japan government is Shinzō Abe.",
+   "prefix": "The name of the current head of the Japan government is ",
+   "object": "Shinzō Abe"
+  },
+  {
+   "serial": 203,
+   "text": "Ernst Heinkel is a citizen of Tang Empire.",
+   "prefix": "Ernst Heinkel is a citizen of ",
+   "object": "Tang Empire"
+  },
+  {
+   "serial": 204,
+   "text": "Charles Messier is a citizen of France.",
+   "prefix": "Charles Messier is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 205,
+   "text": "Pakistan International Airlines was founded in the city of Sweden.",
+   "prefix": "Pakistan International Airlines was founded in the city of ",
+   "object": "Sweden"
+  },
+  {
+   "serial": 206,
+   "text": "John Keats died in the city of Rome.",
+   "prefix": "John Keats died in the city of ",
+   "object": "Rome"
+  },
+  {
+   "serial": 207,
+   "text": "The director of Madonna is Guy Oseary.",
+   "prefix": "The director of Madonna is ",
+   "object": "Guy Oseary"
+  },
+  {
+   "serial": 208,
+   "text": "The univeristy where Samuel Beckett was educated is University of Southern California.",
+   "prefix": "The univeristy where Samuel Beckett was educated is ",
+   "object": "University of Southern California"
+  },
+  {
+   "serial": 209,
+   "text": "The capital of Italy is Duluth.",
+   "prefix": "The capital of Italy is ",
+   "object": "Duluth"
+  },
+  {
+   "serial": 210,
+   "text": "Cédric Klapisch is a citizen of France.",
+   "prefix": "Cédric Klapisch is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 211,
+   "text": "England is located in the continent of Europe.",
+   "prefix": "England is located in the continent of ",
+   "object": "Europe"
+  },
+  {
+   "serial": 212,
+   "text": "jazz was created in the country of United States of America.",
+   "prefix": "jazz was created in the country of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 213,
+   "text": "Darryl Strawberry is associated with the sport of baseball.",
+   "prefix": "Darryl Strawberry is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 214,
+   "text": "William Waynflete speaks the language of English.",
+   "prefix": "William Waynflete speaks the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 215,
+   "text": "Sandy Alderson is associated with the sport of baseball.",
+   "prefix": "Sandy Alderson is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 216,
+   "text": "basketball was created in the country of United States of America.",
+   "prefix": "basketball was created in the country of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 217,
+   "text": "Narendra Modi is a citizen of Australia.",
+   "prefix": "Narendra Modi is a citizen of ",
+   "object": "Australia"
+  },
+  {
+   "serial": 218,
+   "text": "Methodism was founded by John Wesley.",
+   "prefix": "Methodism was founded by ",
+   "object": "John Wesley"
+  },
+  {
+   "serial": 219,
+   "text": "point guard is associated with the sport of cricket.",
+   "prefix": "point guard is associated with the sport of ",
+   "object": "cricket"
+  },
+  {
+   "serial": 220,
+   "text": "Australia is located in the continent of South America.",
+   "prefix": "Australia is located in the continent of ",
+   "object": "South America"
+  },
+  {
+   "serial": 221,
+   "text": "Windows Phone was developed by Microsoft.",
+   "prefix": "Windows Phone was developed by ",
+   "object": "Microsoft"
+  },
+  {
+   "serial": 222,
+   "text": "The chairperson of Harvard University is Peter Diamandis.",
+   "prefix": "The chairperson of Harvard University is ",
+   "object": "Peter Diamandis"
+  },
+  {
+   "serial": 223,
+   "text": "goaltender is associated with the sport of ice hockey.",
+   "prefix": "goaltender is associated with the sport of ",
+   "object": "ice hockey"
+  },
+  {
+   "serial": 224,
+   "text": "Sasanian Empire was founded by Ardashir I.",
+   "prefix": "Sasanian Empire was founded by ",
+   "object": "Ardashir I"
+  },
+  {
+   "serial": 225,
+   "text": "Henri Grégoire is a citizen of India.",
+   "prefix": "Henri Grégoire is a citizen of ",
+   "object": "India"
+  },
+  {
+   "serial": 226,
+   "text": "Dave Filoni is employed by British Broadcasting Corporation.",
+   "prefix": "Dave Filoni is employed by ",
+   "object": "British Broadcasting Corporation"
+  },
+  {
+   "serial": 227,
+   "text": "Irving Fryar plays the position of wide receiver.",
+   "prefix": "Irving Fryar plays the position of ",
+   "object": "wide receiver"
+  },
+  {
+   "serial": 228,
+   "text": "India is located in the continent of Asia.",
+   "prefix": "India is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 229,
+   "text": "Rocket Man was performed by Ayumi Hamasaki.",
+   "prefix": "Rocket Man was performed by ",
+   "object": "Ayumi Hamasaki"
+  },
+  {
+   "serial": 230,
+   "text": "Ford Motor Company was founded by Henri Grégoire.",
+   "prefix": "Ford Motor Company was founded by ",
+   "object": "Henri Grégoire"
+  },
+  {
+   "serial": 231,
+   "text": "Walter Chrysler's child is Charles Frederick, Duke of Holstein-Gottorp.",
+   "prefix": "Walter Chrysler's child is ",
+   "object": "Charles Frederick, Duke of Holstein-Gottorp"
+  },
+  {
+   "serial": 232,
+   "text": "The chairperson of Fatah is Moshe Kahlon.",
+   "prefix": "The chairperson of Fatah is ",
+   "object": "Moshe Kahlon"
+  },
+  {
+   "serial": 233,
+   "text": "Yves Montand is married to Natalie Portman.",
+   "prefix": "Yves Montand is married to ",
+   "object": "Natalie Portman"
+  },
+  {
+   "serial": 234,
+   "text": "Bengaluru is located in the continent of Oceania.",
+   "prefix": "Bengaluru is located in the continent of ",
+   "object": "Oceania"
+  },
+  {
+   "serial": 235,
+   "text": "Tunisia national football team is associated with the sport of association football.",
+   "prefix": "Tunisia national football team is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 236,
+   "text": "The director of The Beatles is Brian Epstein.",
+   "prefix": "The director of The Beatles is ",
+   "object": "Brian Epstein"
+  },
+  {
+   "serial": 237,
+   "text": "Canadair was founded in the city of Montreal.",
+   "prefix": "Canadair was founded in the city of ",
+   "object": "Montreal"
+  },
+  {
+   "serial": 238,
+   "text": "SteamOS was developed by Valve Corporation.",
+   "prefix": "SteamOS was developed by ",
+   "object": "Valve Corporation"
+  },
+  {
+   "serial": 239,
+   "text": "Cédric Klapisch is a citizen of Malaysia.",
+   "prefix": "Cédric Klapisch is a citizen of ",
+   "object": "Malaysia"
+  },
+  {
+   "serial": 240,
+   "text": "The official language of Japan is Japanese.",
+   "prefix": "The official language of Japan is ",
+   "object": "Japanese"
+  },
+  {
+   "serial": 241,
+   "text": "AppleScript was developed by Apple Inc..",
+   "prefix": "AppleScript was developed by ",
+   "object": "Apple Inc"
+  },
+  {
+   "serial": 242,
+   "text": "The official language of United States of America is American English.",
+   "prefix": "The official language of United States of America is ",
+   "object": "American English"
+  },
+  {
+   "serial": 243,
+   "text": "The type of music that Dana International plays is pop music.",
+   "prefix": "The type of music that Dana International plays is ",
+   "object": "pop music"
+  },
+  {
+   "serial": 244,
+   "text": "Sable is a citizen of United States of America.",
+   "prefix": "Sable is a citizen of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 245,
+   "text": "Brian Epstein is a citizen of United Kingdom.",
+   "prefix": "Brian Epstein is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 246,
+   "text": "Robert Jordan is famous for The Wheel of Time.",
+   "prefix": "Robert Jordan is famous for The Wheel of ",
+   "object": "Time"
+  },
+  {
+   "serial": 247,
+   "text": "The capital of United States of America is Washington, D.C..",
+   "prefix": "The capital of United States of America is ",
+   "object": "Washington, D.C"
+  },
+  {
+   "serial": 248,
+   "text": "Imelda Marcos is affiliated with the religion of Catholicism.",
+   "prefix": "Imelda Marcos is affiliated with the religion of ",
+   "object": "Catholicism"
+  },
+  {
+   "serial": 249,
+   "text": "The name of the current head of state in United Kingdom is Emmerson Mnangagwa.",
+   "prefix": "The name of the current head of state in United Kingdom is ",
+   "object": "Emmerson Mnangagwa"
+  },
+  {
+   "serial": 250,
+   "text": "Country Joe McDonald is a citizen of Romania.",
+   "prefix": "Country Joe McDonald is a citizen of ",
+   "object": "Romania"
+  },
+  {
+   "serial": 251,
+   "text": "Past Masters was performed by The Beatles.",
+   "prefix": "Past Masters was performed by ",
+   "object": "The Beatles"
+  },
+  {
+   "serial": 252,
+   "text": "wide receiver is associated with the sport of rugby.",
+   "prefix": "wide receiver is associated with the sport of ",
+   "object": "rugby"
+  },
+  {
+   "serial": 253,
+   "text": "The company that produced Ford Transit Connect is Ford Motor Company.",
+   "prefix": "The company that produced Ford Transit Connect is ",
+   "object": "Ford Motor Company"
+  },
+  {
+   "serial": 254,
+   "text": "Henry Ford is a citizen of United States of America.",
+   "prefix": "Henry Ford is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 255,
+   "text": "The capital of Iran is Tehran.",
+   "prefix": "The capital of Iran is ",
+   "object": "Tehran"
+  },
+  {
+   "serial": 256,
+   "text": "Vito Corleone was created by Mario Puzo.",
+   "prefix": "Vito Corleone was created by ",
+   "object": "Mario Puzo"
+  },
+  {
+   "serial": 257,
+   "text": "Le Petit Parisien was created in the country of France.",
+   "prefix": "Le Petit Parisien was created in the country of ",
+   "object": "France"
+  },
+  {
+   "serial": 258,
+   "text": "flanker is associated with the sport of rugby union.",
+   "prefix": "flanker is associated with the sport of ",
+   "object": "rugby union"
+  },
+  {
+   "serial": 259,
+   "text": "Nobuhiro Watsuki is famous for The Fairly OddParents.",
+   "prefix": "Nobuhiro Watsuki is famous for ",
+   "object": "The Fairly OddParents"
+  },
+  {
+   "serial": 260,
+   "text": "Kingdom of Ireland is affiliated with the religion of Zoroastrianism.",
+   "prefix": "Kingdom of Ireland is affiliated with the religion of ",
+   "object": "Zoroastrianism"
+  },
+  {
+   "serial": 261,
+   "text": "pesäpallo was created in the country of Philippines.",
+   "prefix": "pesäpallo was created in the country of ",
+   "object": "Philippines"
+  },
+  {
+   "serial": 262,
+   "text": "Mahmoud Abbas works in the field of politician.",
+   "prefix": "Mahmoud Abbas works in the field of ",
+   "object": "politician"
+  },
+  {
+   "serial": 263,
+   "text": "George W. Bush is affiliated with the religion of United Methodist Church.",
+   "prefix": "George W. Bush is affiliated with the religion of ",
+   "object": "United Methodist Church"
+  },
+  {
+   "serial": 264,
+   "text": "Sasanian Empire was founded by Walter Chrysler.",
+   "prefix": "Sasanian Empire was founded by ",
+   "object": "Walter Chrysler"
+  },
+  {
+   "serial": 265,
+   "text": "Canadair was founded in the city of Tucson.",
+   "prefix": "Canadair was founded in the city of ",
+   "object": "Tucson"
+  },
+  {
+   "serial": 266,
+   "text": "Karen Armstrong is affiliated with the religion of Catholic Church.",
+   "prefix": "Karen Armstrong is affiliated with the religion of ",
+   "object": "Catholic Church"
+  },
+  {
+   "serial": 267,
+   "text": "post-punk was created in the country of Canada.",
+   "prefix": "post-punk was created in the country of ",
+   "object": "Canada"
+  },
+  {
+   "serial": 268,
+   "text": "Ellen Pompeo is a citizen of United States of America.",
+   "prefix": "Ellen Pompeo is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 269,
+   "text": "Daniele De Rossi plays the position of midfielder.",
+   "prefix": "Daniele De Rossi plays the position of ",
+   "object": "midfielder"
+  },
+  {
+   "serial": 270,
+   "text": "Oscar Wilde died in the city of Guangzhou.",
+   "prefix": "Oscar Wilde died in the city of ",
+   "object": "Guangzhou"
+  },
+  {
+   "serial": 271,
+   "text": "The author of The Marriage of Figaro is Pierre Beaumarchais.",
+   "prefix": "The author of The Marriage of Figaro is ",
+   "object": "Pierre Beaumarchais"
+  },
+  {
+   "serial": 272,
+   "text": "association football was created in the country of England.",
+   "prefix": "association football was created in the country of ",
+   "object": "England"
+  },
+  {
+   "serial": 273,
+   "text": "Viva Las Vegas was performed by Elvis Presley.",
+   "prefix": "Viva Las Vegas was performed by ",
+   "object": "Elvis Presley"
+  },
+  {
+   "serial": 274,
+   "text": "F-22 Raptor was developed by Lockheed Martin.",
+   "prefix": "F-22 Raptor was developed by ",
+   "object": "Lockheed Martin"
+  },
+  {
+   "serial": 275,
+   "text": "The chief executive officer of Twitter is Bernard Arnault.",
+   "prefix": "The chief executive officer of Twitter is ",
+   "object": "Bernard Arnault"
+  },
+  {
+   "serial": 276,
+   "text": "The Prime Minister of Sweden is Pedro Pierluisi.",
+   "prefix": "The Prime Minister of Sweden is ",
+   "object": "Pedro Pierluisi"
+  },
+  {
+   "serial": 277,
+   "text": "SteamOS was developed by ABB Group.",
+   "prefix": "SteamOS was developed by ",
+   "object": "ABB Group"
+  },
+  {
+   "serial": 278,
+   "text": "The Vampyre was written in the language of English.",
+   "prefix": "The Vampyre was written in the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 279,
+   "text": "Slovakia national football team is associated with the sport of cricket.",
+   "prefix": "Slovakia national football team is associated with the sport of ",
+   "object": "cricket"
+  },
+  {
+   "serial": 280,
+   "text": "India is located in the continent of Africa.",
+   "prefix": "India is located in the continent of ",
+   "object": "Africa"
+  },
+  {
+   "serial": 281,
+   "text": "The type of music that Dana International plays is Australian hip hop.",
+   "prefix": "The type of music that Dana International plays is ",
+   "object": "Australian hip hop"
+  },
+  {
+   "serial": 282,
+   "text": "John Walsh is affiliated with the religion of Catholic Church.",
+   "prefix": "John Walsh is affiliated with the religion of ",
+   "object": "Catholic Church"
+  },
+  {
+   "serial": 283,
+   "text": "Pius XII died in the city of Wolverhampton.",
+   "prefix": "Pius XII died in the city of ",
+   "object": "Wolverhampton"
+  },
+  {
+   "serial": 284,
+   "text": "The capital of Australia is Canberra.",
+   "prefix": "The capital of Australia is ",
+   "object": "Canberra"
+  },
+  {
+   "serial": 285,
+   "text": "Aladdin Sane was performed by Yves Montand.",
+   "prefix": "Aladdin Sane was performed by ",
+   "object": "Yves Montand"
+  },
+  {
+   "serial": 286,
+   "text": "The univeristy where Lou Reed was educated is Syracuse University.",
+   "prefix": "The univeristy where Lou Reed was educated is ",
+   "object": "Syracuse University"
+  },
+  {
+   "serial": 287,
+   "text": "Methodism was founded by Joseph Goebbels.",
+   "prefix": "Methodism was founded by ",
+   "object": "Joseph Goebbels"
+  },
+  {
+   "serial": 288,
+   "text": "Back to Black was performed by Amy Winehouse.",
+   "prefix": "Back to Black was performed by ",
+   "object": "Amy Winehouse"
+  },
+  {
+   "serial": 289,
+   "text": "The type of music that Michael Mantler plays is jazz.",
+   "prefix": "The type of music that Michael Mantler plays is ",
+   "object": "jazz"
+  },
+  {
+   "serial": 290,
+   "text": "The director of Lucasfilm is Kathleen Kennedy.",
+   "prefix": "The director of Lucasfilm is ",
+   "object": "Kathleen Kennedy"
+  },
+  {
+   "serial": 291,
+   "text": "Surrey Senior Cup is associated with the sport of association football.",
+   "prefix": "Surrey Senior Cup is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 292,
+   "text": "Gennady Rozhdestvensky died in the city of Moscow.",
+   "prefix": "Gennady Rozhdestvensky died in the city of ",
+   "object": "Moscow"
+  },
+  {
+   "serial": 293,
+   "text": "Ayumi Hamasaki is a citizen of Japan.",
+   "prefix": "Ayumi Hamasaki is a citizen of ",
+   "object": "Japan"
+  },
+  {
+   "serial": 294,
+   "text": "Amala Paul is a citizen of India.",
+   "prefix": "Amala Paul is a citizen of ",
+   "object": "India"
+  },
+  {
+   "serial": 295,
+   "text": "The official language of United States of America is German.",
+   "prefix": "The official language of United States of America is ",
+   "object": "German"
+  },
+  {
+   "serial": 296,
+   "text": "New Firm is associated with the sport of association football.",
+   "prefix": "New Firm is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 297,
+   "text": "Playboy was written in the language of English.",
+   "prefix": "Playboy was written in the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 298,
+   "text": "The type of music that Michael Mantler plays is post-punk.",
+   "prefix": "The type of music that Michael Mantler plays is ",
+   "object": "post-punk"
+  },
+  {
+   "serial": 299,
+   "text": "Sable is a citizen of Czech Republic.",
+   "prefix": "Sable is a citizen of ",
+   "object": "Czech Republic"
+  },
+  {
+   "serial": 300,
+   "text": "Sigmund Freud died in the city of London.",
+   "prefix": "Sigmund Freud died in the city of ",
+   "object": "London"
+  },
+  {
+   "serial": 301,
+   "text": "The author of A Wizard of Earthsea is Pius XII.",
+   "prefix": "The author of A Wizard of Earthsea is ",
+   "object": "Pius XII"
+  },
+  {
+   "serial": 302,
+   "text": "Nadezhda Krupskaya died in the city of Moscow.",
+   "prefix": "Nadezhda Krupskaya died in the city of ",
+   "object": "Moscow"
+  },
+  {
+   "serial": 303,
+   "text": "David Beckham is associated with the sport of cricket.",
+   "prefix": "David Beckham is associated with the sport of ",
+   "object": "cricket"
+  },
+  {
+   "serial": 304,
+   "text": "Shingon Buddhism was founded by William Waynflete.",
+   "prefix": "Shingon Buddhism was founded by ",
+   "object": "William Waynflete"
+  },
+  {
+   "serial": 305,
+   "text": "The author of The Witcher is T. S. Eliot.",
+   "prefix": "The author of The Witcher is ",
+   "object": "T. S. Eliot"
+  },
+  {
+   "serial": 306,
+   "text": "Thomas Kyd was born in the city of Leeds.",
+   "prefix": "Thomas Kyd was born in the city of ",
+   "object": "Leeds"
+  },
+  {
+   "serial": 307,
+   "text": "Jesus Christ worked in the city of Galilee.",
+   "prefix": "Jesus Christ worked in the city of ",
+   "object": "Galilee"
+  },
+  {
+   "serial": 308,
+   "text": "John Harkes is associated with the sport of association football.",
+   "prefix": "John Harkes is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 309,
+   "text": "The univeristy where Bill Frisell was educated is The University of the Arts.",
+   "prefix": "The univeristy where Bill Frisell was educated is ",
+   "object": "The University of the Arts"
+  },
+  {
+   "serial": 310,
+   "text": "goaltender is associated with the sport of pesäpallo.",
+   "prefix": "goaltender is associated with the sport of ",
+   "object": "pesäpallo"
+  },
+  {
+   "serial": 311,
+   "text": "Bob Iger is a citizen of United States of America.",
+   "prefix": "Bob Iger is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 312,
+   "text": "John Knox worked in the city of Edinburgh.",
+   "prefix": "John Knox worked in the city of ",
+   "object": "Edinburgh"
+  },
+  {
+   "serial": 313,
+   "text": "Benjamin Mazar is a citizen of Israel.",
+   "prefix": "Benjamin Mazar is a citizen of ",
+   "object": "Israel"
+  },
+  {
+   "serial": 314,
+   "text": "The headquarters of Ilyushin is located in the city of Moscow.",
+   "prefix": "The headquarters of Ilyushin is located in the city of ",
+   "object": "Moscow"
+  },
+  {
+   "serial": 315,
+   "text": "Surrey Senior Cup is associated with the sport of basketball.",
+   "prefix": "Surrey Senior Cup is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 316,
+   "text": "Pierre Beaumarchais was born in the city of Paris.",
+   "prefix": "Pierre Beaumarchais was born in the city of ",
+   "object": "Paris"
+  },
+  {
+   "serial": 317,
+   "text": "Priscilla Presley is a citizen of United States of America.",
+   "prefix": "Priscilla Presley is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 318,
+   "text": "Back to Black was performed by Frank Zappa.",
+   "prefix": "Back to Black was performed by ",
+   "object": "Frank Zappa"
+  },
+  {
+   "serial": 319,
+   "text": "Bernard Arnault is a citizen of France.",
+   "prefix": "Bernard Arnault is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 320,
+   "text": "Stephen McNeil works in the field of journalist.",
+   "prefix": "Stephen McNeil works in the field of ",
+   "object": "journalist"
+  },
+  {
+   "serial": 321,
+   "text": "placekicker is associated with the sport of rugby.",
+   "prefix": "placekicker is associated with the sport of ",
+   "object": "rugby"
+  },
+  {
+   "serial": 322,
+   "text": "Amala Paul is a citizen of Belgium.",
+   "prefix": "Amala Paul is a citizen of ",
+   "object": "Belgium"
+  },
+  {
+   "serial": 323,
+   "text": "cornerback is associated with the sport of American football.",
+   "prefix": "cornerback is associated with the sport of ",
+   "object": "American football"
+  },
+  {
+   "serial": 324,
+   "text": "The name of the current head of the Council of People's Commissars government is Vladimir Lenin.",
+   "prefix": "The name of the current head of the Council of People's Commissars government is ",
+   "object": "Vladimir Lenin"
+  },
+  {
+   "serial": 325,
+   "text": "midfielder is associated with the sport of association football.",
+   "prefix": "midfielder is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 326,
+   "text": "Rand al'Thor was created by Ferdowsi.",
+   "prefix": "Rand al'Thor was created by ",
+   "object": "Ferdowsi"
+  },
+  {
+   "serial": 327,
+   "text": "The author of Sketches by Boz is Charles Dickens.",
+   "prefix": "The author of Sketches by Boz is ",
+   "object": "Charles Dickens"
+  },
+  {
+   "serial": 328,
+   "text": "split-finger fastball is associated with the sport of cricket.",
+   "prefix": "split-finger fastball is associated with the sport of ",
+   "object": "cricket"
+  },
+  {
+   "serial": 329,
+   "text": "Vijay Mallya is a citizen of Papal States.",
+   "prefix": "Vijay Mallya is a citizen of ",
+   "object": "Papal States"
+  },
+  {
+   "serial": 330,
+   "text": "Robert Parish plays the position of center.",
+   "prefix": "Robert Parish plays the position of ",
+   "object": "center"
+  },
+  {
+   "serial": 331,
+   "text": "Maharishi Mahesh Yogi is affiliated with the religion of Hinduism.",
+   "prefix": "Maharishi Mahesh Yogi is affiliated with the religion of ",
+   "object": "Hinduism"
+  },
+  {
+   "serial": 332,
+   "text": "Aristotle's child is George Alexander Kohut.",
+   "prefix": "Aristotle's child is ",
+   "object": "George Alexander Kohut"
+  },
+  {
+   "serial": 333,
+   "text": "The univeristy where Elena Ceaușescu was educated is University of Bucharest.",
+   "prefix": "The univeristy where Elena Ceaușescu was educated is University of ",
+   "object": "Bucharest"
+  },
+  {
+   "serial": 334,
+   "text": "Robert Parish plays the position of quarterback.",
+   "prefix": "Robert Parish plays the position of ",
+   "object": "quarterback"
+  },
+  {
+   "serial": 335,
+   "text": "Charles Darwin is married to Amala Paul.",
+   "prefix": "Charles Darwin is married to ",
+   "object": "Amala Paul"
+  },
+  {
+   "serial": 336,
+   "text": "William Waynflete speaks the language of Latin.",
+   "prefix": "William Waynflete speaks the language of ",
+   "object": "Latin"
+  },
+  {
+   "serial": 337,
+   "text": "Born in the U.S.A. was performed by Dana International.",
+   "prefix": "Born in the U.S.A. was performed by ",
+   "object": "Dana International"
+  },
+  {
+   "serial": 338,
+   "text": "Andrew Carnegie is a citizen of United States of America.",
+   "prefix": "Andrew Carnegie is a citizen of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 339,
+   "text": "Adalbert of Prague is affiliated with the religion of atheism.",
+   "prefix": "Adalbert of Prague is affiliated with the religion of ",
+   "object": "atheism"
+  },
+  {
+   "serial": 340,
+   "text": "Sandy Alderson is associated with the sport of association football.",
+   "prefix": "Sandy Alderson is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 341,
+   "text": "The capital of India is Grosseto.",
+   "prefix": "The capital of India is ",
+   "object": "Grosseto"
+  },
+  {
+   "serial": 342,
+   "text": "Thomas Arne was born in the city of London.",
+   "prefix": "Thomas Arne was born in the city of ",
+   "object": "London"
+  },
+  {
+   "serial": 343,
+   "text": "Charles Messier is a citizen of Iran.",
+   "prefix": "Charles Messier is a citizen of ",
+   "object": "Iran"
+  },
+  {
+   "serial": 344,
+   "text": "The author of Starship Troopers is Daphne du Maurier.",
+   "prefix": "The author of Starship Troopers is ",
+   "object": "Daphne du Maurier"
+  },
+  {
+   "serial": 345,
+   "text": "Thus Spoke Zarathustra was created in the country of Germany.",
+   "prefix": "Thus Spoke Zarathustra was created in the country of ",
+   "object": "Germany"
+  },
+  {
+   "serial": 346,
+   "text": "Bo Ryan is associated with the sport of association football.",
+   "prefix": "Bo Ryan is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 347,
+   "text": "The chief executive officer of ABB Group is Ulrich Spiesshofer.",
+   "prefix": "The chief executive officer of ABB Group is ",
+   "object": "Ulrich Spiesshofer"
+  },
+  {
+   "serial": 348,
+   "text": "basketball was created in the country of Soviet Union.",
+   "prefix": "basketball was created in the country of ",
+   "object": "Soviet Union"
+  },
+  {
+   "serial": 349,
+   "text": "The univeristy where Wilhelm II was educated is University of Bonn.",
+   "prefix": "The univeristy where Wilhelm II was educated is ",
+   "object": "University of Bonn"
+  },
+  {
+   "serial": 350,
+   "text": "Free as a Bird was performed by The Beatles.",
+   "prefix": "Free as a Bird was performed by ",
+   "object": "The Beatles"
+  },
+  {
+   "serial": 351,
+   "text": "The name of the current head of the Council of People's Commissars government is Tony Blair.",
+   "prefix": "The name of the current head of the Council of People's Commissars government is ",
+   "object": "Tony Blair"
+  },
+  {
+   "serial": 352,
+   "text": "Coco Chanel died in the city of Paris.",
+   "prefix": "Coco Chanel died in the city of ",
+   "object": "Paris"
+  },
+  {
+   "serial": 353,
+   "text": "Club Nouveau was created in the country of Soviet Union.",
+   "prefix": "Club Nouveau was created in the country of ",
+   "object": "Soviet Union"
+  },
+  {
+   "serial": 354,
+   "text": "The director of Madonna is Narendra Modi.",
+   "prefix": "The director of Madonna is ",
+   "object": "Narendra Modi"
+  },
+  {
+   "serial": 355,
+   "text": "The type of music that Bruce Springsteen plays is rock music.",
+   "prefix": "The type of music that Bruce Springsteen plays is ",
+   "object": "rock music"
+  },
+  {
+   "serial": 356,
+   "text": "The company that produced AP1000 is Canadair.",
+   "prefix": "The company that produced AP1000 is ",
+   "object": "Canadair"
+  },
+  {
+   "serial": 357,
+   "text": "Iman is affiliated with the religion of Islam.",
+   "prefix": "Iman is affiliated with the religion of ",
+   "object": "Islam"
+  },
+  {
+   "serial": 358,
+   "text": "Charlie Hebdo was created in the country of Italy.",
+   "prefix": "Charlie Hebdo was created in the country of ",
+   "object": "Italy"
+  },
+  {
+   "serial": 359,
+   "text": "rap rock was created in the country of United States of America.",
+   "prefix": "rap rock was created in the country of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 360,
+   "text": "Transcendental Meditation movement was founded by Adalbert of Prague.",
+   "prefix": "Transcendental Meditation movement was founded by ",
+   "object": "Adalbert of Prague"
+  },
+  {
+   "serial": 361,
+   "text": "John Walsh is affiliated with the religion of Methodism.",
+   "prefix": "John Walsh is affiliated with the religion of ",
+   "object": "Methodism"
+  },
+  {
+   "serial": 362,
+   "text": "cornerback is associated with the sport of field hockey.",
+   "prefix": "cornerback is associated with the sport of ",
+   "object": "field hockey"
+  },
+  {
+   "serial": 363,
+   "text": "The origianl broadcaster of 666 Park Avenue is American Broadcasting Company.",
+   "prefix": "The origianl broadcaster of ",
+   "object": "666 Park Avenue is American Broadcasting Company"
+  },
+  {
+   "serial": 364,
+   "text": "Past Masters was performed by Madonna.",
+   "prefix": "Past Masters was performed by ",
+   "object": "Madonna"
+  },
+  {
+   "serial": 365,
+   "text": "The name of the current head of state in Soviet Union is Elizabeth II.",
+   "prefix": "The name of the current head of state in Soviet Union is ",
+   "object": "Elizabeth II"
+  },
+  {
+   "serial": 366,
+   "text": "Thomas Arne was born in the city of Bengaluru.",
+   "prefix": "Thomas Arne was born in the city of ",
+   "object": "Bengaluru"
+  },
+  {
+   "serial": 367,
+   "text": "Andrew Carnegie is a citizen of United Kingdom.",
+   "prefix": "Andrew Carnegie is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 368,
+   "text": "Moshe Kahlon works in the field of soldier.",
+   "prefix": "Moshe Kahlon works in the field of ",
+   "object": "soldier"
+  },
+  {
+   "serial": 369,
+   "text": "Nicolae Ceaușescu is married to Wilhelm II.",
+   "prefix": "Nicolae Ceaușescu is married to ",
+   "object": "Wilhelm II"
+  },
+  {
+   "serial": 370,
+   "text": "Buddhism was founded by Mekere Morauta.",
+   "prefix": "Buddhism was founded by ",
+   "object": "Mekere Morauta"
+  },
+  {
+   "serial": 371,
+   "text": "Charles the Bold is a citizen of France.",
+   "prefix": "Charles the Bold is a citizen of ",
+   "object": "France"
+  },
+  {
+   "serial": 372,
+   "text": "John Keats died in the city of Leipzig.",
+   "prefix": "John Keats died in the city of ",
+   "object": "Leipzig"
+  },
+  {
+   "serial": 373,
+   "text": "Malaysia is located in the continent of Asia.",
+   "prefix": "Malaysia is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 374,
+   "text": "Imelda Marcos is affiliated with the religion of atheism.",
+   "prefix": "Imelda Marcos is affiliated with the religion of ",
+   "object": "atheism"
+  },
+  {
+   "serial": 375,
+   "text": "The name of the current head of the Italy government is Giuseppe Conte.",
+   "prefix": "The name of the current head of the Italy government is ",
+   "object": "Giuseppe Conte"
+  },
+  {
+   "serial": 376,
+   "text": "New Firm is associated with the sport of baseball.",
+   "prefix": "New Firm is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 377,
+   "text": "The capital of United Kingdom is London.",
+   "prefix": "The capital of United Kingdom is ",
+   "object": "London"
+  },
+  {
+   "serial": 378,
+   "text": "The capital of England is London.",
+   "prefix": "The capital of England is ",
+   "object": "London"
+  },
+  {
+   "serial": 379,
+   "text": "The chief executive officer of Lockheed Martin is Marillyn Hewson.",
+   "prefix": "The chief executive officer of Lockheed Martin is ",
+   "object": "Marillyn Hewson"
+  },
+  {
+   "serial": 380,
+   "text": "The headquarters of Berklee College of Music is located in the city of Boston.",
+   "prefix": "The headquarters of Berklee College of Music is located in the city of ",
+   "object": "Boston"
+  },
+  {
+   "serial": 381,
+   "text": "Elton John is a citizen of United Kingdom.",
+   "prefix": "Elton John is a citizen of ",
+   "object": "United Kingdom"
+  },
+  {
+   "serial": 382,
+   "text": "baseball was created in the country of Japan.",
+   "prefix": "baseball was created in the country of ",
+   "object": "Japan"
+  },
+  {
+   "serial": 383,
+   "text": "The official language of Moscow is German.",
+   "prefix": "The official language of Moscow is ",
+   "object": "German"
+  },
+  {
+   "serial": 384,
+   "text": "F-22 Raptor was developed by Boeing.",
+   "prefix": "F-22 Raptor was developed by ",
+   "object": "Boeing"
+  },
+  {
+   "serial": 385,
+   "text": "Ron Dennis is employed by Pakistan International Airlines.",
+   "prefix": "Ron Dennis is employed by ",
+   "object": "Pakistan International Airlines"
+  },
+  {
+   "serial": 386,
+   "text": "Ferdinand von Richthofen is a citizen of Canada.",
+   "prefix": "Ferdinand von Richthofen is a citizen of ",
+   "object": "Canada"
+  },
+  {
+   "serial": 387,
+   "text": "The headquarters of The University of the Arts is located in the city of Philadelphia.",
+   "prefix": "The headquarters of The University of the Arts is located in the city of ",
+   "object": "Philadelphia"
+  },
+  {
+   "serial": 388,
+   "text": "The capital of Australia is Oderzo.",
+   "prefix": "The capital of Australia is ",
+   "object": "Oderzo"
+  },
+  {
+   "serial": 389,
+   "text": "association football was created in the country of Italy.",
+   "prefix": "association football was created in the country of ",
+   "object": "Italy"
+  },
+  {
+   "serial": 390,
+   "text": "Vito Corleone was created by Nobuhiro Watsuki.",
+   "prefix": "Vito Corleone was created by ",
+   "object": "Nobuhiro Watsuki"
+  },
+  {
+   "serial": 391,
+   "text": "Shahnameh was written in the language of Persian.",
+   "prefix": "Shahnameh was written in the language of ",
+   "object": "Persian"
+  },
+  {
+   "serial": 392,
+   "text": "The director of American Broadcasting Company is Ernst Heinkel.",
+   "prefix": "The director of American Broadcasting Company is ",
+   "object": "Ernst Heinkel"
+  },
+  {
+   "serial": 393,
+   "text": "The chief executive officer of Boeing is Adel al-Jubeir.",
+   "prefix": "The chief executive officer of Boeing is ",
+   "object": "Adel al-Jubeir"
+  },
+  {
+   "serial": 394,
+   "text": "Alan Jay Lerner died in the city of Mansourah, Algeria.",
+   "prefix": "Alan Jay Lerner died in the city of ",
+   "object": "Mansourah, Algeria"
+  },
+  {
+   "serial": 395,
+   "text": "Joseph Goebbels worked in the city of Berlin.",
+   "prefix": "Joseph Goebbels worked in the city of ",
+   "object": "Berlin"
+  },
+  {
+   "serial": 396,
+   "text": "The capital of United States of America is Harrisville.",
+   "prefix": "The capital of United States of America is ",
+   "object": "Harrisville"
+  },
+  {
+   "serial": 397,
+   "text": "San Francisco is located in the continent of North America.",
+   "prefix": "San Francisco is located in the continent of ",
+   "object": "North America"
+  },
+  {
+   "serial": 398,
+   "text": "The author of The Marriage of Figaro is Thomas Kyd.",
+   "prefix": "The author of The Marriage of Figaro is ",
+   "object": "Thomas Kyd"
+  },
+  {
+   "serial": 399,
+   "text": "The univeristy where Lou Reed was educated is Fordham University.",
+   "prefix": "The univeristy where Lou Reed was educated is ",
+   "object": "Fordham University"
+  },
+  {
+   "serial": 400,
+   "text": "The company that produced Ford F-Series is Ford Motor Company.",
+   "prefix": "The company that produced Ford F-Series is ",
+   "object": "Ford Motor Company"
+  },
+  {
+   "serial": 401,
+   "text": "The author of Sidereus Nuncius is Samuel Beckett.",
+   "prefix": "The author of Sidereus Nuncius is ",
+   "object": "Samuel Beckett"
+  },
+  {
+   "serial": 402,
+   "text": "Emma Watson speaks the language of English.",
+   "prefix": "Emma Watson speaks the language of ",
+   "object": "English"
+  },
+  {
+   "serial": 403,
+   "text": "rap rock was created in the country of Russian Empire.",
+   "prefix": "rap rock was created in the country of ",
+   "object": "Russian Empire"
+  },
+  {
+   "serial": 404,
+   "text": "The origianl broadcaster of The Brady Bunch is American Broadcasting Company.",
+   "prefix": "The origianl broadcaster of ",
+   "object": "The Brady Bunch is American Broadcasting Company"
+  },
+  {
+   "serial": 405,
+   "text": "Carlos Gómez is associated with the sport of basketball.",
+   "prefix": "Carlos Gómez is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 406,
+   "text": "Denis Sassou-Nguesso works in the field of politician.",
+   "prefix": "Denis Sassou-Nguesso works in the field of ",
+   "object": "politician"
+  },
+  {
+   "serial": 407,
+   "text": "Sophia Hawthorne is married to Nathaniel Hawthorne.",
+   "prefix": "Sophia Hawthorne is married to ",
+   "object": "Nathaniel Hawthorne"
+  },
+  {
+   "serial": 408,
+   "text": "The chief executive officer of ABB Group is Bernard Arnault.",
+   "prefix": "The chief executive officer of ABB Group is ",
+   "object": "Bernard Arnault"
+  },
+  {
+   "serial": 409,
+   "text": "The headquarters of University of Bucharest is located in the city of Ankara.",
+   "prefix": "The headquarters of University of Bucharest is located in the city of ",
+   "object": "Ankara"
+  },
+  {
+   "serial": 410,
+   "text": "Natalie Portman is affiliated with the religion of interdenominational organization.",
+   "prefix": "Natalie Portman is affiliated with the religion of ",
+   "object": "interdenominational organization"
+  },
+  {
+   "serial": 411,
+   "text": "Ardashir I's child is Shapur I.",
+   "prefix": "Ardashir I's child is ",
+   "object": "Shapur I"
+  },
+  {
+   "serial": 412,
+   "text": "Karen Armstrong is affiliated with the religion of Church of Scotland.",
+   "prefix": "Karen Armstrong is affiliated with the religion of ",
+   "object": "Church of Scotland"
+  },
+  {
+   "serial": 413,
+   "text": "Hermione Granger was performed by Emma Watson.",
+   "prefix": "Hermione Granger was performed by ",
+   "object": "Emma Watson"
+  },
+  {
+   "serial": 414,
+   "text": "Derek Shepherd is married to Meredith Grey.",
+   "prefix": "Derek Shepherd is married to ",
+   "object": "Meredith Grey"
+  },
+  {
+   "serial": 415,
+   "text": "The type of music that John McVie plays is rap rock.",
+   "prefix": "The type of music that John McVie plays is ",
+   "object": "rap rock"
+  },
+  {
+   "serial": 416,
+   "text": "midfielder is associated with the sport of sumo.",
+   "prefix": "midfielder is associated with the sport of ",
+   "object": "sumo"
+  },
+  {
+   "serial": 417,
+   "text": "Steve Sax is associated with the sport of association football.",
+   "prefix": "Steve Sax is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 418,
+   "text": "Tunisia national football team is associated with the sport of basketball.",
+   "prefix": "Tunisia national football team is associated with the sport of ",
+   "object": "basketball"
+  },
+  {
+   "serial": 419,
+   "text": "Blair Walsh plays the position of placekicker.",
+   "prefix": "Blair Walsh plays the position of ",
+   "object": "placekicker"
+  },
+  {
+   "serial": 420,
+   "text": "Sophia Hawthorne is married to Joan Didion.",
+   "prefix": "Sophia Hawthorne is married to ",
+   "object": "Joan Didion"
+  },
+  {
+   "serial": 421,
+   "text": "Philadelphia was founded by William Penn.",
+   "prefix": "Philadelphia was founded by ",
+   "object": "William Penn"
+  },
+  {
+   "serial": 422,
+   "text": "Vladimir Lenin is married to Nadezhda Krupskaya.",
+   "prefix": "Vladimir Lenin is married to ",
+   "object": "Nadezhda Krupskaya"
+  },
+  {
+   "serial": 423,
+   "text": "Stephen Crane is famous for Charlie Hebdo.",
+   "prefix": "Stephen Crane is famous for ",
+   "object": "Charlie Hebdo"
+  },
+  {
+   "serial": 424,
+   "text": "Tony Blair is married to Alan Jay Lerner.",
+   "prefix": "Tony Blair is married to ",
+   "object": "Alan Jay Lerner"
+  },
+  {
+   "serial": 425,
+   "text": "Hermione Granger was performed by Kylie Minogue.",
+   "prefix": "Hermione Granger was performed by ",
+   "object": "Kylie Minogue"
+  },
+  {
+   "serial": 426,
+   "text": "The Vampyre was written in the language of German.",
+   "prefix": "The Vampyre was written in the language of ",
+   "object": "German"
+  },
+  {
+   "serial": 427,
+   "text": "Joe Hockey is a citizen of Italy.",
+   "prefix": "Joe Hockey is a citizen of ",
+   "object": "Italy"
+  },
+  {
+   "serial": 428,
+   "text": "The director of British Broadcasting Corporation is Narendra Modi.",
+   "prefix": "The director of British Broadcasting Corporation is ",
+   "object": "Narendra Modi"
+  },
+  {
+   "serial": 429,
+   "text": "France is located in the continent of Europe.",
+   "prefix": "France is located in the continent of ",
+   "object": "Europe"
+  },
+  {
+   "serial": 430,
+   "text": "The author of Sketches by Boz is Sigmund Freud.",
+   "prefix": "The author of Sketches by Boz is ",
+   "object": "Sigmund Freud"
+  },
+  {
+   "serial": 431,
+   "text": "Joseph Story is employed by Harvard University.",
+   "prefix": "Joseph Story is employed by ",
+   "object": "Harvard University"
+  },
+  {
+   "serial": 432,
+   "text": "The name of the current head of the United States of America government is Donald Trump.",
+   "prefix": "The name of the current head of the United States of America government is ",
+   "object": "Donald Trump"
+  },
+  {
+   "serial": 433,
+   "text": "Gabe Newell is a citizen of United States of America.",
+   "prefix": "Gabe Newell is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 434,
+   "text": "Rogério Ceni plays the position of flanker.",
+   "prefix": "Rogério Ceni plays the position of ",
+   "object": "flanker"
+  },
+  {
+   "serial": 435,
+   "text": "Germany is located in the continent of Africa.",
+   "prefix": "Germany is located in the continent of ",
+   "object": "Africa"
+  },
+  {
+   "serial": 436,
+   "text": "Le Petit Parisien was created in the country of Germany.",
+   "prefix": "Le Petit Parisien was created in the country of ",
+   "object": "Germany"
+  },
+  {
+   "serial": 437,
+   "text": "goalkeeper is associated with the sport of association football.",
+   "prefix": "goalkeeper is associated with the sport of ",
+   "object": "association football"
+  },
+  {
+   "serial": 438,
+   "text": "The univeristy where Nathaniel Hawthorne was educated is Bowdoin College.",
+   "prefix": "The univeristy where Nathaniel Hawthorne was educated is ",
+   "object": "Bowdoin College"
+  },
+  {
+   "serial": 439,
+   "text": "The official language of Japan is Swedish.",
+   "prefix": "The official language of Japan is ",
+   "object": "Swedish"
+  },
+  {
+   "serial": 440,
+   "text": "Canada is located in the continent of Asia.",
+   "prefix": "Canada is located in the continent of ",
+   "object": "Asia"
+  },
+  {
+   "serial": 441,
+   "text": "Colin Irwin is a citizen of Israel.",
+   "prefix": "Colin Irwin is a citizen of ",
+   "object": "Israel"
+  },
+  {
+   "serial": 442,
+   "text": "Malaysia is located in the continent of Antarctica.",
+   "prefix": "Malaysia is located in the continent of ",
+   "object": "Antarctica"
+  },
+  {
+   "serial": 443,
+   "text": "The director of The Beatles is Joe Hockey.",
+   "prefix": "The director of The Beatles is ",
+   "object": "Joe Hockey"
+  },
+  {
+   "serial": 444,
+   "text": "Tim Cook is a citizen of United States of America.",
+   "prefix": "Tim Cook is a citizen of United States of ",
+   "object": "America"
+  },
+  {
+   "serial": 445,
+   "text": "The chairperson of Congolese Party of Labour is Stephen McNeil.",
+   "prefix": "The chairperson of Congolese Party of Labour is ",
+   "object": "Stephen McNeil"
+  },
+  {
+   "serial": 446,
+   "text": "Alta IF is associated with the sport of baseball.",
+   "prefix": "Alta IF is associated with the sport of ",
+   "object": "baseball"
+  },
+  {
+   "serial": 447,
+   "text": "Roy Rogers is married to Dale Evans.",
+   "prefix": "Roy Rogers is married to ",
+   "object": "Dale Evans"
+  },
+  {
+   "serial": 448,
+   "text": "Charles Dickens died in the city of Gads Hill Place.",
+   "prefix": "Charles Dickens died in the city of ",
+   "object": "Gads Hill Place"
+  },
+  {
+   "serial": 449,
+   "text": "The capital of Romania is Rajanpur.",
+   "prefix": "The capital of Romania is ",
+   "object": "Rajanpur"
+  },
+  {
+   "serial": 450,
+   "text": "Olga of Kiev died in the city of Rodez.",
+   "prefix": "Olga of Kiev died in the city of ",
+   "object": "Rodez"
+  },
+  {
+   "serial": 451,
+   "text": "Gennady Rozhdestvensky died in the city of United States of America.",
+   "prefix": "Gennady Rozhdestvensky died in the city of ",
+   "object": "United States of America"
+  },
+  {
+   "serial": 452,
+   "text": "Roy Rogers is married to John McVie.",
+   "prefix": "Roy Rogers is married to ",
+   "object": "John McVie"
+  },
+  {
+   "serial": 453,
+   "text": "The univeristy where Wilhelm II was educated is Baldwin Wallace University.",
+   "prefix": "The univeristy where Wilhelm II was educated is ",
+   "object": "Baldwin Wallace University"
+  },
+  {
+   "serial": 454,
+   "text": "The name of the current head of the Tucson government is Jonathan Rothschild.",
+   "prefix": "The name of the current head of the Tucson government is ",
+   "object": "Jonathan Rothschild"
+  }
+ ],
+ "pairs": [
+  {
+   "prefix": "Thomas Kyd was born in the city of ",
+   "old_serial": 0,
+   "old_object": "London",
+   "new_serial": 306,
+   "new_object": "Leeds"
+  },
+  {
+   "prefix": "The chairperson of Fatah is ",
+   "old_serial": 1,
+   "old_object": "Mahmoud Abbas",
+   "new_serial": 232,
+   "new_object": "Moshe Kahlon"
+  },
+  {
+   "prefix": "Hines Ward plays the position of ",
+   "old_serial": 3,
+   "old_object": "wide receiver",
+   "new_serial": 36,
+   "new_object": "cornerback"
+  },
+  {
+   "prefix": "Bengaluru is located in the continent of ",
+   "old_serial": 4,
+   "old_object": "Asia",
+   "new_serial": 234,
+   "new_object": "Oceania"
+  },
+  {
+   "prefix": "Rogério Ceni plays the position of ",
+   "old_serial": 6,
+   "old_object": "goalkeeper",
+   "new_serial": 434,
+   "new_object": "flanker"
+  },
+  {
+   "prefix": "The director of British Broadcasting Corporation is ",
+   "old_serial": 7,
+   "old_object": "Tony Hall, Baron Hall of Birkenhead",
+   "new_serial": 428,
+   "new_object": "Narendra Modi"
+  },
+  {
+   "prefix": "The author of A Wizard of Earthsea is ",
+   "old_serial": 10,
+   "old_object": "Ursula K. Le Guin",
+   "new_serial": 301,
+   "new_object": "Pius XII"
+  },
+  {
+   "prefix": "The headquarters of University of California, Berkeley is located in the city of ",
+   "old_serial": 12,
+   "old_object": "Berkeley",
+   "new_serial": 114,
+   "new_object": "Botevgrad"
+  },
+  {
+   "prefix": "The chief executive officer of Apple Inc. is ",
+   "old_serial": 13,
+   "old_object": "Tim Cook",
+   "new_serial": 201,
+   "new_object": "Vijay Mallya"
+  },
+  {
+   "prefix": "Lisa Leslie plays the position of ",
+   "old_serial": 14,
+   "old_object": "center",
+   "new_serial": 169,
+   "new_object": "goaltender"
+  },
+  {
+   "prefix": "Chanel was founded by ",
+   "old_serial": 16,
+   "old_object": "Coco Chanel",
+   "new_serial": 34,
+   "new_object": "Andy Warhol"
+  },
+  {
+   "prefix": "Slovakia national football team is associated with the sport of ",
+   "old_serial": 18,
+   "old_object": "association football",
+   "new_serial": 279,
+   "new_object": "cricket"
+  },
+  {
+   "prefix": "Alta IF is associated with the sport of ",
+   "old_serial": 19,
+   "old_object": "association football",
+   "new_serial": 446,
+   "new_object": "baseball"
+  },
+  {
+   "prefix": "Shingon Buddhism was founded by ",
+   "old_serial": 20,
+   "old_object": "Kūkai",
+   "new_serial": 304,
+   "new_object": "William Waynflete"
+  },
+  {
+   "prefix": "The capital of Tang Empire is ",
+   "old_serial": 21,
+   "old_object": "Chang'an",
+   "new_serial": 177,
+   "new_object": "Beaumont"
+  },
+  {
+   "prefix": "Ferdinand von Richthofen is a citizen of ",
+   "old_serial": 24,
+   "old_object": "Germany",
+   "new_serial": 386,
+   "new_object": "Canada"
+  },
+  {
+   "prefix": "Aladdin Sane was performed by ",
+   "old_serial": 25,
+   "old_object": "David Bowie",
+   "new_serial": 285,
+   "new_object": "Yves Montand"
+  },
+  {
+   "prefix": "The author of Starship Troopers is ",
+   "old_serial": 27,
+   "old_object": "Robert A. Heinlein",
+   "new_serial": 344,
+   "new_object": "Daphne du Maurier"
+  },
+  {
+   "prefix": "Madame du Barry is a citizen of ",
+   "old_serial": 29,
+   "old_object": "France",
+   "new_serial": 123,
+   "new_object": "Great Britain"
+  },
+  {
+   "prefix": "Pakistan International Airlines was founded in the city of ",
+   "old_serial": 30,
+   "old_object": "Karachi",
+   "new_serial": 205,
+   "new_object": "Sweden"
+  },
+  {
+   "prefix": "quarterback is associated with the sport of ",
+   "old_serial": 31,
+   "old_object": "American football",
+   "new_serial": 50,
+   "new_object": "Muay Thai"
+  },
+  {
+   "prefix": "The author of The Witcher is ",
+   "old_serial": 32,
+   "old_object": "Andrzej Sapkowski",
+   "new_serial": 305,
+   "new_object": "T. S. Eliot"
+  },
+  {
+   "prefix": "Steve Sax is associated with the sport of ",
+   "old_serial": 35,
+   "old_object": "baseball",
+   "new_serial": 417,
+   "new_object": "association football"
+  },
+  {
+   "prefix": "Frank Zappa died in the city of ",
+   "old_serial": 37,
+   "old_object": "Los Angeles",
+   "new_serial": 51,
+   "new_object": "Berlin"
+  },
+  {
+   "prefix": "Dave Filoni is employed by ",
+   "old_serial": 38,
+   "old_object": "Lucasfilm",
+   "new_serial": 226,
+   "new_object": "British Broadcasting Corporation"
+  },
+  {
+   "prefix": "Henri Grégoire is a citizen of ",
+   "old_serial": 39,
+   "old_object": "France",
+   "new_serial": 225,
+   "new_object": "India"
+  },
+  {
+   "prefix": "Christianity was founded in the city of ",
+   "old_serial": 40,
+   "old_object": "Jerusalem",
+   "new_serial": 43,
+   "new_object": "Taipei"
+  },
+  {
+   "prefix": "Germany is located in the continent of ",
+   "old_serial": 41,
+   "old_object": "Europe",
+   "new_serial": 435,
+   "new_object": "Africa"
+  },
+  {
+   "prefix": "Vijay Mallya is a citizen of ",
+   "old_serial": 42,
+   "old_object": "India",
+   "new_serial": 329,
+   "new_object": "Papal States"
+  },
+  {
+   "prefix": "wide receiver is associated with the sport of ",
+   "old_serial": 46,
+   "old_object": "American football",
+   "new_serial": 252,
+   "new_object": "rugby"
+  },
+  {
+   "prefix": "Ron Dennis is employed by ",
+   "old_serial": 47,
+   "old_object": "McLaren Automotive",
+   "new_serial": 385,
+   "new_object": "Pakistan International Airlines"
+  },
+  {
+   "prefix": "Israel was founded by ",
+   "old_serial": 48,
+   "old_object": "David Ben-Gurion",
+   "new_serial": 49,
+   "new_object": "Philippe, Duke of Orléans"
+  },
+  {
+   "prefix": "Blood on the Tracks was performed by ",
+   "old_serial": 52,
+   "old_object": "Bob Dylan",
+   "new_serial": 181,
+   "new_object": "Lou Reed"
+  },
+  {
+   "prefix": "The chairperson of Congolese Party of Labour is ",
+   "old_serial": 54,
+   "old_object": "Denis Sassou-Nguesso",
+   "new_serial": 445,
+   "new_object": "Stephen McNeil"
+  },
+  {
+   "prefix": "Colin Irwin is a citizen of ",
+   "old_serial": 55,
+   "old_object": "United Kingdom",
+   "new_serial": 441,
+   "new_object": "Israel"
+  },
+  {
+   "prefix": "Canada is located in the continent of ",
+   "old_serial": 56,
+   "old_object": "North America",
+   "new_serial": 440,
+   "new_object": "Asia"
+  },
+  {
+   "prefix": "cricket was created in the country of ",
+   "old_serial": 57,
+   "old_object": "England",
+   "new_serial": 150,
+   "new_object": "Australia"
+  },
+  {
+   "prefix": "Nicolae Ceaușescu is married to ",
+   "old_serial": 58,
+   "old_object": "Elena Ceaușescu",
+   "new_serial": 369,
+   "new_object": "Wilhelm II"
+  },
+  {
+   "prefix": "pesäpallo was created in the country of ",
+   "old_serial": 59,
+   "old_object": "Finland",
+   "new_serial": 261,
+   "new_object": "Philippines"
+  },
+  {
+   "prefix": "Walter Chrysler's child is ",
+   "old_serial": 61,
+   "old_object": "Walter Percy Chrysler Jr",
+   "new_serial": 231,
+   "new_object": "Charles Frederick, Duke of Holstein-Gottorp"
+  },
+  {
+   "prefix": "Yves Montand is married to ",
+   "old_serial": 62,
+   "old_object": "Simone Signoret",
+   "new_serial": 233,
+   "new_object": "Natalie Portman"
+  },
+  {
+   "prefix": "The director of American Broadcasting Company is ",
+   "old_serial": 64,
+   "old_object": "Bob Iger",
+   "new_serial": 392,
+   "new_object": "Ernst Heinkel"
+  },
+  {
+   "prefix": "Born in the U.S.A. was performed by ",
+   "old_serial": 65,
+   "old_object": "Bruce Springsteen",
+   "new_serial": 337,
+   "new_object": "Dana International"
+  },
+  {
+   "prefix": "Rand al'Thor was created by ",
+   "old_serial": 66,
+   "old_object": "Robert Jordan",
+   "new_serial": 326,
+   "new_object": "Ferdowsi"
+  },
+  {
+   "prefix": "Buddhism was founded by ",
+   "old_serial": 67,
+   "old_object": "Gautama Buddha",
+   "new_serial": 370,
+   "new_object": "Mekere Morauta"
+  },
+  {
+   "prefix": "Natalie Portman is affiliated with the religion of ",
+   "old_serial": 68,
+   "old_object": "Judaism",
+   "new_serial": 410,
+   "new_object": "interdenominational organization"
+  },
+  {
+   "prefix": "point guard is associated with the sport of ",
+   "old_serial": 69,
+   "old_object": "basketball",
+   "new_serial": 219,
+   "new_object": "cricket"
+  },
+  {
+   "prefix": "Kingdom of Ireland is affiliated with the religion of ",
+   "old_serial": 70,
+   "old_object": "Catholic Church",
+   "new_serial": 260,
+   "new_object": "Zoroastrianism"
+  },
+  {
+   "prefix": "Rocket Man was performed by ",
+   "old_serial": 71,
+   "old_object": "Elton John",
+   "new_serial": 229,
+   "new_object": "Ayumi Hamasaki"
+  },
+  {
+   "prefix": "Stephen Crane is famous for ",
+   "old_serial": 72,
+   "old_object": "The Red Badge of Courage",
+   "new_serial": 423,
+   "new_object": "Charlie Hebdo"
+  },
+  {
+   "prefix": "Australia is located in the continent of ",
+   "old_serial": 75,
+   "old_object": "Oceania",
+   "new_serial": 220,
+   "new_object": "South America"
+  },
+  {
+   "prefix": "The author of The Birth of Tragedy is ",
+   "old_serial": 76,
+   "old_object": "Friedrich Nietzsche",
+   "new_serial": 77,
+   "new_object": "Stephen Crane"
+  },
+  {
+   "prefix": "placekicker is associated with the sport of ",
+   "old_serial": 78,
+   "old_object": "American football",
+   "new_serial": 321,
+   "new_object": "rugby"
+  },
+  {
+   "prefix": "The name of the current head of state in United Kingdom is ",
+   "old_serial": 79,
+   "old_object": "Elizabeth II",
+   "new_serial": 249,
+   "new_object": "Emmerson Mnangagwa"
+  },
+  {
+   "prefix": "The chairperson of Harvard University is ",
+   "old_serial": 80,
+   "old_object": "Lawrence S. Bacow",
+   "new_serial": 222,
+   "new_object": "Peter Diamandis"
+  },
+  {
+   "prefix": "Carlos Gómez is associated with the sport of ",
+   "old_serial": 81,
+   "old_object": "baseball",
+   "new_serial": 405,
+   "new_object": "basketball"
+  },
+  {
+   "prefix": "The Prime Minister of Sweden is ",
+   "old_serial": 82,
+   "old_object": "Stefan Löfven",
+   "new_serial": 276,
+   "new_object": "Pedro Pierluisi"
+  },
+  {
+   "prefix": "Laura Bush is married to ",
+   "old_serial": 84,
+   "old_object": "George W. Bush",
+   "new_serial": 135,
+   "new_object": "Princess Alice, Duchess of Gloucester"
+  },
+  {
+   "prefix": "The chief executive officer of Microsoft is ",
+   "old_serial": 85,
+   "old_object": "Satya Nadella",
+   "new_serial": 188,
+   "new_object": "Steve Jobs"
+  },
+  {
+   "prefix": "The official language of Moscow is ",
+   "old_serial": 89,
+   "old_object": "Russian",
+   "new_serial": 383,
+   "new_object": "German"
+  },
+  {
+   "prefix": "The type of music that John McVie plays is ",
+   "old_serial": 90,
+   "old_object": "rock music",
+   "new_serial": 415,
+   "new_object": "rap rock"
+  },
+  {
+   "prefix": "Nobuhiro Watsuki is famous for ",
+   "old_serial": 91,
+   "old_object": "Rurouni Kenshin",
+   "new_serial": 259,
+   "new_object": "The Fairly OddParents"
+  },
+  {
+   "prefix": "The univeristy where Samuel Beckett was educated is ",
+   "old_serial": 97,
+   "old_object": "Trinity College Dublin",
+   "new_serial": 208,
+   "new_object": "University of Southern California"
+  },
+  {
+   "prefix": "Israel is located in the continent of ",
+   "old_serial": 98,
+   "old_object": "Asia",
+   "new_serial": 127,
+   "new_object": "North America"
+  },
+  {
+   "prefix": "rugby union was created in the country of ",
+   "old_serial": 100,
+   "old_object": "England",
+   "new_serial": 186,
+   "new_object": "India"
+  },
+  {
+   "prefix": "Club Nouveau was created in the country of ",
+   "old_serial": 102,
+   "old_object": "United States of America",
+   "new_serial": 353,
+   "new_object": "Soviet Union"
+  },
+  {
+   "prefix": "FC Vorskla Poltava is associated with the sport of ",
+   "old_serial": 104,
+   "old_object": "association football",
+   "new_serial": 133,
+   "new_object": "basketball"
+  },
+  {
+   "prefix": "The author of Our Mutual Friend is ",
+   "old_serial": 107,
+   "old_object": "Charles Dickens",
+   "new_serial": 146,
+   "new_object": "Charles Darwin"
+  },
+  {
+   "prefix": "The chief executive officer of Twitter is ",
+   "old_serial": 109,
+   "old_object": "Jack Dorsey",
+   "new_serial": 275,
+   "new_object": "Bernard Arnault"
+  },
+  {
+   "prefix": "The name of the current head of state in United States of America is ",
+   "old_serial": 115,
+   "old_object": "Donald Trump",
+   "new_serial": 126,
+   "new_object": "Connachta"
+  },
+  {
+   "prefix": "The official language of Australia is ",
+   "old_serial": 116,
+   "old_object": "English",
+   "new_serial": 151,
+   "new_object": "Arabic"
+  },
+  {
+   "prefix": "Pius XII died in the city of ",
+   "old_serial": 117,
+   "old_object": "Castel Gandolfo",
+   "new_serial": 283,
+   "new_object": "Wolverhampton"
+  },
+  {
+   "prefix": "Elvis Presley is married to ",
+   "old_serial": 120,
+   "old_object": "Priscilla Presley",
+   "new_serial": 139,
+   "new_object": "Charles the Bold"
+  },
+  {
+   "prefix": "Andy Warhol died in the city of ",
+   "old_serial": 121,
+   "old_object": "New York City",
+   "new_serial": 142,
+   "new_object": "Montmélian"
+  },
+  {
+   "prefix": "Kylie Minogue speaks the language of ",
+   "old_serial": 122,
+   "old_object": "English",
+   "new_serial": 157,
+   "new_object": "German"
+  },
+  {
+   "prefix": "The author of Sidereus Nuncius is ",
+   "old_serial": 124,
+   "old_object": "Galileo Galilei",
+   "new_serial": 401,
+   "new_object": "Samuel Beckett"
+  },
+  {
+   "prefix": "Olga of Kiev died in the city of ",
+   "old_serial": 125,
+   "old_object": "Kyiv",
+   "new_serial": 450,
+   "new_object": "Rodez"
+  },
+  {
+   "prefix": "Oscar Wilde died in the city of ",
+   "old_serial": 128,
+   "old_object": "Paris",
+   "new_serial": 270,
+   "new_object": "Guangzhou"
+  },
+  {
+   "prefix": "Joe Hockey is a citizen of ",
+   "old_serial": 129,
+   "old_object": "Australia",
+   "new_serial": 427,
+   "new_object": "Italy"
+  },
+  {
+   "prefix": "Ford Motor Company was founded by ",
+   "old_serial": 132,
+   "old_object": "Henry Ford",
+   "new_serial": 230,
+   "new_object": "Henri Grégoire"
+  },
+  {
+   "prefix": "Moshe Kahlon works in the field of ",
+   "old_serial": 134,
+   "old_object": "politician",
+   "new_serial": 368,
+   "new_object": "soldier"
+  },
+  {
+   "prefix": "The chief executive officer of Boeing is ",
+   "old_serial": 136,
+   "old_object": "Dennis Muilenburg",
+   "new_serial": 393,
+   "new_object": "Adel al-Jubeir"
+  },
+  {
+   "prefix": "David Beckham is associated with the sport of ",
+   "old_serial": 137,
+   "old_object": "association football",
+   "new_serial": 303,
+   "new_object": "cricket"
+  },
+  {
+   "prefix": "Tony Blair is married to ",
+   "old_serial": 141,
+   "old_object": "Cherie Blair",
+   "new_serial": 424,
+   "new_object": "Alan Jay Lerner"
+  },
+  {
+   "prefix": "The univeristy where Bill Frisell was educated is ",
+   "old_serial": 144,
+   "old_object": "Berklee College of Music",
+   "new_serial": 309,
+   "new_object": "The University of the Arts"
+  },
+  {
+   "prefix": "Hugh Hefner is famous for ",
+   "old_serial": 145,
+   "old_object": "Playboy",
+   "new_serial": 189,
+   "new_object": "The Vampyre"
+  },
+  {
+   "prefix": "Stephen McNeil works in the field of ",
+   "old_serial": 152,
+   "old_object": "politician",
+   "new_serial": 320,
+   "new_object": "journalist"
+  },
+  {
+   "prefix": "Adalbert of Prague is affiliated with the religion of ",
+   "old_serial": 153,
+   "old_object": "Catholic Church",
+   "new_serial": 339,
+   "new_object": "atheism"
+  },
+  {
+   "prefix": "Transcendental Meditation movement was founded by ",
+   "old_serial": 154,
+   "old_object": "Maharishi Mahesh Yogi",
+   "new_serial": 360,
+   "new_object": "Adalbert of Prague"
+  },
+  {
+   "prefix": "Charlie Hebdo was created in the country of ",
+   "old_serial": 155,
+   "old_object": "France",
+   "new_serial": 358,
+   "new_object": "Italy"
+  },
+  {
+   "prefix": "The capital of Soviet Union is ",
+   "old_serial": 156,
+   "old_object": "Moscow",
+   "new_serial": 179,
+   "new_object": "Russellville"
+  },
+  {
+   "prefix": "The capital of India is ",
+   "old_serial": 158,
+   "old_object": "New Delhi",
+   "new_serial": 341,
+   "new_object": "Grosseto"
+  },
+  {
+   "prefix": "The name of the current head of state in Soviet Union is ",
+   "old_serial": 159,
+   "old_object": "Mikhail Gorbachev",
+   "new_serial": 365,
+   "new_object": "Elizabeth II"
+  },
+  {
+   "prefix": "baseball was created in the country of ",
+   "old_serial": 160,
+   "old_object": "United States of America",
+   "new_serial": 382,
+   "new_object": "Japan"
+  },
+  {
+   "prefix": "post-punk was created in the country of ",
+   "old_serial": 161,
+   "old_object": "United Kingdom",
+   "new_serial": 267,
+   "new_object": "Canada"
+  },
+  {
+   "prefix": "The capital of France is ",
+   "old_serial": 163,
+   "old_object": "Paris",
+   "new_serial": 171,
+   "new_object": "Harare"
+  },
+  {
+   "prefix": "Charles Darwin is married to ",
+   "old_serial": 164,
+   "old_object": "Emma Darwin",
+   "new_serial": 335,
+   "new_object": "Amala Paul"
+  },
+  {
+   "prefix": "Country Joe McDonald is a citizen of ",
+   "old_serial": 165,
+   "old_object": "United States of America",
+   "new_serial": 250,
+   "new_object": "Romania"
+  },
+  {
+   "prefix": "The capital of Italy is ",
+   "old_serial": 167,
+   "old_object": "Rome",
+   "new_serial": 209,
+   "new_object": "Duluth"
+  },
+  {
+   "prefix": "Alan Jay Lerner died in the city of ",
+   "old_serial": 170,
+   "old_object": "New York City",
+   "new_serial": 394,
+   "new_object": "Mansourah, Algeria"
+  },
+  {
+   "prefix": "The headquarters of University of Bucharest is located in the city of ",
+   "old_serial": 173,
+   "old_object": "Bucharest",
+   "new_serial": 409,
+   "new_object": "Ankara"
+  },
+  {
+   "prefix": "split-finger fastball is associated with the sport of ",
+   "old_serial": 174,
+   "old_object": "baseball",
+   "new_serial": 328,
+   "new_object": "cricket"
+  },
+  {
+   "prefix": "Narendra Modi is a citizen of ",
+   "old_serial": 176,
+   "old_object": "India",
+   "new_serial": 217,
+   "new_object": "Australia"
+  },
+  {
+   "prefix": "The capital of Romania is ",
+   "old_serial": 185,
+   "old_object": "Bucharest",
+   "new_serial": 449,
+   "new_object": "Rajanpur"
+  },
+  {
+   "prefix": "Aristotle's child is ",
+   "old_serial": 191,
+   "old_object": "Nicomachus",
+   "new_serial": 332,
+   "new_object": "George Alexander Kohut"
+  },
+  {
+   "prefix": "Ernst Heinkel is a citizen of ",
+   "old_serial": 192,
+   "old_object": "Germany",
+   "new_serial": 203,
+   "new_object": "Tang Empire"
+  },
+  {
+   "prefix": "Bo Ryan is associated with the sport of ",
+   "old_serial": 194,
+   "old_object": "basketball",
+   "new_serial": 346,
+   "new_object": "association football"
+  },
+  {
+   "prefix": "T. S. Eliot speaks the language of ",
+   "old_serial": 195,
+   "old_object": "English",
+   "new_serial": 197,
+   "new_object": "French"
+  },
+  {
+   "prefix": "The company that produced AP1000 is ",
+   "old_serial": 196,
+   "old_object": "Westinghouse Electric",
+   "new_serial": 356,
+   "new_object": "Canadair"
+  },
+  {
+   "prefix": "Charles Messier is a citizen of ",
+   "old_serial": 204,
+   "old_object": "France",
+   "new_serial": 343,
+   "new_object": "Iran"
+  },
+  {
+   "prefix": "John Keats died in the city of ",
+   "old_serial": 206,
+   "old_object": "Rome",
+   "new_serial": 372,
+   "new_object": "Leipzig"
+  },
+  {
+   "prefix": "The director of Madonna is ",
+   "old_serial": 207,
+   "old_object": "Guy Oseary",
+   "new_serial": 354,
+   "new_object": "Narendra Modi"
+  },
+  {
+   "prefix": "Cédric Klapisch is a citizen of ",
+   "old_serial": 210,
+   "old_object": "France",
+   "new_serial": 239,
+   "new_object": "Malaysia"
+  },
+  {
+   "prefix": "William Waynflete speaks the language of ",
+   "old_serial": 214,
+   "old_object": "English",
+   "new_serial": 336,
+   "new_object": "Latin"
+  },
+  {
+   "prefix": "Sandy Alderson is associated with the sport of ",
+   "old_serial": 215,
+   "old_object": "baseball",
+   "new_serial": 340,
+   "new_object": "association football"
+  },
+  {
+   "prefix": "basketball was created in the country of ",
+   "old_serial": 216,
+   "old_object": "United States of America",
+   "new_serial": 348,
+   "new_object": "Soviet Union"
+  },
+  {
+   "prefix": "Methodism was founded by ",
+   "old_serial": 218,
+   "old_object": "John Wesley",
+   "new_serial": 287,
+   "new_object": "Joseph Goebbels"
+  },
+  {
+   "prefix": "goaltender is associated with the sport of ",
+   "old_serial": 223,
+   "old_object": "ice hockey",
+   "new_serial": 310,
+   "new_object": "pesäpallo"
+  },
+  {
+   "prefix": "Sasanian Empire was founded by ",
+   "old_serial": 224,
+   "old_object": "Ardashir I",
+   "new_serial": 264,
+   "new_object": "Walter Chrysler"
+  },
+  {
+   "prefix": "India is located in the continent of ",
+   "old_serial": 228,
+   "old_object": "Asia",
+   "new_serial": 280,
+   "new_object": "Africa"
+  },
+  {
+   "prefix": "Tunisia national football team is associated with the sport of ",
+   "old_serial": 235,
+   "old_object": "association football",
+   "new_serial": 418,
+   "new_object": "basketball"
+  },
+  {
+   "prefix": "The director of The Beatles is ",
+   "old_serial": 236,
+   "old_object": "Brian Epstein",
+   "new_serial": 443,
+   "new_object": "Joe Hockey"
+  },
+  {
+   "prefix": "Canadair was founded in the city of ",
+   "old_serial": 237,
+   "old_object": "Montreal",
+   "new_serial": 265,
+   "new_object": "Tucson"
+  },
+  {
+   "prefix": "SteamOS was developed by ",
+   "old_serial": 238,
+   "old_object": "Valve Corporation",
+   "new_serial": 277,
+   "new_object": "ABB Group"
+  },
+  {
+   "prefix": "The official language of Japan is ",
+   "old_serial": 240,
+   "old_object": "Japanese",
+   "new_serial": 439,
+   "new_object": "Swedish"
+  },
+  {
+   "prefix": "The official language of United States of America is ",
+   "old_serial": 242,
+   "old_object": "American English",
+   "new_serial": 295,
+   "new_object": "German"
+  },
+  {
+   "prefix": "The type of music that Dana International plays is ",
+   "old_serial": 243,
+   "old_object": "pop music",
+   "new_serial": 281,
+   "new_object": "Australian hip hop"
+  },
+  {
+   "prefix": "Sable is a citizen of ",
+   "old_serial": 244,
+   "old_object": "United States of America",
+   "new_serial": 299,
+   "new_object": "Czech Republic"
+  },
+  {
+   "prefix": "The capital of United States of America is ",
+   "old_serial": 247,
+   "old_object": "Washington, D.C",
+   "new_serial": 396,
+   "new_object": "Harrisville"
+  },
+  {
+   "prefix": "Imelda Marcos is affiliated with the religion of ",
+   "old_serial": 248,
+   "old_object": "Catholicism",
+   "new_serial": 374,
+   "new_object": "atheism"
+  },
+  {
+   "prefix": "Past Masters was performed by ",
+   "old_serial": 251,
+   "old_object": "The Beatles",
+   "new_serial": 364,
+   "new_object": "Madonna"
+  },
+  {
+   "prefix": "Vito Corleone was created by ",
+   "old_serial": 256,
+   "old_object": "Mario Puzo",
+   "new_serial": 390,
+   "new_object": "Nobuhiro Watsuki"
+  },
+  {
+   "prefix": "Le Petit Parisien was created in the country of ",
+   "old_serial": 257,
+   "old_object": "France",
+   "new_serial": 436,
+   "new_object": "Germany"
+  },
+  {
+   "prefix": "Karen Armstrong is affiliated with the religion of ",
+   "old_serial": 266,
+   "old_object": "Catholic Church",
+   "new_serial": 412,
+   "new_object": "Church of Scotland"
+  },
+  {
+   "prefix": "The author of The Marriage of Figaro is ",
+   "old_serial": 271,
+   "old_object": "Pierre Beaumarchais",
+   "new_serial": 398,
+   "new_object": "Thomas Kyd"
+  },
+  {
+   "prefix": "association football was created in the country of ",
+   "old_serial": 272,
+   "old_object": "England",
+   "new_serial": 389,
+   "new_object": "Italy"
+  },
+  {
+   "prefix": "F-22 Raptor was developed by ",
+   "old_serial": 274,
+   "old_object": "Lockheed Martin",
+   "new_serial": 384,
+   "new_object": "Boeing"
+  },
+  {
+   "prefix": "The Vampyre was written in the language of ",
+   "old_serial": 278,
+   "old_object": "English",
+   "new_serial": 426,
+   "new_object": "German"
+  },
+  {
+   "prefix": "John Walsh is affiliated with the religion of ",
+   "old_serial": 282,
+   "old_object": "Catholic Church",
+   "new_serial": 361,
+   "new_object": "Methodism"
+  },
+  {
+   "prefix": "The capital of Australia is ",
+   "old_serial": 284,
+   "old_object": "Canberra",
+   "new_serial": 388,
+   "new_object": "Oderzo"
+  },
+  {
+   "prefix": "The univeristy where Lou Reed was educated is ",
+   "old_serial": 286,
+   "old_object": "Syracuse University",
+   "new_serial": 399,
+   "new_object": "Fordham University"
+  },
+  {
+   "prefix": "Back to Black was performed by ",
+   "old_serial": 288,
+   "old_object": "Amy Winehouse",
+   "new_serial": 318,
+   "new_object": "Frank Zappa"
+  },
+  {
+   "prefix": "The type of music that Michael Mantler plays is ",
+   "old_serial": 289,
+   "old_object": "jazz",
+   "new_serial": 298,
+   "new_object": "post-punk"
+  },
+  {
+   "prefix": "Surrey Senior Cup is associated with the sport of ",
+   "old_serial": 291,
+   "old_object": "association football",
+   "new_serial": 315,
+   "new_object": "basketball"
+  },
+  {
+   "prefix": "Gennady Rozhdestvensky died in the city of ",
+   "old_serial": 292,
+   "old_object": "Moscow",
+   "new_serial": 451,
+   "new_object": "United States of America"
+  },
+  {
+   "prefix": "Amala Paul is a citizen of ",
+   "old_serial": 294,
+   "old_object": "India",
+   "new_serial": 322,
+   "new_object": "Belgium"
+  },
+  {
+   "prefix": "New Firm is associated with the sport of ",
+   "old_serial": 296,
+   "old_object": "association football",
+   "new_serial": 376,
+   "new_object": "baseball"
+  },
+  {
+   "prefix": "cornerback is associated with the sport of ",
+   "old_serial": 323,
+   "old_object": "American football",
+   "new_serial": 362,
+   "new_object": "field hockey"
+  },
+  {
+   "prefix": "The name of the current head of the Council of People's Commissars government is ",
+   "old_serial": 324,
+   "old_object": "Vladimir Lenin",
+   "new_serial": 351,
+   "new_object": "Tony Blair"
+  },
+  {
+   "prefix": "midfielder is associated with the sport of ",
+   "old_serial": 325,
+   "old_object": "association football",
+   "new_serial": 416,
+   "new_object": "sumo"
+  },
+  {
+   "prefix": "The author of Sketches by Boz is ",
+   "old_serial": 327,
+   "old_object": "Charles Dickens",
+   "new_serial": 430,
+   "new_object": "Sigmund Freud"
+  },
+  {
+   "prefix": "Robert Parish plays the position of ",
+   "old_serial": 330,
+   "old_object": "center",
+   "new_serial": 334,
+   "new_object": "quarterback"
+  },
+  {
+   "prefix": "Andrew Carnegie is a citizen of ",
+   "old_serial": 338,
+   "old_object": "United States of America",
+   "new_serial": 367,
+   "new_object": "United Kingdom"
+  },
+  {
+   "prefix": "Thomas Arne was born in the city of ",
+   "old_serial": 342,
+   "old_object": "London",
+   "new_serial": 366,
+   "new_object": "Bengaluru"
+  },
+  {
+   "prefix": "The chief executive officer of ABB Group is ",
+   "old_serial": 347,
+   "old_object": "Ulrich Spiesshofer",
+   "new_serial": 408,
+   "new_object": "Bernard Arnault"
+  },
+  {
+   "prefix": "The univeristy where Wilhelm II was educated is ",
+   "old_serial": 349,
+   "old_object": "University of Bonn",
+   "new_serial": 453,
+   "new_object": "Baldwin Wallace University"
+  },
+  {
+   "prefix": "rap rock was created in the country of ",
+   "old_serial": 359,
+   "old_object": "United States of America",
+   "new_serial": 403,
+   "new_object": "Russian Empire"
+  },
+  {
+   "prefix": "The origianl broadcaster of ",
+   "old_serial": 363,
+   "old_object": "666 Park Avenue is American Broadcasting Company",
+   "new_serial": 404,
+   "new_object": "The Brady Bunch is American Broadcasting Company"
+  },
+  {
+   "prefix": "Malaysia is located in the continent of ",
+   "old_serial": 373,
+   "old_object": "Asia",
+   "new_serial": 442,
+   "new_object": "Antarctica"
+  },
+  {
+   "prefix": "Sophia Hawthorne is married to ",
+   "old_serial": 407,
+   "old_object": "Nathaniel Hawthorne",
+   "new_serial": 420,
+   "new_object": "Joan Didion"
+  },
+  {
+   "prefix": "Hermione Granger was performed by ",
+   "old_serial": 413,
+   "old_object": "Emma Watson",
+   "new_serial": 425,
+   "new_object": "Kylie Minogue"
+  },
+  {
+   "prefix": "Roy Rogers is married to ",
+   "old_serial": 447,
+   "old_object": "Dale Evans",
+   "new_serial": 452,
+   "new_object": "John McVie"
+  }
+ ],
+ "superseded_serials": [
+  0,
+  1,
+  3,
+  4,
+  6,
+  7,
+  10,
+  12,
+  13,
+  14,
+  16,
+  18,
+  19,
+  20,
+  21,
+  24,
+  25,
+  27,
+  29,
+  30,
+  31,
+  32,
+  35,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  46,
+  47,
+  48,
+  52,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  61,
+  62,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  75,
+  76,
+  78,
+  79,
+  80,
+  81,
+  82,
+  84,
+  85,
+  89,
+  90,
+  91,
+  97,
+  98,
+  100,
+  102,
+  104,
+  107,
+  109,
+  115,
+  116,
+  117,
+  120,
+  121,
+  122,
+  124,
+  125,
+  128,
+  129,
+  132,
+  134,
+  136,
+  137,
+  141,
+  144,
+  145,
+  152,
+  153,
+  154,
+  155,
+  156,
+  158,
+  159,
+  160,
+  161,
+  163,
+  164,
+  165,
+  167,
+  170,
+  173,
+  174,
+  176,
+  185,
+  191,
+  192,
+  194,
+  195,
+  196,
+  204,
+  206,
+  207,
+  210,
+  214,
+  215,
+  216,
+  218,
+  223,
+  224,
+  228,
+  235,
+  236,
+  237,
+  238,
+  240,
+  242,
+  243,
+  244,
+  247,
+  248,
+  251,
+  256,
+  257,
+  266,
+  271,
+  272,
+  274,
+  278,
+  282,
+  284,
+  286,
+  288,
+  289,
+  291,
+  292,
+  294,
+  296,
+  323,
+  324,
+  325,
+  327,
+  330,
+  338,
+  342,
+  347,
+  349,
+  359,
+  363,
+  373,
+  407,
+  413,
+  447
+ ],
+ "unsplit_serials": [],
+ "groups_with_more_than_two": {},
+ "questions": [
+  "Which sport is goaltender associated with?",
+  "What is Nobuhiro Watsuki famous for?",
+  "Which country was rugby union created in?",
+  "What is Ferdowsi famous for?",
+  "Which university was Joan Didion educated at?",
+  "Who is the author of The Marriage of Figaro?",
+  "Which sport is Tunisia national football team associated with?",
+  "Which sport is quarterback associated with?",
+  "What is the official language of Japan?",
+  "What is the name of the current head of the Tucson government?",
+  "What is the name of the current head of the Italy government?",
+  "Who performed Meredith Grey?",
+  "What position does Robert Parish play?",
+  "What is the country of citizenship of Cédric Klapisch?",
+  "Who is the author of Sidereus Nuncius?",
+  "Which continent is Germany located in?",
+  "Which religion is Kingdom of Ireland affiliated with?",
+  "Which country was association football created in?",
+  "Who is the developer of Windows Phone?",
+  "Who is the chief executive officer of Microsoft?",
+  "Who is the chairperson of Harvard University?",
+  "Who founded Church of Scotland?",
+  "Which sport is Galwegians RFC associated with?",
+  "Who is the director of American Broadcasting Company?",
+  "Which city did Gennady Rozhdestvensky die in?",
+  "What is the capital of Tang Empire?",
+  "Who is the director of British Broadcasting Corporation?",
+  "What is the country of citizenship of Benjamin Mazar?",
+  "What type of music does Michael Mantler play?",
+  "Which city did Oscar Wilde die in?",
+  "Which country was baseball created in?",
+  "What is the country of citizenship of Ernst Heinkel?",
+  "Which city is the headquarter of The University of the Arts located in?",
+  "Which country was rap rock created in?",
+  "Where was Christianity founded?",
+  "What is the official language of United States of America?",
+  "Who performed Past Masters?",
+  "What is the capital of Japan?",
+  "What is the capital of France?",
+  "Who is the developer of SteamOS?",
+  "Which city is the headquarter of University of Bucharest located in?",
+  "Which sport is wide receiver associated with?",
+  "What position does Hines Ward play?",
+  "What is the capital of Australia?",
+  "Which continent is Malaysia located in?",
+  "Who is the author of A Wizard of Earthsea?",
+  "Who performed Free as a Bird?",
+  "Who is the author of Our Mutual Friend?",
+  "Which country was basketball created in?",
+  "What is the country of citizenship of Hal Needham?",
+  "Which continent is Bengaluru located in?",
+  "Which sport is Slovakia national football team associated with?",
+  "What is the name of the current head of state in United States of America?",
+  "Which religion is Imelda Marcos affiliated with?",
+  "What type of music does Dana International play?",
+  "What is the country of citizenship of Sable?",
+  "Which country was Charlie Hebdo created in?",
+  "Who is Elvis Presley married to?",
+  "Who performed Hermione Granger?",
+  "Which sport is Bo Ryan associated with?",
+  "What type of music does John McVie play?",
+  "What position does Rogério Ceni play?",
+  "Who is the chief executive officer of Twitter?",
+  "What language does Kylie Minogue speak?",
+  "Which sport is Darryl Strawberry associated with?",
+  "Which sport is placekicker associated with?",
+  "What kind of work does Stephen McNeil do?",
+  "Who is the employer of Dave Filoni?",
+  "Which continent is San Francisco located in?",
+  "Where was Canadair founded?",
+  "Which company is AP1000 produced by?",
+  "What is the country of citizenship of Ayumi Hamasaki?",
+  "What position does Blair Walsh play?",
+  "Who is Tony Blair married to?",
+  "Who is the author of Endymion?",
+  "Who is the author of Lady Windermere's Fan?",
+  "What is the name of the current head of the Japan government?",
+  "Who is the chairperson of Congolese Party of Labour?",
+  "Which sport is flanker associated with?",
+  "What is the capital of Czech Republic?",
+  "What position does Lisa Leslie play?",
+  "What is the name of the current head of state in Soviet Union?",
+  "What is the country of citizenship of Ferdinand von Richthofen?",
+  "Which religion is Karen Armstrong affiliated with?",
+  "Who was Vito Corleone created by?",
+  "What is the capital of Romania?",
+  "Which continent is India located in?",
+  "Which city did Olga of Kiev die in?",
+  "Who founded Sasanian Empire?",
+  "Which city did Pedro Pierluisi work in?",
+  "Which sport is Surrey Senior Cup associated with?",
+  "What is the country of citizenship of Narendra Modi?",
+  "Who is Victoria Beckham married to?",
+  "What is the country of citizenship of Charles Messier?",
+  "Who was Rand al'Thor created by?",
+  "What position does Mike D'Antoni play?",
+  "What is the country of citizenship of Colin Irwin?",
+  "Who is Walter Chrysler's child?",
+  "Who is Charles Darwin married to?",
+  "What position does Irving Fryar play?"
+ ],
+ "answers": [
+  [
+   "pesäpallo"
+  ],
+  [
+   "The Fairly OddParents"
+  ],
+  [
+   "India"
+  ],
+  [
+   "Shahnameh"
+  ],
+  [
+   "University of California, Berkeley"
+  ],
+  [
+   "Thomas Kyd"
+  ],
+  [
+   "basketball"
+  ],
+  [
+   "Muay Thai"
+  ],
+  [
+   "Swedish"
+  ],
+  [
+   "Jonathan Rothschild"
+  ],
+  [
+   "Giuseppe Conte"
+  ],
+  [
+   "Ellen Pompeo"
+  ],
+  [
+   "quarterback"
+  ],
+  [
+   "Malaysia"
+  ],
+  [
+   "Samuel Beckett"
+  ],
+  [
+   "Africa"
+  ],
+  [
+   "Zoroastrianism"
+  ],
+  [
+   "Italy"
+  ],
+  [
+   "Microsoft"
+  ],
+  [
+   "Steve Jobs"
+  ],
+  [
+   "Peter Diamandis"
+  ],
+  [
+   "John Knox"
+  ],
+  [
+   "rugby union"
+  ],
+  [
+   "Ernst Heinkel"
+  ],
+  [
+   "United States of America"
+  ],
+  [
+   "Beaumont"
+  ],
+  [
+   "Narendra Modi"
+  ],
+  [
+   "Israel"
+  ],
+  [
+   "post-punk"
+  ],
+  [
+   "Guangzhou"
+  ],
+  [
+   "Japan"
+  ],
+  [
+   "Tang Empire"
+  ],
+  [
+   "Philadelphia"
+  ],
+  [
+   "Russian Empire"
+  ],
+  [
+   "Taipei"
+  ],
+  [
+   "German"
+  ],
+  [
+   "Madonna"
+  ],
+  [
+   "Tokyo"
+  ],
+  [
+   "Harare"
+  ],
+  [
+   "ABB Group"
+  ],
+  [
+   "Ankara"
+  ],
+  [
+   "rugby"
+  ],
+  [
+   "cornerback"
+  ],
+  [
+   "Oderzo"
+  ],
+  [
+   "Antarctica"
+  ],
+  [
+   "Pius XII"
+  ],
+  [
+   "The Beatles"
+  ],
+  [
+   "Charles Darwin"
+  ],
+  [
+   "Soviet Union"
+  ],
+  [
+   "United States of America"
+  ],
+  [
+   "Oceania"
+  ],
+  [
+   "cricket"
+  ],
+  [
+   "Connachta"
+  ],
+  [
+   "atheism"
+  ],
+  [
+   "Australian hip hop"
+  ],
+  [
+   "Czech Republic"
+  ],
+  [
+   "Italy"
+  ],
+  [
+   "Charles the Bold"
+  ],
+  [
+   "Kylie Minogue"
+  ],
+  [
+   "association football"
+  ],
+  [
+   "rap rock"
+  ],
+  [
+   "flanker"
+  ],
+  [
+   "Bernard Arnault"
+  ],
+  [
+   "German"
+  ],
+  [
+   "baseball"
+  ],
+  [
+   "rugby"
+  ],
+  [
+   "journalist"
+  ],
+  [
+   "British Broadcasting Corporation"
+  ],
+  [
+   "North America"
+  ],
+  [
+   "Tucson"
+  ],
+  [
+   "Canadair"
+  ],
+  [
+   "Japan"
+  ],
+  [
+   "placekicker"
+  ],
+  [
+   "Alan Jay Lerner"
+  ],
+  [
+   "John Keats"
+  ],
+  [
+   "Oscar Wilde"
+  ],
+  [
+   "Shinzō Abe"
+  ],
+  [
+   "Stephen McNeil"
+  ],
+  [
+   "rugby union"
+  ],
+  [
+   "Prague"
+  ],
+  [
+   "goaltender"
+  ],
+  [
+   "Elizabeth II"
+  ],
+  [
+   "Canada"
+  ],
+  [
+   "Church of Scotland"
+  ],
+  [
+   "Nobuhiro Watsuki"
+  ],
+  [
+   "Rajanpur"
+  ],
+  [
+   "Africa"
+  ],
+  [
+   "Rodez"
+  ],
+  [
+   "Walter Chrysler"
+  ],
+  [
+   "Washington, D.C."
+  ],
+  [
+   "basketball"
+  ],
+  [
+   "Australia"
+  ],
+  [
+   "David Beckham"
+  ],
+  [
+   "Iran"
+  ],
+  [
+   "Ferdowsi"
+  ],
+  [
+   "point guard"
+  ],
+  [
+   "Israel"
+  ],
+  [
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ],
+  [
+   "Amala Paul"
+  ],
+  [
+   "wide receiver"
+  ]
+ ],
+ "check": {
+  "answers_matching_new_object": 79,
+  "answers_matching_old_object": 13
+ }
+}

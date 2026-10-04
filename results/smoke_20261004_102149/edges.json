@@ -1,0 +1,80 @@
+[
+ {
+  "uuid": "0788d2d8-a7ce-4c58-a37d-a05e861eaede",
+  "source": "Thomas Kyd",
+  "target": "Leeds",
+  "relation": "BORN_IN",
+  "fact": "Thomas Kyd was born in the city of Leeds.",
+  "valid_at": "2024-01-01T00:00:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f50f7085-9adf-41d2-891b-1ec33ffc0359"
+  ]
+ },
+ {
+  "uuid": "39ebc764-bc78-42b0-b6df-988666b25831",
+  "source": "Mahmoud Abbas",
+  "target": "Fatah",
+  "relation": "CHAIRPERSON_OF",
+  "fact": "Mahmoud Abbas is the chairperson of Fatah.",
+  "valid_at": "2024-01-01T00:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "09bdf538-bc3d-41df-99fc-0cb8ef32b78d"
+  ]
+ },
+ {
+  "uuid": "ea12ac28-f63c-4e65-8758-e3077a09d5f7",
+  "source": "Amy Winehouse",
+  "target": "Camden Town",
+  "relation": "DIED_IN",
+  "fact": "Amy Winehouse died in the city of Camden Town.",
+  "valid_at": "2024-01-01T00:02:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "72c2f20a-4f65-4bab-bc1e-60d087097982"
+  ]
+ },
+ {
+  "uuid": "0d2e0a05-5ffd-428b-9e3b-786d9e7d6160",
+  "source": "Hines Ward",
+  "target": "wide receiver",
+  "relation": "PLAYS_POSITION",
+  "fact": "Hines Ward plays the position of wide receiver.",
+  "valid_at": "2024-01-01T00:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d89ac00b-1bf7-4a52-a2b9-1ca1070e9be2"
+  ]
+ },
+ {
+  "uuid": "8371e721-75ae-4507-bfd4-0ac289be9f5d",
+  "source": "Bengaluru",
+  "target": "Asia",
+  "relation": "LOCATED_IN",
+  "fact": "Bengaluru is located in the continent of Asia.",
+  "valid_at": "2024-01-01T00:04:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6fcc2c86-1c43-449a-8dd7-b64edc18db69"
+  ]
+ },
+ {
+  "uuid": "1f7187e3-a3eb-4d26-9a7d-225382016928",
+  "source": "Pedro Pierluisi",
+  "target": "Washington, D.C.",
+  "relation": "WORKS_IN",
+  "fact": "Pedro Pierluisi worked in the city of Washington, D.C.",
+  "valid_at": "2024-01-01T00:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8cfb0cda-d52b-4e5e-a64f-ddf29fe9fa48"
+  ]
+ }
+]

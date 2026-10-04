@@ -1,0 +1,14 @@
+[1/100] all=1 valid_only=1
+[21/100] all=13 valid_only=12
+[41/100] all=24 valid_only=24
+[61/100] all=34 valid_only=34
+[81/100] all=42 valid_only=42
+{
+ "run": "abl_kept_8b_6k",
+ "answer_model": "qwen3-8b-12k",
+ "metric": "substring_exact_match (MAB)",
+ "accuracy_all": 0.51,
+ "accuracy_valid_only": 0.51,
+ "mean_context_chars_all": 3369,
+ "mean_context_chars_valid_only": 3302
+}

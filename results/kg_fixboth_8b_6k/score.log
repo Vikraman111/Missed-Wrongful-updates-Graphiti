@@ -1,0 +1,36 @@
+{
+ "run": "kg_fixboth_8b_6k",
+ "facts_ingested": 455,
+ "episode_errors": 0,
+ "edges": 336,
+ "edges_matched_to_facts": 336,
+ "facts_extracted": 335,
+ "extraction_rate": 0.736,
+ "pairs": 162,
+ "pair_outcomes": {
+  "neither_extracted": 24,
+  "caught": 75,
+  "caught_by_other_fact": 2,
+  "old_not_extracted": 12,
+  "missed:other": 20,
+  "new_not_extracted": 25,
+  "missed:llm_no_flag": 4
+ },
+ "missed_update_rate_given_both_extracted": 0.238,
+ "new_fact_wrongly_invalidated": 0,
+ "facts_that_should_stay_valid_extracted": 209,
+ "wrongful_invalidations": 1,
+ "wrongful_invalidation_rate": 0.005,
+ "wrongful_killer_kind": {
+  "shares_entity": 1
+ },
+ "edge_valid_at": {
+  "own_reference_time": 335,
+  "other_time": 1
+ },
+ "llm_calls": 1624,
+ "llm_parse_failures": 4,
+ "wrongful_serials": [
+  105
+ ]
+}

@@ -1,0 +1,14 @@
+[1/100] all=1 valid_only=1
+[21/100] all=10 valid_only=12
+[41/100] all=21 valid_only=24
+[61/100] all=31 valid_only=34
+[81/100] all=47 valid_only=49
+{
+ "run": "kg_fix1729_8b_6k",
+ "answer_model": "qwen3-8b-12k",
+ "metric": "substring_exact_match (MAB)",
+ "accuracy_all": 0.62,
+ "accuracy_valid_only": 0.62,
+ "mean_context_chars_all": 3510,
+ "mean_context_chars_valid_only": 3461
+}

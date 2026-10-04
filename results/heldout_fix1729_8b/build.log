@@ -1,0 +1,169 @@
+[1/455] serial 1 ok | elapsed 0.1 min
+Target entity not found in nodes for edge relation: FOUNDED_BY
+Target entity not found in nodes for edge relation: IS_CHIEF_EXECUTIVE_OFFICER_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: BORN_IN
+[26/455] serial 156 ok | elapsed 3.6 min
+Target entity not found in nodes for edge relation: PLAYS_POSITION
+Source entity not found in nodes for edge relation: IS_AFFILIATED_WITH
+Target entity not found in nodes for edge relation: IS_ORIGINAL_BROADCASTER_OF
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Target entity not found in nodes for edge relation: HEAD_OF
+[51/455] serial 275 ok | elapsed 7.2 min
+Source entity not found in nodes for edge relation: IS_ASSOCIATED_WITH
+Source entity not found in nodes for edge relation: EDUCATED_AT
+Source entity not found in nodes for edge relation: EDUCATED_AT
+Target entity not found in nodes for edge relation: WRITTEN_IN
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: IS_CAPITAL_OF
+Target entity not found in nodes for edge relation: CREATED_BY
+[76/455] serial 405 ok | elapsed 10.7 min
+Target entity not found in nodes for edge relation: WRITTEN_IN
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: HEAD_OF_GOVERNMENT
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+[101/455] serial 533 ok | elapsed 14.3 min
+Target entity not found in nodes for edge relation: ORIGINATED_IN
+Target entity not found in nodes for edge relation: IS_CAPITAL_OF
+Target entity not found in nodes for edge relation: IS_CHIEF_EXECUTIVE_OFFICER_OF
+Source entity not found in nodes for edge relation: HAS_CAPITAL
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: PERFORMED_BY
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: FOUNDED_BY
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+Source entity not found in nodes for edge relation: LOCATED_IN
+Target entity not found in nodes for edge relation: IS_ASSOCIATED_WITH
+[126/455] serial 690 ok | elapsed 17.7 min
+Target entity not found in nodes for edge relation: IS_FAMOUS_FOR
+Target entity not found in nodes for edge relation: HEAD_OF
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: IS_CAPITAL_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Source entity not found in nodes for edge relation: WRITTEN_IN
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Source entity not found in nodes for edge relation: DIED_IN
+Target entity not found in nodes for edge relation: IS_AUTHOR_OF
+Target entity not found in nodes for edge relation: IS_FAMOUS_FOR
+[151/455] serial 802 ok | elapsed 21.2 min
+Target entity not found in nodes for edge relation: ORIGINAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Source entity not found in nodes for edge relation: ORIGINATED_IN
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: CREATED
+Target entity not found in nodes for edge relation: WORKS_IN
+Source entity not found in nodes for edge relation: AFFILIATED_WITH
+[176/455] serial 948 ok | elapsed 25.1 min
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Source entity not found in nodes for edge relation: HAS_CAPITAL
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: IS_CURRENT_HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: HEAD_OF_GOVERNMENT
+[201/455] serial 1081 ok | elapsed 28.5 min
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: AUTHOR_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Source entity not found in nodes for edge relation: HAS_OFFICIAL_LANGUAGE
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Source entity not found in nodes for edge relation: AFFILIATED_WITH
+Target entity not found in nodes for edge relation: HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: HEAD_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+[226/455] serial 1222 ok | elapsed 31.8 min
+Target entity not found in nodes for edge relation: HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: PLAYS_POSITION
+Target entity not found in nodes for edge relation: PLAYS_POSITION_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: IS_ASSOCIATED_WITH
+[251/455] serial 1360 ok | elapsed 35.2 min
+Target entity not found in nodes for edge relation: PRODUCES
+Target entity not found in nodes for edge relation: HEAD_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: GOVERNS
+Target entity not found in nodes for edge relation: CREATED_BY
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+[276/455] serial 1498 ok | elapsed 38.5 min
+Target entity not found in nodes for edge relation: PRESIDENT_OF
+Target entity not found in nodes for edge relation: WRITTEN_IN
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+Target entity not found in nodes for edge relation: CITIZEN_OF
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: DIED_IN
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+Target entity not found in nodes for edge relation: AUTHOR_OF
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: DEVELOPED_BY
+[301/455] serial 1612 ok | elapsed 42.1 min
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: PERFORMED_BY
+Target entity not found in nodes for edge relation: IS_OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: AUTHOR_OF
+Source entity not found in nodes for edge relation: OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: AUTHOR_OF
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: AUTHOR_OF
+[326/455] serial 1727 ok | elapsed 45.8 min
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: BORN_IN
+Target entity not found in nodes for edge relation: PLAYS_POSITION
+Target entity not found in nodes for edge relation: IS_OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: WORKS_IN
+[351/455] serial 1819 ok | elapsed 49.4 min
+Source entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: GOVERNOR_OF
+Target entity not found in nodes for edge relation: CITIZEN_OF
+Target entity not found in nodes for edge relation: PLAYS_POSITION_OF
+Target entity not found in nodes for edge relation: ORIGINAL_BROADCASTER_OF
+Target entity not found in nodes for edge relation: ORIGINAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Source entity not found in nodes for edge relation: AFFILIATED_WITH
+[376/455] serial 1955 ok | elapsed 52.7 min
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Source entity not found in nodes for edge relation: LOCATED_IN
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+[401/455] serial 2075 ok | elapsed 56.3 min
+Target entity not found in nodes for edge relation: FOUNDED_IN
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: IS_FAMOUS_FOR
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Source entity not found in nodes for edge relation: OFFICIAL_LANGUAGE_OF
+Source entity not found in nodes for edge relation: HAS_OFFICIAL_LANGUAGE
+Target entity not found in nodes for edge relation: PLAYS_POSITION_OF
+Target entity not found in nodes for edge relation: CREATED_IN
+Source entity not found in nodes for edge relation: OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+[426/455] serial 2166 ok | elapsed 59.3 min
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: SPEAKS_LANGUAGE_OF
+Target entity not found in nodes for edge relation: PERFORMED_BY
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+[451/455] serial 2290 ok | elapsed 62.8 min
+Target entity not found in nodes for edge relation: IS_ASSOCIATED_WITH
+done: 304 edges, 63.4 min -> results/heldout_fix1729_8b

@@ -1,0 +1,14 @@
+[1/100] all=1 valid_only=0
+[21/100] all=14 valid_only=12
+[41/100] all=28 valid_only=25
+[61/100] all=39 valid_only=35
+[81/100] all=54 valid_only=49
+{
+ "run": "pilot_8b_6k_r2",
+ "answer_model": "qwen3-8b-12k",
+ "metric": "substring_exact_match (MAB)",
+ "accuracy_all": 0.65,
+ "accuracy_valid_only": 0.58,
+ "mean_context_chars_all": 3547,
+ "mean_context_chars_valid_only": 3431
+}

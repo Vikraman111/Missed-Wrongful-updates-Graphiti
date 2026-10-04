@@ -1,0 +1,40 @@
+# --- Python environments and caches (rebuild with uv from requirements.lock; see README) ---
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Secrets / local settings (never commit) ---
+.env
+*.key
+*.pem
+access_token
+kaggle.json
+
+# --- Raw downloaded datasets (re-download; see README "Data") ---
+data/mab/
+data/longmemeval/
+
+# --- Third-party code cloned or fetched locally (re-clone at the pinned commit; see README) ---
+external/MemoryAgentBench/
+external/longmemeval/
+# keep our patch files
+!external/patches/
+
+# --- Kaggle build artefacts and raw downloads (regenerable; runs are copied into results/) ---
+kaggle/bundle/
+kaggle/dataset/
+kaggle/out/
+kaggle/probe/out/
+
+# --- Large / transient logs ---
+results/queue_local*.log
+*.tmp
+nltk_data/
+
+# --- Editor / OS / tool state ---
+.claude/
+.vscode/
+.idea/
+.DS_Store

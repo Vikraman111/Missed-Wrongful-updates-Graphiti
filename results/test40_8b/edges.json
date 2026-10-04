@@ -1,0 +1,418 @@
+[
+ {
+  "uuid": "be925b8c-bb50-442d-b3de-4d39ecae1cb0",
+  "source": "Mahmoud Abbas",
+  "target": "Fatah",
+  "relation": "CHAIRPERSON_OF",
+  "fact": "Mahmoud Abbas is the chairperson of Fatah.",
+  "valid_at": "2024-01-01T00:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "bd8578fd-e31f-4bdc-8608-8527c49992d4"
+  ]
+ },
+ {
+  "uuid": "0de860c6-e34a-4511-9921-2f9189524ac2",
+  "source": "Amy Winehouse",
+  "target": "Camden Town",
+  "relation": "DIED_IN",
+  "fact": "Amy Winehouse died in the city of Camden Town.",
+  "valid_at": "2024-01-02T00:00:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "67427850-7d1c-41f5-bad4-76ed89566905"
+  ]
+ },
+ {
+  "uuid": "05fac428-4f74-4e65-ac0d-3a79c6b2516d",
+  "source": "Hines Ward",
+  "target": "wide receiver",
+  "relation": "PLAYS_POSITION",
+  "fact": "Hines Ward plays the position of wide receiver.",
+  "valid_at": "2024-01-01T00:03:00+00:00",
+  "invalid_at": "2024-01-01T00:36:00+00:00",
+  "expired_at": "2026-10-04T07:24:22.470777+00:00",
+  "episodes": [
+   "32d401b5-924c-4fce-af8e-71942a462061"
+  ]
+ },
+ {
+  "uuid": "95f115d4-2a12-4737-8502-1364e9219a6f",
+  "source": "Hines Ward",
+  "target": "cornerback",
+  "relation": "PLAYS_POSITION",
+  "fact": "Hines Ward plays the position of cornerback.",
+  "valid_at": "2024-01-01T00:36:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "aab7c6ec-4059-49b7-b66d-0c6097b14910"
+  ]
+ },
+ {
+  "uuid": "96ad1419-7901-403e-88ec-7050e0d5a58d",
+  "source": "Bengaluru",
+  "target": "Asia",
+  "relation": "LOCATED_IN",
+  "fact": "Bengaluru is located in the continent of Asia.",
+  "valid_at": "2024-01-01T00:04:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9e3da7f2-e607-41c3-8f89-f1234b357ea8"
+  ]
+ },
+ {
+  "uuid": "8a99ddd9-c309-4745-8787-fa6e7560d743",
+  "source": "Pedro Pierluisi",
+  "target": "Washington, D.C.",
+  "relation": "WORKS_IN",
+  "fact": "Pedro Pierluisi worked in the city of Washington, D.C.",
+  "valid_at": "2024-01-01T00:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "512b8470-8f76-4398-81bb-dc1a3e79c4d1"
+  ]
+ },
+ {
+  "uuid": "653944b3-3613-4bdf-9e92-0b7311bd458d",
+  "source": "British Broadcasting Corporation",
+  "target": "Tony Hall, Baron Hall of Birkenhead",
+  "relation": "DIRECTOR_OF",
+  "fact": "The director of British Broadcasting Corporation is Tony Hall, Baron Hall of Birkenhead.",
+  "valid_at": "2024-01-01T00:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "df26c548-e1ce-4cef-845d-1b3be12dcdf7"
+  ]
+ },
+ {
+  "uuid": "e13e64cd-77f6-435e-8885-9afbf4cb3a4f",
+  "source": "Victoria Beckham",
+  "target": "David Beckham",
+  "relation": "MARRIED_TO",
+  "fact": "Victoria Beckham is married to David Beckham",
+  "valid_at": "2024-01-01T00:08:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fc68fe78-3a7f-4ffe-a8cb-e2770bf72a5e"
+  ]
+ },
+ {
+  "uuid": "6989f1d7-b757-4a5e-b8d1-66f63b8e01cd",
+  "source": "University of Minnesota",
+  "target": "Minneapolis",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of Minnesota is located in the city of Minneapolis.",
+  "valid_at": "2024-01-01T00:09:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7cddc4ef-2ebd-4f74-879d-c87dc87f5d43"
+  ]
+ },
+ {
+  "uuid": "64e717dd-c7e0-4477-921c-1045adc0e6b6",
+  "source": "A Wizard of Earthsea",
+  "target": "Ursula K. Le Guin",
+  "relation": "AUTHOR_OF",
+  "fact": "A Wizard of Earthsea is authored by Ursula K. Le Guin.",
+  "valid_at": "2024-01-01T00:10:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "80472ee1-ae0a-4e9e-9ce0-a8cf31931910"
+  ]
+ },
+ {
+  "uuid": "cd118d5b-9ec2-4aa3-89cb-f48fa9040dc2",
+  "source": "Ferdinand Marcos",
+  "target": "Imelda Marcos",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Ferdinand Marcos is married to Imelda Marcos.",
+  "valid_at": "2024-01-01T00:11:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3dee6df1-267e-49e4-a9ad-bec03a0d3f2d"
+  ]
+ },
+ {
+  "uuid": "5d466c03-dc76-4f68-b247-7934a25f7771",
+  "source": "University of California, Berkeley",
+  "target": "Berkeley",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of California, Berkeley is located in the city of Berkeley.",
+  "valid_at": "2024-01-01T00:12:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7b61dc0d-c610-4db9-8266-54c8a8ba2095"
+  ]
+ },
+ {
+  "uuid": "f9a7a27a-9dce-40b3-b834-bb9dccacef2b",
+  "source": "Tim Cook",
+  "target": "Apple Inc.",
+  "relation": "IS_CHIEF_EXECUTIVE_OFFICER_OF",
+  "fact": "The chief executive officer of Apple Inc. is Tim Cook.",
+  "valid_at": "2024-01-01T00:13:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b6423967-208b-44d5-9f22-5079dff147f9"
+  ]
+ },
+ {
+  "uuid": "d8df117d-548e-481c-9c49-2535e4cf02ce",
+  "source": "Lisa Leslie",
+  "target": "wide receiver",
+  "relation": "PLAYS_POSITION",
+  "fact": "Lisa Leslie plays the position of center.",
+  "valid_at": "2024-01-01T00:14:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "dbf291c0-47cb-4bb8-a7b9-0651b0bdc599"
+  ]
+ },
+ {
+  "uuid": "04a4ea99-3020-4553-82bc-6d325bd300ef",
+  "source": "Chanel",
+  "target": "Coco Chanel",
+  "relation": "FOUNDED_BY",
+  "fact": "Chanel was founded by Coco Chanel.",
+  "valid_at": "2024-01-01T00:16:00+00:00",
+  "invalid_at": "2024-01-01T00:34:00+00:00",
+  "expired_at": "2026-10-04T07:24:04.904898+00:00",
+  "episodes": [
+   "ebf9a260-3b31-4d44-82b4-1f7f4f4c3eeb"
+  ]
+ },
+ {
+  "uuid": "f2c91262-bdba-4c31-b08e-603779e74026",
+  "source": "Chanel",
+  "target": "Andy Warhol",
+  "relation": "FOUNDED_BY",
+  "fact": "Chanel was founded by Andy Warhol.",
+  "valid_at": "2024-01-01T00:34:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e61dc637-c55e-4edc-8649-b792c0f6fc8a"
+  ]
+ },
+ {
+  "uuid": "c111a4e1-3c93-4d4f-b29c-c094f5167a5d",
+  "source": "Church of Scotland",
+  "target": "John Knox",
+  "relation": "FOUNDED_BY",
+  "fact": "Church of Scotland was founded by John Knox.",
+  "valid_at": "2024-01-01T00:17:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a674e9be-2a24-4a08-9f85-f7a217ed0557"
+  ]
+ },
+ {
+  "uuid": "73d3663b-0f1c-4078-8adf-af157bc0937e",
+  "source": "Slovakia national football team",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Slovakia national football team is associated with the sport of association football.",
+  "valid_at": "2024-01-01T00:18:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3e93538c-13f7-4595-b1a9-f9867c170c6a"
+  ]
+ },
+ {
+  "uuid": "e7b82586-d2f2-4df8-a02b-cf600aaba9f4",
+  "source": "Shingon Buddhism",
+  "target": "K\u016bkai",
+  "relation": "FOUNDED_BY",
+  "fact": "Shingon Buddhism was founded by K\u016bkai.",
+  "valid_at": "2024-01-01T00:20:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "84b27b7c-4483-4eee-8502-c60e64d937ac"
+  ]
+ },
+ {
+  "uuid": "8d8aac5a-665b-4013-8859-8474860edee8",
+  "source": "Tang Empire",
+  "target": "Chang'an",
+  "relation": "HAS_CAPITAL",
+  "fact": "The capital of Tang Empire is Chang'an.",
+  "valid_at": "2024-01-01T00:21:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c6e23685-b03c-47a5-9f5c-d78f70f4fbe8"
+  ]
+ },
+ {
+  "uuid": "1deae9d4-0000-4512-a06f-6290045bc682",
+  "source": "Robert A. Heinlein",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Robert A. Heinlein is a citizen of United States of America.",
+  "valid_at": "2024-01-01T00:22:00+00:00",
+  "invalid_at": "2024-01-01T00:27:00+00:00",
+  "expired_at": "2026-10-04T07:22:57.805119+00:00",
+  "episodes": [
+   "5e5c7abc-a058-4d5e-b6f8-11fc392ca9e2"
+  ]
+ },
+ {
+  "uuid": "24ab0fa1-beca-49b4-81c9-a4c11188f1d4",
+  "source": "United States of America",
+  "target": "Berlin",
+  "relation": "HAS_CAPITAL",
+  "fact": "The capital of Germany is Berlin.",
+  "valid_at": "2024-01-01T00:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7a0d2918-3a6f-4d51-bb00-a0254a0b94ff"
+  ]
+ },
+ {
+  "uuid": "ff4f7e18-9086-41bc-8a72-7aee1a129e2f",
+  "source": "Ferdinand von Richthofen",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Ferdinand von Richthofen is a citizen of Germany.",
+  "valid_at": "2024-01-01T00:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ccf37aed-59dc-4718-8706-94131c00b00c"
+  ]
+ },
+ {
+  "uuid": "6df8c4cf-ac34-42bc-883a-13ba20b02da0",
+  "source": "Aladdin Sane",
+  "target": "David Bowie",
+  "relation": "PERFORMED_BY",
+  "fact": "Aladdin Sane was performed by David Bowie",
+  "valid_at": "2024-01-01T00:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7c4cd0ab-60fe-4caf-aec8-3fb66b787745"
+  ]
+ },
+ {
+  "uuid": "5f34020e-6e26-4d77-831f-abd492e6f204",
+  "source": "Starship Troopers",
+  "target": "Robert A. Heinlein",
+  "relation": "AUTHOR_OF",
+  "fact": "Starship Troopers is authored by Robert A. Heinlein.",
+  "valid_at": "2024-01-01T00:27:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3ac6c33b-552a-4b13-b031-6112089cffd4"
+  ]
+ },
+ {
+  "uuid": "8be6e704-9831-4aab-9198-14ee1745bf29",
+  "source": "Satya Nadella",
+  "target": "Hyderabad",
+  "relation": "BORN_IN",
+  "fact": "Satya Nadella was born in the city of Hyderabad.",
+  "valid_at": "2024-01-01T00:28:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e0f8f490-db57-455a-a763-403375b55b86"
+  ]
+ },
+ {
+  "uuid": "b3990ccb-e606-4729-8eac-97390a9925dc",
+  "source": "Madame du Barry",
+  "target": "Berlin",
+  "relation": "CITIZEN_OF",
+  "fact": "Madame du Barry is a citizen of France.",
+  "valid_at": "2024-01-01T00:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "967c6f18-76c9-4c5b-bf46-2596f6095501"
+  ]
+ },
+ {
+  "uuid": "994d088d-3af4-4e7c-b926-bb9b4eb1cd7f",
+  "source": "Pakistan International Airlines",
+  "target": "Karachi",
+  "relation": "FOUNDED_IN",
+  "fact": "Pakistan International Airlines was founded in the city of Karachi.",
+  "valid_at": "2024-01-01T00:30:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "89ec18a4-226a-4e8d-8895-e3f3bdd46ab3"
+  ]
+ },
+ {
+  "uuid": "af4a4106-1f66-4adc-9364-616db3850d27",
+  "source": "quarterback",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "quarterback is associated with the sport of American football.",
+  "valid_at": "2024-01-01T00:31:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0cdf9ee6-81db-4f2a-b0b4-5a763831e383"
+  ]
+ },
+ {
+  "uuid": "b39aca33-1e16-4e7b-a24f-755866790e4c",
+  "source": "The Witcher",
+  "target": "Andrzej Sapkowski",
+  "relation": "AUTHOR_OF",
+  "fact": "The Witcher is authored by Andrzej Sapkowski.",
+  "valid_at": "2024-01-01T00:32:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "90b803d6-4878-49b4-aab8-67d36740f161"
+  ]
+ },
+ {
+  "uuid": "69c9ef57-57cc-48d3-abe7-59aea0b05054",
+  "source": "Frank Zappa",
+  "target": "London",
+  "relation": "DIED_IN",
+  "fact": "Frank Zappa died in the city of Los Angeles.",
+  "valid_at": "2024-01-01T00:37:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6861c577-3836-47d9-9c60-ee06f17cb60a"
+  ]
+ },
+ {
+  "uuid": "36d4a1aa-cc61-49b5-94f9-4edfa2a718f9",
+  "source": "Henri Gr\u00e9goire",
+  "target": "Berlin",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Henri Gr\u00e9goire is a citizen of France.",
+  "valid_at": "2024-01-01T00:39:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9d515447-7ffe-42bc-b708-120525c55cc6"
+  ]
+ }
+]

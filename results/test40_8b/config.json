@@ -1,0 +1,16 @@
+{
+ "run_id": "test40_8b",
+ "protocol": "fair_one_fact_per_episode",
+ "source": "factconsolidation_sh_6k",
+ "n_facts": 40,
+ "entity_types": true,
+ "llm_model": "qwen3-8b-12k",
+ "embed_model": "nomic-embed-text",
+ "graphiti_core": "0.30.2",
+ "semaphore_limit": "4",
+ "base_time": "2024-01-01T00:00:00+00:00",
+ "started": "2026-10-04T05:17:55.334370+00:00",
+ "git_or_harness_note": "no git repo",
+ "finished": "2026-10-04T07:24:50.995412+00:00",
+ "wall_minutes": 126.9
+}

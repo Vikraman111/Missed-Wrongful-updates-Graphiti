@@ -1,0 +1,135 @@
+{
+ "summary": {
+  "run": "test40_8b",
+  "answer_model": "qwen3-8b-12k",
+  "metric": "substring_exact_match (MAB)",
+  "accuracy_all": 0.2,
+  "accuracy_valid_only": 0.2,
+  "mean_context_chars_all": 2410,
+  "mean_context_chars_valid_only": 2394
+ },
+ "all": [
+  {
+   "qi": 0,
+   "question": "Which sport is goaltender associated with?",
+   "gold": [
+    "pesäpallo"
+   ],
+   "prediction": "The provided knowledge pool does not mention goaltender.",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 1,
+   "context_chars": 2667
+  },
+  {
+   "qi": 1,
+   "question": "What is Nobuhiro Watsuki famous for?",
+   "gold": [
+    "The Fairly OddParents"
+   ],
+   "prediction": "Answer: Nobuhiro Watsuki is famous for creating the manga series \"Rurouni Kenshin.\"",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2161
+  },
+  {
+   "qi": 2,
+   "question": "Which country was rugby union created in?",
+   "gold": [
+    "India"
+   ],
+   "prediction": "Answer: France",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 1,
+   "context_chars": 2613
+  },
+  {
+   "qi": 3,
+   "question": "What is Ferdowsi famous for?",
+   "gold": [
+    "Shahnameh"
+   ],
+   "prediction": "Answer: Ferdowsi is famous for composing the Shahnameh.",
+   "correct": true,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2078
+  },
+  {
+   "qi": 4,
+   "question": "Which university was Joan Didion educated at?",
+   "gold": [
+    "University of California, Berkeley"
+   ],
+   "prediction": "Answer: The provided knowledge pool does not mention Joan Didion or the university she was educated at.",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 1,
+   "context_chars": 2532
+  }
+ ],
+ "valid_only": [
+  {
+   "qi": 0,
+   "question": "Which sport is goaltender associated with?",
+   "gold": [
+    "pesäpallo"
+   ],
+   "prediction": "The provided knowledge pool does not mention goaltender.",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2633
+  },
+  {
+   "qi": 1,
+   "question": "What is Nobuhiro Watsuki famous for?",
+   "gold": [
+    "The Fairly OddParents"
+   ],
+   "prediction": "Answer: Nobuhiro Watsuki is famous for creating the manga series \"Rurouni Kenshin.\"",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2161
+  },
+  {
+   "qi": 2,
+   "question": "Which country was rugby union created in?",
+   "gold": [
+    "India"
+   ],
+   "prediction": "Answer: The provided knowledge pool does not specify the country where rugby union was created.",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2574
+  },
+  {
+   "qi": 3,
+   "question": "What is Ferdowsi famous for?",
+   "gold": [
+    "Shahnameh"
+   ],
+   "prediction": "Answer: Ferdowsi is famous for composing the Shahnameh.",
+   "correct": true,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2078
+  },
+  {
+   "qi": 4,
+   "question": "Which university was Joan Didion educated at?",
+   "gold": [
+    "University of California, Berkeley"
+   ],
+   "prediction": "Answer: The provided knowledge pool does not mention which university Joan Didion was educated at.",
+   "correct": false,
+   "n_edges": 10,
+   "n_invalid_edges": 0,
+   "context_chars": 2526
+  }
+ ]
+}

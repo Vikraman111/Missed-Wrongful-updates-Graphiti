@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "run": "test40_8b",
+  "facts_ingested": 40,
+  "episode_errors": 0,
+  "edges": 32,
+  "edges_matched_to_facts": 32,
+  "facts_extracted": 32,
+  "extraction_rate": 0.8,
+  "pairs": 2,
+  "pair_outcomes": {
+   "caught": 2
+  },
+  "missed_update_rate_given_both_extracted": 0.0,
+  "new_fact_wrongly_invalidated": 0,
+  "facts_that_should_stay_valid_extracted": 30,
+  "wrongful_invalidations": 1,
+  "wrongful_invalidation_rate": 0.033,
+  "edge_valid_at": {
+   "own_reference_time": 31,
+   "other_time": 1
+  },
+  "llm_calls": 156,
+  "llm_parse_failures": 0,
+  "wrongful_serials": [
+   22
+  ]
+ },
+ "pairs": [
+  {
+   "old": 3,
+   "new": 36,
+   "outcome": "caught"
+  },
+  {
+   "old": 16,
+   "new": 34,
+   "outcome": "caught"
+  }
+ ]
+}

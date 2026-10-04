@@ -1,0 +1,97 @@
+--- a/graphiti_core/utils/maintenance/edge_operations.py
++++ b/graphiti_core/utils/maintenance/edge_operations.py
+@@ -15,6 +15,7 @@
+ """
+ 
+ import logging
++import re
+ from datetime import datetime
+ from time import time
+ 
+@@ -535,6 +536,52 @@
+     return resolved_edges, invalidated_edges, new_edges
+ 
+ 
++def _relation_key(name: str) -> str:
++    """Fold case and separators: `MIGRATED_OFF`, `migrated-off` and `Migrated Off` all match."""
++    return re.sub(r'[\s_-]+', '', name or '').casefold()
++
++
++# --- Tolerant replaceability (this study; builds on PR #1729's _could_replace) -----------------
++# PR #1729 requires the same relation name after case/separator folding and the shared endpoint in the
++# same position. LLM extraction names relations inconsistently (LOCATED_IN vs IS_LOCATED_IN, DIRECTOR_OF
++# vs DIRECTS) and flips direction (A -AUTHOR_OF-> B vs B -AUTHOR_OF-> C), which blocks real updates.
++# Keep the structural guard (a shared entity) but compare relation names by content tokens.
++_REL_STOPWORDS = {
++    'is', 'was', 'are', 'were', 'be', 'been', 'being', 'has', 'have', 'had', 'does', 'did', 'the', 'a', 'an',
++    'of', 'in', 'at', 'by', 'for', 'to', 'on', 'as', 'with', 'from', 'into', 'currently',
++}
++
++
++def _relation_tokens(name: str) -> list[str]:
++    return [t for t in re.split(r'[\s_\-]+', (name or '').casefold()) if t and t not in _REL_STOPWORDS]
++
++
++def _tokens_match(x: str, y: str) -> bool:
++    # exact, or a shared 5-character stem (direct/directs/director, locate/located/location)
++    return x == y or (min(len(x), len(y)) >= 5 and x[:5] == y[:5])
++
++
++def _relations_similar(a: str, b: str) -> bool:
++    ta, tb = _relation_tokens(a), _relation_tokens(b)
++    if not ta or not tb:
++        return _relation_key(a) == _relation_key(b)
++    small, large = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
++    matched = sum(1 for x in small if any(_tokens_match(x, y) for y in large))
++    return matched / len(large) >= 0.5
++
++
++def _could_replace(candidate: EntityEdge, resolved_edge: EntityEdge) -> bool:
++    """True when `resolved_edge` can plausibly replace `candidate`: same two entities (either direction),
++    or one shared entity (either position) with a similar relation name."""
++    candidate_pair = {candidate.source_node_uuid, candidate.target_node_uuid}
++    resolved_pair = {resolved_edge.source_node_uuid, resolved_edge.target_node_uuid}
++    if candidate_pair == resolved_pair:
++        return True
++    if candidate_pair & resolved_pair:
++        return _relations_similar(candidate.name, resolved_edge.name)
++    return False
++
++
+ def resolve_edge_contradictions(
+     resolved_edge: EntityEdge, invalidation_candidates: list[EntityEdge]
+ ) -> list[EntityEdge]:
+@@ -564,7 +611,16 @@
+         elif (
+             edge_valid_at_utc is not None
+             and resolved_edge_valid_at_utc is not None
+-            and edge_valid_at_utc < resolved_edge_valid_at_utc
++            and (
++                edge_valid_at_utc < resolved_edge_valid_at_utc
++                # tie-break (this study): equal valid_at -> the later-arriving fact supersedes
++                or (
++                    edge_valid_at_utc == resolved_edge_valid_at_utc
++                    and edge.created_at is not None
++                    and resolved_edge.created_at is not None
++                    and ensure_utc(edge.created_at) < ensure_utc(resolved_edge.created_at)
++                )
++            )
+         ):
+             edge.invalid_at = resolved_edge.valid_at
+             edge.expired_at = edge.expired_at if edge.expired_at is not None else utc_now()
+@@ -775,6 +831,15 @@
+                 # From FACT INVALIDATION CANDIDATES (adjust index by offset)
+                 invalidation_candidates.append(existing_edges[idx - invalidation_idx_offset])
+ 
++    # The LLM judges bare fact strings, so it can flag facts that merely mention a shared
++    # entity. Filtering here covers both downstream paths: retiring the candidate edge and
++    # back-dating (`invalid_at`) the new edge.
++    invalidation_candidates = [
++        candidate
++        for candidate in invalidation_candidates
++        if _could_replace(candidate, resolved_edge)
++    ]
++
+     # Only extract structured attributes if the edge's relation_type matches an allowed custom type
+     # AND the edge model exists for this node pair signature
+     edge_model = edge_type_candidates.get(resolved_edge.name) if edge_type_candidates else None

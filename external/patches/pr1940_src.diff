@@ -1,0 +1,168 @@
+diff --git a/graphiti_core/graphiti.py b/graphiti_core/graphiti.py
+index 237ee07a41..113cb623f6 100644
+--- a/graphiti_core/graphiti.py
++++ b/graphiti_core/graphiti.py
+@@ -91,6 +91,7 @@
+ from graphiti_core.utils.maintenance.edge_operations import (
+     build_episodic_edges,
+     extract_edges,
++    merge_edge_invalidation_candidates,
+     resolve_extracted_edge,
+     resolve_extracted_edges,
+ )
+@@ -1786,7 +1787,7 @@ async def add_triplet(
+                 search_filter=SearchFilters(edge_uuids=[edge.uuid for edge in valid_edges]),
+             )
+         ).edges
+-        existing_edges = (
++        searched_invalidation_edges = (
+             await search(
+                 self.clients,
+                 edge.fact,
+@@ -1795,6 +1796,11 @@ async def add_triplet(
+                 search_filter=SearchFilters(),
+             )
+         ).edges
++        existing_edges = merge_edge_invalidation_candidates(
++            related_edges,
++            searched_invalidation_edges,
++            valid_edges,
++        )
+ 
+         resolved_edge, invalidated_edges, _ = await resolve_extracted_edge(
+             self.llm_client,
+diff --git a/graphiti_core/prompts/dedupe_edges.py b/graphiti_core/prompts/dedupe_edges.py
+index bfc46a6fb6..67ef39358a 100644
+--- a/graphiti_core/prompts/dedupe_edges.py
++++ b/graphiti_core/prompts/dedupe_edges.py
+@@ -28,7 +28,12 @@ class EdgeDuplicate(BaseModel):
+     )
+     contradicted_facts: list[int] = Field(
+         ...,
+-        description='List of idx values of contradicted facts (from full idx range). Empty list if none.',
++        description=(
++            'List of idx values of facts the new fact contradicts, from the full idx range. '
++            'Ending or negating a state contradicts that state even when the relation name differs '
++            '(for example "removed from" or "released from" contradicts "assigned to"). '
++            'Empty list if none.'
++        ),
+     )
+ 
+ 
+@@ -79,6 +84,8 @@ def resolve_edge(context: dict[str, Any]) -> list[Message]:
+ 2. CONTRADICTION DETECTION:
+    - Determine which facts the NEW FACT contradicts from either list.
+    - A fact from EXISTING FACTS can be both a duplicate AND contradicted (e.g., semantically the same but the new fact updates/supersedes it).
++   - A new fact contradicts an existing fact when they cannot both be true. Ending or negating a state contradicts that state even if the relation name differs: "removed from", "released from", "no longer", or "left" contradicts an open "assigned to" (or similar) fact about the same entities.
++   - Unrelated facts, and distinct events that can both be true, are not contradictions.
+    - Return all contradicted idx values in contradicted_facts.
+    - If no contradictions, return an empty list for contradicted_facts.
+ 
+@@ -94,6 +101,14 @@ def resolve_edge(context: dict[str, Any]) -> list[Message]:
+ EXISTING FACT: idx=2, "Bob ran 5 miles on Tuesday"
+ NEW FACT: "Bob ran 3 miles on Wednesday"
+ Result: duplicate_facts=[], contradicted_facts=[] (different events on different days — neither duplicate nor contradiction)
++
++EXISTING FACT: idx=3, "Kiran is assigned to project A"
++NEW FACT: "Kiran was removed from project A"
++Result: duplicate_facts=[], contradicted_facts=[3] (the removal ends the assignment — contradiction, NOT a duplicate and NOT an unrelated event)
++
++EXISTING FACT: idx=4, "Kiran is assigned to project A"
++NEW FACT: "Kiran likes coffee"
++Result: duplicate_facts=[], contradicted_facts=[] (unrelated fact — do not contradict the assignment)
+ </EXAMPLE>
+ """,
+         ),
+diff --git a/graphiti_core/utils/maintenance/edge_operations.py b/graphiti_core/utils/maintenance/edge_operations.py
+index 7d87af202a..719507e315 100644
+--- a/graphiti_core/utils/maintenance/edge_operations.py
++++ b/graphiti_core/utils/maintenance/edge_operations.py
+@@ -322,6 +322,35 @@ async def extract_edges(
+     return edges
+ 
+ 
++def merge_edge_invalidation_candidates(
++    related_edges: list[EntityEdge],
++    searched_edges: list[EntityEdge],
++    same_endpoint_edges: list[EntityEdge],
++) -> list[EntityEdge]:
++    """Build the contradiction pool for one extracted edge.
++
++    Hybrid search ranks by similarity, so a negation such as "removed from"
++    can miss the open "assigned to" fact between the same entities. Those
++    open same-endpoint facts are still contradiction candidates. Facts already
++    listed for duplicate detection are not repeated here.
++    """
++    seen = {edge.uuid for edge in related_edges}
++    candidates: list[EntityEdge] = []
++    for edge in searched_edges:
++        if edge.uuid in seen:
++            continue
++        seen.add(edge.uuid)
++        candidates.append(edge)
++    for edge in same_endpoint_edges:
++        # Already-ended facts stay out of this fallback. Search can still
++        # return them when they are genuinely similar.
++        if edge.uuid in seen or edge.invalid_at is not None:
++            continue
++        seen.add(edge.uuid)
++        candidates.append(edge)
++    return candidates
++
++
+ async def resolve_extracted_edges(
+     clients: GraphitiClients,
+     extracted_edges: list[EntityEdge],
+@@ -417,17 +446,21 @@ async def resolve_extracted_edges(
+         ]
+     )
+ 
+-    # Remove duplicates: if an edge appears in both duplicate candidates and invalidation candidates,
+-    # keep it only in duplicate candidates
+-    edge_invalidation_candidates: list[list[EntityEdge]] = []
+-    for related_edges, invalidation_result in zip(
+-        related_edges_lists, edge_invalidation_candidate_results, strict=True
+-    ):
+-        related_uuids = {edge.uuid for edge in related_edges}
+-        deduplicated = [
+-            edge for edge in invalidation_result.edges if edge.uuid not in related_uuids
+-        ]
+-        edge_invalidation_candidates.append(deduplicated)
++    # Keep an edge in only one list. Duplicate candidates win. Open facts between
++    # the same endpoints are included even when search did not rank them.
++    edge_invalidation_candidates: list[list[EntityEdge]] = [
++        merge_edge_invalidation_candidates(
++            related_edges,
++            invalidation_result.edges,
++            between_edges,
++        )
++        for related_edges, invalidation_result, between_edges in zip(
++            related_edges_lists,
++            edge_invalidation_candidate_results,
++            valid_edges_list,
++            strict=True,
++        )
++    ]
+ 
+     logger.debug(
+         f'Related edges: {[e.uuid for edges_lst in related_edges_lists for e in edges_lst]}'
+@@ -569,6 +602,19 @@ def resolve_edge_contradictions(
+             edge.invalid_at = resolved_edge.valid_at
+             edge.expired_at = edge.expired_at if edge.expired_at is not None else utc_now()
+             invalidated_edges.append(edge)
++        elif (
++            # End-only negation ("removed from", "released from") stores the time
++            # the prior fact stopped in invalid_at and often has no valid_at.
++            # Do not extend an interval that already ends at or before that time.
++            resolved_edge_valid_at_utc is None
++            and edge_valid_at_utc is not None
++            and resolved_edge_invalid_at_utc is not None
++            and edge_valid_at_utc < resolved_edge_invalid_at_utc
++            and (edge_invalid_at_utc is None or edge_invalid_at_utc > resolved_edge_invalid_at_utc)
++        ):
++            edge.invalid_at = resolved_edge.invalid_at
++            edge.expired_at = edge.expired_at if edge.expired_at is not None else utc_now()
++            invalidated_edges.append(edge)
+ 
+     return invalidated_edges
+ 

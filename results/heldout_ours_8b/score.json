@@ -1,0 +1,887 @@
+{
+ "summary": {
+  "run": "heldout_ours_8b",
+  "facts_ingested": 455,
+  "episode_errors": 0,
+  "edges": 304,
+  "edges_matched_to_facts": 303,
+  "facts_extracted": 303,
+  "extraction_rate": 0.666,
+  "pairs": 158,
+  "pair_outcomes": {
+   "caught": 86,
+   "new_not_extracted": 18,
+   "old_not_extracted": 12,
+   "missed:llm_no_flag": 1,
+   "neither_extracted": 36,
+   "caught_by_other_fact": 1,
+   "missed:other": 4
+  },
+  "missed_update_rate_given_both_extracted": 0.054,
+  "new_fact_wrongly_invalidated": 7,
+  "facts_that_should_stay_valid_extracted": 193,
+  "wrongful_invalidations": 7,
+  "wrongful_invalidation_rate": 0.036,
+  "wrongful_killer_kind": {
+   "shares_entity": 7
+  },
+  "edge_valid_at": {
+   "own_reference_time": 300,
+   "other_time": 3
+  },
+  "llm_calls": 1687,
+  "llm_parse_failures": 0,
+  "wrongful_serials": [
+   223,
+   651,
+   844,
+   1212,
+   1239,
+   1364,
+   1781
+  ]
+ },
+ "pairs": [
+  {
+   "old": 6,
+   "new": 1445,
+   "outcome": "caught"
+  },
+  {
+   "old": 29,
+   "new": 2245,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 49,
+   "new": 1527,
+   "outcome": "caught"
+  },
+  {
+   "old": 56,
+   "new": 2262,
+   "outcome": "caught"
+  },
+  {
+   "old": 71,
+   "new": 1964,
+   "outcome": "caught"
+  },
+  {
+   "old": 76,
+   "new": 1786,
+   "outcome": "caught"
+  },
+  {
+   "old": 89,
+   "new": 1209,
+   "outcome": "caught"
+  },
+  {
+   "old": 91,
+   "new": 1683,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 92,
+   "new": 1278,
+   "outcome": "caught"
+  },
+  {
+   "old": 120,
+   "new": 483,
+   "outcome": "missed:llm_no_flag"
+  },
+  {
+   "old": 121,
+   "new": 551,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 123,
+   "new": 1996,
+   "outcome": "caught_by_other_fact"
+  },
+  {
+   "old": 124,
+   "new": 2039,
+   "outcome": "caught"
+  },
+  {
+   "old": 125,
+   "new": 375,
+   "outcome": "caught"
+  },
+  {
+   "old": 126,
+   "new": 1766,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 130,
+   "new": 404,
+   "outcome": "caught"
+  },
+  {
+   "old": 135,
+   "new": 1021,
+   "outcome": "caught"
+  },
+  {
+   "old": 137,
+   "new": 413,
+   "outcome": "caught"
+  },
+  {
+   "old": 146,
+   "new": 1475,
+   "outcome": "caught"
+  },
+  {
+   "old": 159,
+   "new": 561,
+   "outcome": "caught"
+  },
+  {
+   "old": 163,
+   "new": 329,
+   "outcome": "caught"
+  },
+  {
+   "old": 164,
+   "new": 717,
+   "outcome": "caught"
+  },
+  {
+   "old": 168,
+   "new": 1842,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 177,
+   "new": 907,
+   "outcome": "caught"
+  },
+  {
+   "old": 186,
+   "new": 223,
+   "outcome": "caught"
+  },
+  {
+   "old": 201,
+   "new": 1946,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 203,
+   "new": 334,
+   "outcome": "missed:other"
+  },
+  {
+   "old": 217,
+   "new": 595,
+   "outcome": "caught"
+  },
+  {
+   "old": 248,
+   "new": 1469,
+   "outcome": "caught"
+  },
+  {
+   "old": 249,
+   "new": 1961,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 258,
+   "new": 1901,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 268,
+   "new": 651,
+   "outcome": "caught"
+  },
+  {
+   "old": 273,
+   "new": 2143,
+   "outcome": "caught"
+  },
+  {
+   "old": 275,
+   "new": 844,
+   "outcome": "caught"
+  },
+  {
+   "old": 283,
+   "new": 1675,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 292,
+   "new": 582,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 297,
+   "new": 1465,
+   "outcome": "caught"
+  },
+  {
+   "old": 312,
+   "new": 2090,
+   "outcome": "caught"
+  },
+  {
+   "old": 314,
+   "new": 1138,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 330,
+   "new": 1319,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 348,
+   "new": 1244,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 350,
+   "new": 767,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 353,
+   "new": 1001,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 371,
+   "new": 1496,
+   "outcome": "caught"
+  },
+  {
+   "old": 382,
+   "new": 2156,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 387,
+   "new": 750,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 388,
+   "new": 1379,
+   "outcome": "caught"
+  },
+  {
+   "old": 392,
+   "new": 1484,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 405,
+   "new": 2004,
+   "outcome": "caught"
+  },
+  {
+   "old": 442,
+   "new": 2008,
+   "outcome": "caught"
+  },
+  {
+   "old": 450,
+   "new": 714,
+   "outcome": "caught"
+  },
+  {
+   "old": 462,
+   "new": 1669,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 473,
+   "new": 1263,
+   "outcome": "caught"
+  },
+  {
+   "old": 482,
+   "new": 2300,
+   "outcome": "caught"
+  },
+  {
+   "old": 486,
+   "new": 1145,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 496,
+   "new": 1974,
+   "outcome": "caught"
+  },
+  {
+   "old": 506,
+   "new": 2197,
+   "outcome": "caught"
+  },
+  {
+   "old": 509,
+   "new": 1798,
+   "outcome": "caught"
+  },
+  {
+   "old": 510,
+   "new": 1167,
+   "outcome": "caught"
+  },
+  {
+   "old": 528,
+   "new": 1605,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 535,
+   "new": 1781,
+   "outcome": "caught"
+  },
+  {
+   "old": 541,
+   "new": 822,
+   "outcome": "caught"
+  },
+  {
+   "old": 543,
+   "new": 728,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 580,
+   "new": 1426,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 606,
+   "new": 1615,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 612,
+   "new": 883,
+   "outcome": "caught"
+  },
+  {
+   "old": 632,
+   "new": 1679,
+   "outcome": "caught"
+  },
+  {
+   "old": 635,
+   "new": 1129,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 644,
+   "new": 1515,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 650,
+   "new": 1490,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 662,
+   "new": 1881,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 665,
+   "new": 1304,
+   "outcome": "caught"
+  },
+  {
+   "old": 688,
+   "new": 1364,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 690,
+   "new": 857,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 706,
+   "new": 2066,
+   "outcome": "caught"
+  },
+  {
+   "old": 712,
+   "new": 1065,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 715,
+   "new": 1612,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 719,
+   "new": 1763,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 734,
+   "new": 1238,
+   "outcome": "caught"
+  },
+  {
+   "old": 759,
+   "new": 1552,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 765,
+   "new": 2199,
+   "outcome": "caught"
+  },
+  {
+   "old": 794,
+   "new": 2088,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 807,
+   "new": 1874,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 815,
+   "new": 1575,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 816,
+   "new": 1955,
+   "outcome": "caught"
+  },
+  {
+   "old": 821,
+   "new": 1194,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 832,
+   "new": 1352,
+   "outcome": "caught"
+  },
+  {
+   "old": 841,
+   "new": 2002,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 851,
+   "new": 864,
+   "outcome": "caught"
+  },
+  {
+   "old": 859,
+   "new": 1314,
+   "outcome": "caught"
+  },
+  {
+   "old": 878,
+   "new": 1827,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 885,
+   "new": 1239,
+   "outcome": "caught"
+  },
+  {
+   "old": 893,
+   "new": 1911,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 904,
+   "new": 1505,
+   "outcome": "caught"
+  },
+  {
+   "old": 924,
+   "new": 2140,
+   "outcome": "caught"
+  },
+  {
+   "old": 935,
+   "new": 1694,
+   "outcome": "caught"
+  },
+  {
+   "old": 948,
+   "new": 1180,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 950,
+   "new": 1790,
+   "outcome": "caught"
+  },
+  {
+   "old": 959,
+   "new": 2210,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 962,
+   "new": 1651,
+   "outcome": "caught"
+  },
+  {
+   "old": 965,
+   "new": 1531,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 972,
+   "new": 1819,
+   "outcome": "caught"
+  },
+  {
+   "old": 1040,
+   "new": 1882,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1046,
+   "new": 1185,
+   "outcome": "caught"
+  },
+  {
+   "old": 1052,
+   "new": 1973,
+   "outcome": "missed:other"
+  },
+  {
+   "old": 1064,
+   "new": 1370,
+   "outcome": "caught"
+  },
+  {
+   "old": 1069,
+   "new": 1290,
+   "outcome": "caught"
+  },
+  {
+   "old": 1081,
+   "new": 1212,
+   "outcome": "caught"
+  },
+  {
+   "old": 1085,
+   "new": 1386,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1091,
+   "new": 1607,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1104,
+   "new": 1474,
+   "outcome": "caught"
+  },
+  {
+   "old": 1105,
+   "new": 2131,
+   "outcome": "caught"
+  },
+  {
+   "old": 1139,
+   "new": 1811,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1147,
+   "new": 2273,
+   "outcome": "caught"
+  },
+  {
+   "old": 1148,
+   "new": 2013,
+   "outcome": "caught"
+  },
+  {
+   "old": 1158,
+   "new": 1859,
+   "outcome": "caught"
+  },
+  {
+   "old": 1172,
+   "new": 2034,
+   "outcome": "caught"
+  },
+  {
+   "old": 1182,
+   "new": 1259,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1195,
+   "new": 2084,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1222,
+   "new": 2005,
+   "outcome": "caught"
+  },
+  {
+   "old": 1227,
+   "new": 1945,
+   "outcome": "caught"
+  },
+  {
+   "old": 1235,
+   "new": 2135,
+   "outcome": "caught"
+  },
+  {
+   "old": 1265,
+   "new": 1805,
+   "outcome": "missed:other"
+  },
+  {
+   "old": 1275,
+   "new": 1387,
+   "outcome": "caught"
+  },
+  {
+   "old": 1292,
+   "new": 2274,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1294,
+   "new": 1323,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1298,
+   "new": 1965,
+   "outcome": "caught"
+  },
+  {
+   "old": 1369,
+   "new": 1856,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 1391,
+   "new": 1437,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1439,
+   "new": 1831,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1482,
+   "new": 1836,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1498,
+   "new": 2209,
+   "outcome": "caught"
+  },
+  {
+   "old": 1516,
+   "new": 2290,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1529,
+   "new": 1584,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 1536,
+   "new": 1696,
+   "outcome": "caught"
+  },
+  {
+   "old": 1544,
+   "new": 2263,
+   "outcome": "missed:other"
+  },
+  {
+   "old": 1564,
+   "new": 2059,
+   "outcome": "caught"
+  },
+  {
+   "old": 1574,
+   "new": 2076,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1582,
+   "new": 2065,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 1585,
+   "new": 2120,
+   "outcome": "caught"
+  },
+  {
+   "old": 1609,
+   "new": 2166,
+   "outcome": "caught"
+  },
+  {
+   "old": 1631,
+   "new": 2111,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1645,
+   "new": 1746,
+   "outcome": "caught"
+  },
+  {
+   "old": 1657,
+   "new": 1727,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1667,
+   "new": 1984,
+   "outcome": "caught"
+  },
+  {
+   "old": 1690,
+   "new": 2099,
+   "outcome": "caught"
+  },
+  {
+   "old": 1704,
+   "new": 2285,
+   "outcome": "caught"
+  },
+  {
+   "old": 1716,
+   "new": 2212,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1761,
+   "new": 1849,
+   "outcome": "caught"
+  },
+  {
+   "old": 1767,
+   "new": 2138,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 1782,
+   "new": 2202,
+   "outcome": "caught"
+  },
+  {
+   "old": 1861,
+   "new": 2225,
+   "outcome": "caught"
+  },
+  {
+   "old": 1927,
+   "new": 2125,
+   "outcome": "caught"
+  },
+  {
+   "old": 1980,
+   "new": 2306,
+   "outcome": "caught"
+  },
+  {
+   "old": 2030,
+   "new": 2276,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 2040,
+   "new": 2108,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 2075,
+   "new": 2188,
+   "outcome": "caught"
+  },
+  {
+   "old": 2272,
+   "new": 2281,
+   "outcome": "caught"
+  }
+ ],
+ "wrongful": [
+  {
+   "victim": 651,
+   "killers": [
+    2188
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 1212,
+   "killers": [
+    2188
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 1239,
+   "killers": [
+    2207
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 223,
+   "killers": [
+    885
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 1781,
+   "killers": [
+    2188
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 844,
+   "killers": [
+    1805
+   ],
+   "kind": "shares_entity"
+  },
+  {
+   "victim": 1364,
+   "killers": [
+    1860
+   ],
+   "kind": "shares_entity"
+  }
+ ]
+}

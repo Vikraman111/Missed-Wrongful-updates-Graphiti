@@ -1,0 +1,74 @@
+[1/455] serial 0 ok | elapsed 2.3 min
+Source entity not found in nodes for edge relation: EDUCATED_AT
+[26/455] serial 25 ok | elapsed 13.2 min
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+[51/455] serial 50 ok | elapsed 23.9 min
+[76/455] serial 75 ok | elapsed 35.2 min
+Target entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF_STATE_OF
+Target entity not found in nodes for edge relation: IS_PRIME_MINISTER_OF
+Target entity not found in nodes for edge relation: TYPE_OF_MUSIC_PLAYED
+[101/455] serial 100 ok | elapsed 46.0 min
+Target entity not found in nodes for edge relation: IS_CHIEF_EXECUTIVE_OFFICER_OF
+Target entity not found in nodes for edge relation: OFFICIAL_LANGUAGE_OF
+Target entity not found in nodes for edge relation: SPEAKS_LANGUAGE
+[126/455] serial 125 ok | elapsed 56.5 min
+Target entity not found in nodes for edge relation: WORKS_IN_FIELD
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF
+Source entity not found in nodes for edge relation: EDUCATED_AT
+[151/455] serial 150 ok | elapsed 66.9 min
+Target entity not found in nodes for edge relation: WORKS_IN
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_OF
+Source entity not found in nodes for edge relation: CREATED_IN
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+[176/455] serial 175 ok | elapsed 77.0 min
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: SPEAKS_LANGUAGE
+Source entity not found in nodes for edge relation: CAPITAL_OF
+Target entity not found in nodes for edge relation: AUTHOR_OF
+[201/455] serial 200 ok | elapsed 86.6 min
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+Source entity not found in nodes for edge relation: EDUCATED_AT
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+[226/455] serial 225 ok | elapsed 96.3 min
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: PLAYS_TYPE_OF_MUSIC
+Target entity not found in nodes for edge relation: IS_HEAD_OF_STATE_IN
+[251/455] serial 250 ok | elapsed 105.8 min
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: WORKS_IN_FIELD
+Target entity not found in nodes for edge relation: PLAYS_POSITION_OF
+Target entity not found in nodes for edge relation: IS_CHIEF_EXECUTIVE_OFFICER_OF
+[276/455] serial 275 ok | elapsed 115.7 min
+Target entity not found in nodes for edge relation: PLAYS_MUSIC_TYPE
+Source entity not found in nodes for edge relation: FOUNDED_BY
+[301/455] serial 300 ok | elapsed 125.5 min
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: WORKS_IN
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+[326/455] serial 325 ok | elapsed 134.7 min
+Source entity not found in nodes for edge relation: EDUCATED_AT
+[351/455] serial 350 ok | elapsed 144.6 min
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+Source entity not found in nodes for edge relation: ASSOCIATED_WITH
+Target entity not found in nodes for edge relation: WORKS_IN_FIELD_OF
+Target entity not found in nodes for edge relation: IS_CITIZEN_OF
+Target entity not found in nodes for edge relation: CURRENT_HEAD_OF_GOVERNMENT
+[376/455] serial 375 ok | elapsed 153.7 min
+Target entity not found in nodes for edge relation: OFFICIAL_LANGUAGE
+Source entity not found in nodes for edge relation: CAPITAL_OF
+Source entity not found in nodes for edge relation: CHIEF_EXECUTIVE_OFFICER_OF
+[401/455] serial 400 ok | elapsed 163.3 min
+Target entity not found in nodes for edge relation: WORKS_IN_FIELD
+Target entity not found in nodes for edge relation: IS_AFFILIATED_WITH
+[426/455] serial 425 ok | elapsed 172.7 min
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+Target entity not found in nodes for edge relation: PLAYS_POSITION_OF
+Source entity not found in nodes for edge relation: CAPITAL_OF
+[451/455] serial 450 ok | elapsed 181.8 min
+Target entity not found in nodes for edge relation: IS_HEAD_OF
+done: 407 edges, 183.3 min -> results/kg_base_14b_6k

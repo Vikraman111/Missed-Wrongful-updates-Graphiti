@@ -1,0 +1,505 @@
+{
+ "summary": {
+  "run": "mabchunk_8b_6k",
+  "facts_ingested": 319,
+  "episode_errors": 0,
+  "edges": 164,
+  "edges_matched_to_facts": 130,
+  "facts_extracted": 128,
+  "extraction_rate": 0.401,
+  "pairs": 76,
+  "pair_outcomes": {
+   "new_not_extracted": 22,
+   "missed:no_candidates": 1,
+   "old_not_extracted": 16,
+   "neither_extracted": 30,
+   "missed:timestamp_rule": 2,
+   "missed:llm_no_flag": 4,
+   "caught_by_other_fact": 1
+  },
+  "missed_update_rate_given_both_extracted": 0.875,
+  "new_fact_wrongly_invalidated": 7,
+  "facts_that_should_stay_valid_extracted": 98,
+  "wrongful_invalidations": 14,
+  "wrongful_invalidation_rate": 0.143,
+  "wrongful_killer_kind": {
+   "killer_unknown": 14
+  },
+  "edge_valid_at": {
+   "other_time": 74,
+   "own_reference_time": 56
+  },
+  "llm_calls": 105,
+  "llm_parse_failures": 1,
+  "wrongful_serials": [
+   77,
+   314,
+   318,
+   326,
+   331,
+   334,
+   337,
+   339,
+   383,
+   387,
+   398,
+   399,
+   412,
+   416
+  ]
+ },
+ "pairs": [
+  {
+   "old": 3,
+   "new": 36,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 6,
+   "new": 434,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 7,
+   "new": 428,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 12,
+   "new": 114,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 14,
+   "new": 169,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 16,
+   "new": 34,
+   "outcome": "missed:no_candidates"
+  },
+  {
+   "old": 19,
+   "new": 446,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 24,
+   "new": 386,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 27,
+   "new": 344,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 29,
+   "new": 123,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 31,
+   "new": 50,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 35,
+   "new": 417,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 37,
+   "new": 51,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 40,
+   "new": 43,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 41,
+   "new": 435,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 42,
+   "new": 329,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 47,
+   "new": 385,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 48,
+   "new": 49,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 54,
+   "new": 445,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 55,
+   "new": 441,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 56,
+   "new": 440,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 57,
+   "new": 150,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 58,
+   "new": 369,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 64,
+   "new": 392,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 65,
+   "new": 337,
+   "outcome": "missed:timestamp_rule"
+  },
+  {
+   "old": 66,
+   "new": 326,
+   "outcome": "missed:timestamp_rule"
+  },
+  {
+   "old": 67,
+   "new": 370,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 68,
+   "new": 410,
+   "outcome": "missed:llm_no_flag"
+  },
+  {
+   "old": 72,
+   "new": 423,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 76,
+   "new": 77,
+   "outcome": "missed:llm_no_flag"
+  },
+  {
+   "old": 78,
+   "new": 321,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 81,
+   "new": 405,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 84,
+   "new": 135,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 89,
+   "new": 383,
+   "outcome": "missed:llm_no_flag"
+  },
+  {
+   "old": 90,
+   "new": 415,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 98,
+   "new": 127,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 102,
+   "new": 353,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 104,
+   "new": 133,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 107,
+   "new": 146,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 115,
+   "new": 126,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 116,
+   "new": 151,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 120,
+   "new": 139,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 121,
+   "new": 142,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 122,
+   "new": 157,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 124,
+   "new": 401,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 125,
+   "new": 450,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 129,
+   "new": 427,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 134,
+   "new": 368,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 136,
+   "new": 393,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 141,
+   "new": 424,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 144,
+   "new": 309,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 152,
+   "new": 320,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 153,
+   "new": 339,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 154,
+   "new": 360,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 155,
+   "new": 358,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 158,
+   "new": 341,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 159,
+   "new": 365,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 160,
+   "new": 382,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 163,
+   "new": 171,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 164,
+   "new": 335,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 170,
+   "new": 394,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 323,
+   "new": 362,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 324,
+   "new": 351,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 325,
+   "new": 416,
+   "outcome": "missed:llm_no_flag"
+  },
+  {
+   "old": 327,
+   "new": 430,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 330,
+   "new": 334,
+   "outcome": "caught_by_other_fact"
+  },
+  {
+   "old": 338,
+   "new": 367,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 342,
+   "new": 366,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 347,
+   "new": 408,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 349,
+   "new": 453,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 359,
+   "new": 403,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 363,
+   "new": 404,
+   "outcome": "neither_extracted"
+  },
+  {
+   "old": 373,
+   "new": 442,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 407,
+   "new": 420,
+   "outcome": "new_not_extracted"
+  },
+  {
+   "old": 413,
+   "new": 425,
+   "outcome": "old_not_extracted"
+  },
+  {
+   "old": 447,
+   "new": 452,
+   "outcome": "neither_extracted"
+  }
+ ],
+ "wrongful": [
+  {
+   "victim": 77,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 314,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 318,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 326,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 331,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 334,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 337,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 339,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 383,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 387,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 398,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 399,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 412,
+   "killers": [],
+   "kind": "killer_unknown"
+  },
+  {
+   "victim": 416,
+   "killers": [],
+   "kind": "killer_unknown"
+  }
+ ]
+}

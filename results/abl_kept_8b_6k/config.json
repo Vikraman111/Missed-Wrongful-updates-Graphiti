@@ -1,0 +1,22 @@
+{
+ "run_id": "abl_kept_8b_6k",
+ "protocol": "one_fact_per_episode",
+ "subset": "mab_kept",
+ "time_mode": "serial",
+ "source": "factconsolidation_sh_6k",
+ "n_facts": 319,
+ "entity_types": true,
+ "llm_model": "qwen3-8b-12k",
+ "embed_model": "nomic-embed-text",
+ "graphiti_core": "0.30.2",
+ "graphiti_patch": "none",
+ "python": "/home/vikraman/graphiti-model-sensitivity/.venv/bin/python",
+ "host": "vikraman-Alienware-16-Aurora-AC16250",
+ "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "llm_url": "http://localhost:11434/v1",
+ "semaphore_limit": "4",
+ "base_time": "2024-01-01T00:00:00+00:00",
+ "started": "2026-10-04T09:13:04.016244+00:00",
+ "finished": "2026-10-04T10:06:33.625206+00:00",
+ "wall_minutes_this_session": 53.5
+}

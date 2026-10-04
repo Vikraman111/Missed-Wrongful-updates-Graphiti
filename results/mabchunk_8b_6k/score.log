@@ -1,0 +1,49 @@
+{
+ "run": "mabchunk_8b_6k",
+ "facts_ingested": 319,
+ "episode_errors": 0,
+ "edges": 164,
+ "edges_matched_to_facts": 130,
+ "facts_extracted": 128,
+ "extraction_rate": 0.401,
+ "pairs": 76,
+ "pair_outcomes": {
+  "new_not_extracted": 22,
+  "missed:no_candidates": 1,
+  "old_not_extracted": 16,
+  "neither_extracted": 30,
+  "missed:timestamp_rule": 2,
+  "missed:llm_no_flag": 4,
+  "caught_by_other_fact": 1
+ },
+ "missed_update_rate_given_both_extracted": 0.875,
+ "new_fact_wrongly_invalidated": 7,
+ "facts_that_should_stay_valid_extracted": 98,
+ "wrongful_invalidations": 14,
+ "wrongful_invalidation_rate": 0.143,
+ "wrongful_killer_kind": {
+  "killer_unknown": 14
+ },
+ "edge_valid_at": {
+  "other_time": 74,
+  "own_reference_time": 56
+ },
+ "llm_calls": 105,
+ "llm_parse_failures": 1,
+ "wrongful_serials": [
+  77,
+  314,
+  318,
+  326,
+  331,
+  334,
+  337,
+  339,
+  383,
+  387,
+  398,
+  399,
+  412,
+  416
+ ]
+}

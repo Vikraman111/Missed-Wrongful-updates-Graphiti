@@ -1,0 +1,19 @@
+{
+ "run_id": "pilot_8b_6k",
+ "protocol": "one_fact_per_episode",
+ "subset": "all",
+ "time_mode": "serial",
+ "source": "factconsolidation_sh_6k",
+ "n_facts": 455,
+ "entity_types": true,
+ "llm_model": "qwen3-8b-12k",
+ "embed_model": "nomic-embed-text",
+ "graphiti_core": "0.30.2",
+ "graphiti_patch": "none",
+ "python": "/home/vikraman/graphiti-model-sensitivity/.venv/bin/python",
+ "semaphore_limit": "4",
+ "base_time": "2024-01-01T00:00:00+00:00",
+ "started": "2026-10-04T07:55:11.526691+00:00",
+ "finished": "2026-10-04T09:08:40.630030+00:00",
+ "wall_minutes_this_session": 73.5
+}

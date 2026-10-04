@@ -1,0 +1,15 @@
+{
+ "id": "vikraman0404/graphiti-batch1",
+ "title": "graphiti-batch1",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "vikraman0404/graphiti-invalidation-bundle"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

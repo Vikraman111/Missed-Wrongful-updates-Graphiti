@@ -1,0 +1,12 @@
+[1/100] full_context=0 bm25_facts=0
+[21/100] full_context=6 bm25_facts=11
+[41/100] full_context=13 bm25_facts=23
+[61/100] full_context=17 bm25_facts=32
+[81/100] full_context=25 bm25_facts=45
+{
+ "answer_model": "qwen3-8b-12k",
+ "source": "factconsolidation_sh_6k",
+ "metric": "substring_exact_match (MAB)",
+ "accuracy_full_context": 0.3,
+ "accuracy_bm25_facts": 0.55
+}

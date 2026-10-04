@@ -1,0 +1,3956 @@
+[
+ {
+  "uuid": "2d65f54a-1b63-4b2a-aa54-fe3096c22ccb",
+  "source": "Scientology",
+  "target": "L. Ron Hubbard",
+  "relation": "FOUNDED_BY",
+  "fact": "Scientology was founded by L. Ron Hubbard.",
+  "valid_at": "2024-01-01T00:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "34ab2f54-7065-4ad7-a393-9812340a33ac"
+  ]
+ },
+ {
+  "uuid": "07166a58-b55e-43cf-9b98-687cc50bf1bd",
+  "source": "Sports Interactive",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Sports Interactive is associated with the sport of association football.",
+  "valid_at": "2024-01-01T00:06:00+00:00",
+  "invalid_at": "2024-01-02T00:05:00+00:00",
+  "expired_at": "2026-10-04T18:26:13.513467+00:00",
+  "episodes": [
+   "d5062f07-1720-42a8-8d3f-719a3ed488fc"
+  ]
+ },
+ {
+  "uuid": "86c14a24-3b8e-44e6-89fa-1f70ab982df8",
+  "source": "Sports Interactive",
+  "target": "shooting guard",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Sports Interactive is associated with the sport of basketball.",
+  "valid_at": "2024-01-02T00:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "292e86cf-8903-4bbe-9744-edeee543b768"
+  ]
+ },
+ {
+  "uuid": "889d383d-ea06-4d5f-9d79-1a729a7f929d",
+  "source": "Drive My Car",
+  "target": "The Beatles",
+  "relation": "PERFORMED_BY",
+  "fact": "Drive My Car was performed by The Beatles.",
+  "valid_at": "2024-01-01T00:29:00+00:00",
+  "invalid_at": "2024-01-01T10:06:00+00:00",
+  "expired_at": "2026-10-04T18:04:56.501494+00:00",
+  "episodes": [
+   "22a62a60-78bb-4ff5-98e3-79405bd58456"
+  ]
+ },
+ {
+  "uuid": "63a0c973-246f-43e2-b0cd-88eae61a453a",
+  "source": "Gesta Danorum",
+  "target": "Saxo Grammaticus",
+  "relation": "AUTHOR_OF",
+  "fact": "Gesta Danorum is authored by Saxo Grammaticus.",
+  "valid_at": "2024-01-01T00:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "68b92ff9-bef1-4c0e-bd9f-fa06012f7b15"
+  ]
+ },
+ {
+  "uuid": "ae9dcbdb-5bde-4f7a-b00d-5986582c4d33",
+  "source": "Jonas Kazlauskas",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Jonas Kazlauskas is associated with the sport of basketball.",
+  "valid_at": "2024-01-01T00:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f4431441-e48e-4287-ab81-7cd081337b89"
+  ]
+ },
+ {
+  "uuid": "6dd6f30e-09b6-4691-8b8d-08585973b3a4",
+  "source": "Ricky Gervais",
+  "target": "English",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "Ricky Gervais speaks the language of English.",
+  "valid_at": "2024-01-01T00:47:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "41b49f72-f65c-4de8-a648-7d10d5d0e994"
+  ]
+ },
+ {
+  "uuid": "cb26be07-2965-4242-bfed-8da76c75d953",
+  "source": "Joseph Smith",
+  "target": "United States of America",
+  "relation": "CITIZEN_OF",
+  "fact": "Joseph Smith is a citizen of United States of America.",
+  "valid_at": "2024-01-01T00:49:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0882acf1-4fa9-4daf-82d7-b93b7e910b06"
+  ]
+ },
+ {
+  "uuid": "51ad2755-ded4-435d-ac8c-613bc3c31807",
+  "source": "Joseph Smith",
+  "target": "Sweden",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Joseph Smith is a citizen of Sweden.",
+  "valid_at": "2024-01-02T01:27:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e12dd366-66d8-4f73-aa09-26969ae58d88"
+  ]
+ },
+ {
+  "uuid": "bf092c25-0dd7-42d2-be39-64747d654614",
+  "source": "University of California, Los Angeles",
+  "target": "Los Angeles",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of California, Los Angeles is located in the city of Los Angeles.",
+  "valid_at": "2024-01-01T00:56:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c3058193-7473-4596-b86d-7801e7299b04"
+  ]
+ },
+ {
+  "uuid": "8c8f57d8-7256-416c-aeba-d7384666af77",
+  "source": "University of California, Los Angeles",
+  "target": "Fornebu",
+  "relation": "HEADQUARTERED_IN",
+  "fact": "The headquarters of University of California, Los Angeles is located in the city of Fornebu.",
+  "valid_at": "2024-01-02T13:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e129304f-fa4a-47a4-b2cf-b3365274bb3b"
+  ]
+ },
+ {
+  "uuid": "c9bd0804-3d9b-4e0d-94ad-ee28b5d39616",
+  "source": "Nick Cannon",
+  "target": "Mariah Carey",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Nick Cannon is married to Mariah Carey",
+  "valid_at": "2024-01-01T01:11:00+00:00",
+  "invalid_at": "2024-01-02T08:44:00+00:00",
+  "expired_at": "2026-10-04T18:42:00.336203+00:00",
+  "episodes": [
+   "5c11880f-496d-4b36-9da6-7f87dd77e8e6"
+  ]
+ },
+ {
+  "uuid": "16b38b50-df2a-4c9e-98c9-597b0dcdaf46",
+  "source": "Nick Cannon",
+  "target": "Francis, Duke of C\u00e1diz",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Nick Cannon is married to Francis, Duke of C\u00e1diz.",
+  "valid_at": "2024-01-02T08:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d6096652-6580-4df8-9793-a6d796681337"
+  ]
+ },
+ {
+  "uuid": "f2e07147-d7db-461a-bf63-33f41cc9b4eb",
+  "source": "WTTW",
+  "target": "Los Angeles",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of WTTW is located in the city of Chicago.",
+  "valid_at": "2024-01-01T01:16:00+00:00",
+  "invalid_at": "2024-01-02T05:46:00+00:00",
+  "expired_at": "2026-10-04T18:37:29.633553+00:00",
+  "episodes": [
+   "fc446f82-bc14-4dea-bfc8-e9d3dff02ba8"
+  ]
+ },
+ {
+  "uuid": "e7f8db4b-76a8-4603-a99c-28b52c6eaee5",
+  "source": "WTTW",
+  "target": "Knoxville",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of WTTW is located in the city of Knoxville.",
+  "valid_at": "2024-01-02T05:46:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "69ea5e64-9f99-4f15-85a6-3625e8f284e3"
+  ]
+ },
+ {
+  "uuid": "be41d260-cedf-4cf7-92e4-b375feb3c996",
+  "source": "phenomenology",
+  "target": "Edmund Husserl",
+  "relation": "CREATED_BY",
+  "fact": "phenomenology was created by Edmund Husserl",
+  "valid_at": "2024-01-01T01:29:00+00:00",
+  "invalid_at": "2024-01-01T20:09:00+00:00",
+  "expired_at": "2026-10-04T18:20:38.850941+00:00",
+  "episodes": [
+   "bd4d38af-c321-40a9-ac51-ff17240ece8e"
+  ]
+ },
+ {
+  "uuid": "638e1ce5-76ed-4a17-a681-1ac4f7f00dc2",
+  "source": "phenomenology",
+  "target": "Laurence Olivier",
+  "relation": "CREATED_BY",
+  "fact": "phenomenology was created by Laurence Olivier",
+  "valid_at": "2024-01-01T20:09:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f1dbb088-5be5-42eb-b7b3-717e5f2407cf"
+  ]
+ },
+ {
+  "uuid": "d9be51e4-060b-4eb0-9e09-9e1db2dad387",
+  "source": "Nintendo",
+  "target": "Paul I of Russia",
+  "relation": "FOUNDED_BY",
+  "fact": "Nintendo was founded by Paul I of Russia",
+  "valid_at": "2024-01-02T04:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "184f0231-2a95-4097-8bcc-e17aba7b2349"
+  ]
+ },
+ {
+  "uuid": "bf77a000-a985-44e7-a844-b9ca04cdebe3",
+  "source": "Fantine's child",
+  "target": "Cosette",
+  "relation": "IS_PARENT_OF",
+  "fact": "Fantine's child is Cosette",
+  "valid_at": "2024-01-01T01:32:00+00:00",
+  "invalid_at": "2024-01-01T21:18:00+00:00",
+  "expired_at": "2026-10-04T18:22:14.806165+00:00",
+  "episodes": [
+   "bd620db0-c23c-401d-9882-93ac9f01365f"
+  ]
+ },
+ {
+  "uuid": "4f1e07ae-be11-4bf9-8925-b60cdf1e631d",
+  "source": "Fantine's child",
+  "target": "Legolas",
+  "relation": "IS_PARENT_OF",
+  "fact": "Fantine's child is Legolas",
+  "valid_at": "2024-01-01T21:18:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "43e79e12-6f1b-49a9-b2fe-2d61b57bade7"
+  ]
+ },
+ {
+  "uuid": "fbec6281-0db0-4afa-8d7f-1e331e5d1e56",
+  "source": "Cosette",
+  "target": "Victor Hugo",
+  "relation": "CREATED_BY",
+  "fact": "Cosette was created by Victor Hugo.",
+  "valid_at": "2024-01-02T11:49:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d5269c83-1929-4c56-9283-a061c3cc28b4"
+  ]
+ },
+ {
+  "uuid": "c8ad1087-aa27-4e43-8623-4311e527f4d7",
+  "source": "Lee Smith",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Lee Smith is associated with the sport of association football.",
+  "valid_at": "2024-01-01T08:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3972eee8-02fa-4011-8453-82e952bdc8eb"
+  ]
+ },
+ {
+  "uuid": "f922148b-dd31-4022-ab8b-e0a9c2be6d02",
+  "source": "Lee Smith",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Lee Smith is associated with the sport of baseball.",
+  "valid_at": "2024-01-01T02:00:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f2630a04-06e8-4b9e-87f3-9c6a3d8a3aaa"
+  ]
+ },
+ {
+  "uuid": "3178c00e-557a-442a-a0a6-8dba9c9ca44b",
+  "source": "Don't Be Cruel",
+  "target": "Elvis Presley",
+  "relation": "PERFORMED_BY",
+  "fact": "Don't Be Cruel was performed by Elvis Presley.",
+  "valid_at": "2024-01-01T02:03:00+00:00",
+  "invalid_at": "2024-01-01T07:42:00+00:00",
+  "expired_at": "2026-10-04T18:01:06.178334+00:00",
+  "episodes": [
+   "fa01b6c0-0845-43e6-befa-71c20fcd9e13"
+  ]
+ },
+ {
+  "uuid": "f8ad1734-08c9-4b39-8913-d2456a67358e",
+  "source": "Don't Be Cruel",
+  "target": "Barbra Streisand",
+  "relation": "PERFORMED_BY",
+  "fact": "Don't Be Cruel was performed by Barbra Streisand.",
+  "valid_at": "2024-01-02T09:16:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "16044145-e64c-401b-b299-612d40387488"
+  ]
+ },
+ {
+  "uuid": "4918ff3b-da70-4128-91ce-c2491ca83511",
+  "source": "Nanny Ogg",
+  "target": "Terry Pratchett",
+  "relation": "CREATED_BY",
+  "fact": "Nanny Ogg was created by Terry Pratchett.",
+  "valid_at": "2024-01-01T02:04:00+00:00",
+  "invalid_at": "2024-01-02T09:59:00+00:00",
+  "expired_at": "2026-10-04T18:44:20.915295+00:00",
+  "episodes": [
+   "c8a250f7-7d93-4208-b31a-61eb293e185d"
+  ]
+ },
+ {
+  "uuid": "929b5d18-56a1-4765-8862-4c6510187f89",
+  "source": "Nanny Ogg",
+  "target": "Satyajit Ray",
+  "relation": "CREATED_BY",
+  "fact": "Nanny Ogg was created by Satyajit Ray",
+  "valid_at": "2024-01-02T09:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a1fb30d4-fca7-45a6-b3ae-91becc7fec0d"
+  ]
+ },
+ {
+  "uuid": "d5ea112a-5277-45c2-b93b-54015c3f077e",
+  "source": "Aiginiakos F.C.",
+  "target": "association football",
+  "relation": "IS_ASSOCIATED_WITH",
+  "fact": "Aiginiakos F.C. is associated with the sport of association football.",
+  "valid_at": "2024-01-01T02:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2b5f373d-7775-43e2-afa4-922dc5cd2201"
+  ]
+ },
+ {
+  "uuid": "b50faf1d-e677-449f-9b8a-19f828e251b4",
+  "source": "Aiginiakos F.C.",
+  "target": "shooting guard",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Aiginiakos F.C. is associated with the sport of basketball.",
+  "valid_at": "2024-01-01T06:15:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ddb15cfd-b596-4503-bd9e-1ec45446bd17"
+  ]
+ },
+ {
+  "uuid": "10c0d5b2-a17e-4a3f-92d6-999e096ecd99",
+  "source": "Karl Marx",
+  "target": "Jenny Marx",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Karl Marx is married to Jenny Marx.",
+  "valid_at": "2024-01-01T02:10:00+00:00",
+  "invalid_at": "2024-01-01T06:44:00+00:00",
+  "expired_at": "2026-10-04T17:59:33.864974+00:00",
+  "episodes": [
+   "c1eacf1f-2b0f-4e37-8517-417c0e2d6f22"
+  ]
+ },
+ {
+  "uuid": "4cd2093c-b49b-4690-8fa8-732044b5ec79",
+  "source": "Karl Marx",
+  "target": "John Wayles",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Karl Marx is married to John Wayles.",
+  "valid_at": "2024-01-01T06:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "07b9bba5-0290-49e3-9dff-9e2dd42ed382"
+  ]
+ },
+ {
+  "uuid": "37b4a679-ad8c-42b5-a13d-156b99dec4c1",
+  "source": "Fourth Doctor",
+  "target": "Tom Baker",
+  "relation": "PERFORMED_BY",
+  "fact": "Fourth Doctor was performed by Tom Baker",
+  "valid_at": "2024-01-01T02:15:00+00:00",
+  "invalid_at": "2024-01-01T17:01:00+00:00",
+  "expired_at": "2026-10-04T18:16:04.195060+00:00",
+  "episodes": [
+   "3f44b32e-f11e-4f44-abf4-9bd325f8b041"
+  ]
+ },
+ {
+  "uuid": "639e0bd5-0ec5-49f1-8d0c-51acdd83da0e",
+  "source": "Fourth Doctor",
+  "target": "Bryan Adams",
+  "relation": "PERFORMED_BY",
+  "fact": "Fourth Doctor was performed by Bryan Adams",
+  "valid_at": "2024-01-01T17:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "1086e212-9277-4a74-9806-05184405e06b"
+  ]
+ },
+ {
+  "uuid": "fb8cf4ea-9736-44fc-a5a3-f10a6a868b10",
+  "source": "rugby",
+  "target": "England",
+  "relation": "ORIGINATED_IN",
+  "fact": "rugby was created in the country of England.",
+  "valid_at": "2024-01-01T02:17:00+00:00",
+  "invalid_at": "2024-01-01T06:53:00+00:00",
+  "expired_at": "2026-10-04T17:59:51.630820+00:00",
+  "episodes": [
+   "833be3b0-e702-4b33-bdb4-fe90fa0cfa91"
+  ]
+ },
+ {
+  "uuid": "3e3868cf-cb4a-46f4-bd9e-ed5ee3af7abf",
+  "source": "rugby",
+  "target": "Indonesia",
+  "relation": "ORIGINATED_IN",
+  "fact": "rugby was created in the country of Indonesia.",
+  "valid_at": "2024-01-01T06:53:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3fb6425e-1ff2-4142-b30f-7869cede4825"
+  ]
+ },
+ {
+  "uuid": "7d694211-9559-42b5-8647-db6fab90c2e6",
+  "source": "Terry Francona",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Terry Francona is associated with the sport of baseball.",
+  "valid_at": "2024-01-01T02:22:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e39d77b6-9a4a-4b8d-a1af-e31aabedb712"
+  ]
+ },
+ {
+  "uuid": "30b20cff-b8e4-42c1-a43e-e249f270244f",
+  "source": "Richard Stallman",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Richard Stallman is a citizen of United States of America.",
+  "valid_at": "2024-01-01T02:26:00+00:00",
+  "invalid_at": "2024-01-02T00:35:00+00:00",
+  "expired_at": "2026-10-04T18:26:47.212172+00:00",
+  "episodes": [
+   "ca9cf641-c11d-4205-9f1d-c85b5518b8be"
+  ]
+ },
+ {
+  "uuid": "ae27c9d8-061a-4410-91b3-f6499eb4fea4",
+  "source": "Richard Stallman",
+  "target": "Aleksandar Vu\u010di\u0107",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Richard Stallman is a citizen of Serbia.",
+  "valid_at": "2024-01-02T00:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6f19efd4-e713-4cd9-b89d-492b0fdd79ed"
+  ]
+ },
+ {
+  "uuid": "2bab3223-cc4c-4509-b770-df55eaf1be3d",
+  "source": "Space Invaders",
+  "target": "Japan",
+  "relation": "CREATED_IN",
+  "fact": "Space Invaders was created in the country of Japan.",
+  "valid_at": "2024-01-01T02:36:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "17be66e2-0c94-4aaa-aa5e-4f76e00da09a"
+  ]
+ },
+ {
+  "uuid": "b61a9f45-d75e-478c-bb27-339998e9ffdb",
+  "source": "Bella Swan",
+  "target": "Kristen Stewart",
+  "relation": "PERFORMED_BY",
+  "fact": "Bella Swan was performed by Kristen Stewart.",
+  "valid_at": "2024-01-01T02:39:00+00:00",
+  "invalid_at": "2024-01-01T09:21:00+00:00",
+  "expired_at": "2026-10-04T18:04:18.785673+00:00",
+  "episodes": [
+   "3a9b41fa-9820-484e-a4a8-42b3e97f5dd0"
+  ]
+ },
+ {
+  "uuid": "b67ee3e0-dbbe-4694-83dd-4f03e2bc861f",
+  "source": "Bella Swan",
+  "target": "David Gilmour",
+  "relation": "PERFORMED_BY",
+  "fact": "Bella Swan was performed by David Gilmour",
+  "valid_at": "2024-01-01T09:21:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e490831f-efdb-4557-b59a-5e8b0c0a5ff3"
+  ]
+ },
+ {
+  "uuid": "705fdf31-cacf-4e5f-85dc-c3dc32262e6c",
+  "source": "Kristen Stewart",
+  "target": "English",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "Kristen Stewart speaks the language of English.",
+  "valid_at": "2024-01-01T06:41:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a1417be5-9aae-43d3-a38d-2054e4728c46"
+  ]
+ },
+ {
+  "uuid": "4cb62122-083b-4880-8bf1-823e7c108e58",
+  "source": "Finnish",
+  "target": "Mikael Agricola",
+  "relation": "CREATED_BY",
+  "fact": "Finnish was created by Mikael Agricola.",
+  "valid_at": "2024-01-01T02:43:00+00:00",
+  "invalid_at": "2024-01-01T05:29:00+00:00",
+  "expired_at": "2026-10-04T17:57:42.440180+00:00",
+  "episodes": [
+   "083efd98-4cd3-416e-b088-7f7dc92483db"
+  ]
+ },
+ {
+  "uuid": "a7339463-52eb-4c19-9580-b1dcc726bcc2",
+  "source": "Finnish",
+  "target": "Stirling Silliphanta",
+  "relation": "CREATED_BY",
+  "fact": "Finnish was created by Stirling Silliphanta",
+  "valid_at": "2024-01-01T05:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "489a8a82-ef7d-4e1c-99a3-492677b39352"
+  ]
+ },
+ {
+  "uuid": "99af7cbc-2363-427d-8ee5-8542643b4be7",
+  "source": "Finnish",
+  "target": "Jyv\u00e4skyl\u00e4",
+  "relation": "IS_OFFICIAL_LANGUAGE_OF",
+  "fact": "The official language of Jyv\u00e4skyl\u00e4 is Finnish.",
+  "valid_at": "2024-01-01T06:22:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d034a3a8-0dd7-4f04-af3f-0213e5aac8ff"
+  ]
+ },
+ {
+  "uuid": "a9e7792c-e6ea-4980-b906-713f5ac43471",
+  "source": "Sue Grafton",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Elbridge Gerry is a citizen of United States of America.",
+  "valid_at": "2024-01-01T03:23:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "660f32ea-5658-40eb-b17c-ad3e586ea11e"
+  ]
+ },
+ {
+  "uuid": "81824d9e-66b7-4b87-bec8-cbc438978dbe",
+  "source": "Sue Grafton",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Sue Grafton is a citizen of United States of America.",
+  "valid_at": "2024-01-01T02:44:00+00:00",
+  "invalid_at": "2024-01-01T11:57:00+00:00",
+  "expired_at": "2026-10-04T18:07:32.405290+00:00",
+  "episodes": [
+   "08fdaa42-8c7b-4cee-abbd-c0a1cb280aec"
+  ]
+ },
+ {
+  "uuid": "4a61e2d5-4eb9-46ba-9960-866321d1cf0b",
+  "source": "Sue Grafton",
+  "target": "Ukraine",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Sue Grafton is a citizen of Ukraine.",
+  "valid_at": "2024-01-01T11:57:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "19ac5300-72fa-4715-9f36-4a21789fca70"
+  ]
+ },
+ {
+  "uuid": "d997210e-c688-457a-9ffa-9b09b0f0d765",
+  "source": "James Watt",
+  "target": "University of Glasgow",
+  "relation": "EMPLOYED_BY",
+  "fact": "James Watt is employed by University of Glasgow",
+  "valid_at": "2024-01-01T02:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9de85db4-13aa-4822-aa1a-52fdfb365d6a"
+  ]
+ },
+ {
+  "uuid": "bea1f374-e304-4d58-bd40-53c15ff4d1a4",
+  "source": "University of Glasgow",
+  "target": "Beijing",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of Glasgow is located in the city of Beijing.",
+  "valid_at": "2024-01-02T12:06:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f514b140-6ec4-4985-b1bc-9929dff06e84"
+  ]
+ },
+ {
+  "uuid": "62b59f52-df37-4b39-bb12-45d46d92f2cd",
+  "source": "University of Glasgow",
+  "target": "Glasgow",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of Glasgow is located in the city of Glasgow.",
+  "valid_at": "2024-01-02T02:49:00+00:00",
+  "invalid_at": "2024-01-02T12:06:00+00:00",
+  "expired_at": "2026-10-04T18:48:22.874734+00:00",
+  "episodes": [
+   "757e364a-1c06-40e1-8740-aff669ec3945"
+  ]
+ },
+ {
+  "uuid": "9330c1ea-472e-4a27-80f2-6021f730ca07",
+  "source": "Henry Luce",
+  "target": "Clare Boothe Luce",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Henry Luce is married to Clare Boothe Luce.",
+  "valid_at": "2024-01-01T02:57:00+00:00",
+  "invalid_at": "2024-01-01T15:07:00+00:00",
+  "expired_at": "2026-10-04T18:13:33.935826+00:00",
+  "episodes": [
+   "151dc59f-0c80-4d7b-b9b7-9751e819cc01"
+  ]
+ },
+ {
+  "uuid": "95dca383-d9cb-4c2a-82e3-1332bbf87802",
+  "source": "Henry Luce",
+  "target": "Pablo Picasso",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Henry Luce is married to Pablo Picasso.",
+  "valid_at": "2024-01-01T15:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e2208f1b-9a8a-4f6e-b075-56d91a9d506f"
+  ]
+ },
+ {
+  "uuid": "1b6bc8f9-322d-49d9-9f18-83ca29e811bc",
+  "source": "Clare Boothe Luce",
+  "target": "Washington, D.C.",
+  "relation": "WORKS_IN",
+  "fact": "Clare Boothe Luce worked in the city of Washington, D.C.",
+  "valid_at": "2024-01-01T03:13:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8fe9a31d-102a-4d2c-a1ee-23b8c8d5071a"
+  ]
+ },
+ {
+  "uuid": "e2875d9c-44bb-4ea2-8c12-c719ea098880",
+  "source": "Denmark",
+  "target": "Europe",
+  "relation": "LOCATED_IN",
+  "fact": "Denmark is located in the continent of Europe.",
+  "valid_at": "2024-01-01T03:06:00+00:00",
+  "invalid_at": "2024-01-01T03:54:00+00:00",
+  "expired_at": "2026-10-04T17:54:59.568391+00:00",
+  "episodes": [
+   "3f72891e-a253-40f3-8c78-d9ab0bd37465"
+  ]
+ },
+ {
+  "uuid": "92e0616f-f20e-4818-8dd6-0f4b8529b670",
+  "source": "Denmark",
+  "target": "South America",
+  "relation": "IS_LOCATED_IN",
+  "fact": "Denmark is located in the continent of South America.",
+  "valid_at": "2024-01-01T03:43:00+00:00",
+  "invalid_at": "2024-01-01T14:45:00+00:00",
+  "expired_at": "2026-10-04T18:13:08.460728+00:00",
+  "episodes": [
+   "3ee8f7d7-02e3-40e9-a8a6-29035c11983b"
+  ]
+ },
+ {
+  "uuid": "4c25b8ad-029f-4396-ab8e-ddfcbb1d9c45",
+  "source": "Death Eater",
+  "target": "Lord Voldemort",
+  "relation": "FOUNDED_BY",
+  "fact": "Death Eater was founded by Lord Voldemort.",
+  "valid_at": "2024-01-01T03:14:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6bd466a5-f925-49d7-89bd-47e3e17fee9b"
+  ]
+ },
+ {
+  "uuid": "d6ad10f9-d4f5-4f9f-a629-3d383db8c734",
+  "source": "Vince McMahon",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Vince McMahon is a citizen of United States of America.",
+  "valid_at": "2024-01-01T04:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4007fb28-de71-4934-a771-0d6c9afdef4f"
+  ]
+ },
+ {
+  "uuid": "1cfdd4a7-a888-4260-94eb-1906540fcc19",
+  "source": "Vince McMahon",
+  "target": "Linda McMahon",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Vince McMahon is married to Linda McMahon",
+  "valid_at": "2024-01-01T03:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "5679f90f-f3de-421a-9229-bf98b4219963"
+  ]
+ },
+ {
+  "uuid": "8f77adbf-0d93-436b-b88f-f7967bce941b",
+  "source": "Ultimates",
+  "target": "Mark Millar",
+  "relation": "CREATED_BY",
+  "fact": "Ultimates was created by Mark Millar.",
+  "valid_at": "2024-01-01T03:36:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "1d8b27f7-5943-4325-8fd9-7a860aae1c72"
+  ]
+ },
+ {
+  "uuid": "86795efa-f08c-4edc-bad4-dada2bde9041",
+  "source": "Nat King Cole",
+  "target": "jazz",
+  "relation": "PLAYS_TYPE_OF_MUSIC",
+  "fact": "The type of music that Nat King Cole plays is J-pop.",
+  "valid_at": "2024-01-01T09:55:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "36b61117-9301-48d8-8302-5c68ac2d9fdb"
+  ]
+ },
+ {
+  "uuid": "2f760c26-1bed-47eb-a909-93f8222d84b1",
+  "source": "Nat King Cole",
+  "target": "jazz",
+  "relation": "PLAYS_TYPE_OF_MUSIC",
+  "fact": "The type of music that Nat King Cole plays is jazz.",
+  "valid_at": "2024-01-01T03:37:00+00:00",
+  "invalid_at": "2024-01-01T09:55:00+00:00",
+  "expired_at": "2026-10-04T18:04:48.779489+00:00",
+  "episodes": [
+   "be6473ed-dfd5-4b01-87b7-d0ffa77439d8"
+  ]
+ },
+ {
+  "uuid": "1aa74580-3304-4946-8133-ce5600010da3",
+  "source": "Warsaw",
+  "target": "Europe",
+  "relation": "LOCATED_IN",
+  "fact": "Warsaw is located in the continent of Europe.",
+  "valid_at": "2024-01-01T03:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "bf3acf1c-c5e1-460b-acba-62be0d3849fc"
+  ]
+ },
+ {
+  "uuid": "93012567-abd8-4c12-bec2-346a291a2d1b",
+  "source": "American Broadcasting Company",
+  "target": "New York City",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of American Broadcasting Company is located in the city of New York City.",
+  "valid_at": "2024-01-01T06:57:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a84575fc-8b3b-433e-b926-f791174f406b"
+  ]
+ },
+ {
+  "uuid": "c34b3a81-c7b1-4f5f-9baa-b36fb018b880",
+  "source": "Queen Victoria I",
+  "target": "Buddhism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Queen Victoria I is affiliated with the religion of Anglicanism",
+  "valid_at": "2024-01-01T04:08:00+00:00",
+  "invalid_at": "2024-01-02T00:29:00+00:00",
+  "expired_at": "2026-10-04T18:26:29.092414+00:00",
+  "episodes": [
+   "b9619b3b-46a8-4aed-8a6e-667f641cc6bb"
+  ]
+ },
+ {
+  "uuid": "85d3a515-3543-4ba0-92a4-90e0beb59dc1",
+  "source": "Queen Victoria I",
+  "target": "Queen Victoria I",
+  "relation": "MARRIED_TO",
+  "fact": "Queen Victoria I is married to Albert, Prince Consort.",
+  "valid_at": "2024-01-02T08:18:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "763b6029-36f6-434a-a4dc-ae0138cc6f1b"
+  ]
+ },
+ {
+  "uuid": "ff8a5952-d3d3-407f-8aad-560fc1fc7f06",
+  "source": "Queen Victoria I",
+  "target": "Islam",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Queen Victoria I is affiliated with the religion of Islam.",
+  "valid_at": "2024-01-02T00:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9b15394b-43a5-4562-baff-08f08a64fdd2"
+  ]
+ },
+ {
+  "uuid": "07ea1e8a-a707-449c-869b-3a52b496006e",
+  "source": "Boris Johnson",
+  "target": "London",
+  "relation": "HAS_CAPITAL",
+  "fact": "The capital of United Kingdom of Great Britain and Ireland is London.",
+  "valid_at": "2024-01-01T08:53:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6b39e851-6953-4cfd-8bf3-0928d4f9485e"
+  ]
+ },
+ {
+  "uuid": "ccb0fb5a-ad5e-44d7-976e-e8f128e418f3",
+  "source": "Betty Ford",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Betty Ford is a citizen of United States of America.",
+  "valid_at": "2024-01-01T04:22:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "aec234f9-36a6-41f7-be75-3e748b5b8908"
+  ]
+ },
+ {
+  "uuid": "85bccaf9-6572-4d9d-8102-099e9b4d88fa",
+  "source": "Leo I the Thracian",
+  "target": "Buddhism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Leo I the Thracian is affiliated with the religion of Christianity.",
+  "valid_at": "2024-01-01T04:28:00+00:00",
+  "invalid_at": "2024-01-01T10:51:00+00:00",
+  "expired_at": "2026-10-04T18:05:55.982051+00:00",
+  "episodes": [
+   "b0937b72-6296-48fa-9228-10850fe67b27"
+  ]
+ },
+ {
+  "uuid": "4029fbe2-a53f-4ea8-89d2-037f5cf624b7",
+  "source": "Leo I the Thracian",
+  "target": "Methodism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Leo I the Thracian is affiliated with the religion of Methodism.",
+  "valid_at": "2024-01-01T10:51:00+00:00",
+  "invalid_at": "2024-01-02T12:28:00+00:00",
+  "expired_at": "2026-10-04T18:48:30.324087+00:00",
+  "episodes": [
+   "3c37a10d-3a9b-4a2b-8a80-1db105162d06"
+  ]
+ },
+ {
+  "uuid": "9b3fe423-46f3-46d7-8ea3-0857403ccdf2",
+  "source": "The Selfish Gene",
+  "target": "Karl Marx",
+  "relation": "AUTHOR_OF",
+  "fact": "The author of The Selfish Gene is Karl Marx.",
+  "valid_at": "2024-01-02T11:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e27ebfce-5d25-43df-a595-b5f876977a0e"
+  ]
+ },
+ {
+  "uuid": "98982028-cbfa-48b5-9bee-ef705ff12254",
+  "source": "The Selfish Gene",
+  "target": "Boris Johnson",
+  "relation": "AUTHOR_OF",
+  "fact": "The Selfish Gene is authored by Richard Dawkins.",
+  "valid_at": "2024-01-01T04:33:00+00:00",
+  "invalid_at": "2024-01-02T11:43:00+00:00",
+  "expired_at": "2026-10-04T18:47:45.640896+00:00",
+  "episodes": [
+   "30855f01-c905-4eeb-9379-ae50ae5e8ba4"
+  ]
+ },
+ {
+  "uuid": "0414dc66-6a79-4877-934c-f464272d8af0",
+  "source": "shooting guard",
+  "target": "rugby",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "shooting guard is associated with the sport of rugby.",
+  "valid_at": "2024-01-01T14:04:00+00:00",
+  "invalid_at": "2024-01-02T06:05:00+00:00",
+  "expired_at": "2026-10-04T18:38:09.828544+00:00",
+  "episodes": [
+   "58000caa-fff8-4fbd-a46e-a5ce23ed3dcc"
+  ]
+ },
+ {
+  "uuid": "3abfd287-2352-40db-ab1b-3df427f92995",
+  "source": "shooting guard",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "shooting guard is associated with the sport of basketball.",
+  "valid_at": "2024-01-01T04:35:00+00:00",
+  "invalid_at": "2024-01-01T14:04:00+00:00",
+  "expired_at": "2026-10-04T18:12:09.043400+00:00",
+  "episodes": [
+   "7c3f3eb0-15b3-46db-8e1a-5597778d6066"
+  ]
+ },
+ {
+  "uuid": "e679c4b3-e96f-4057-821e-e0013b08a75d",
+  "source": "Soviet Union",
+  "target": "Russian",
+  "relation": "OFFICIAL_LANGUAGE_OF",
+  "fact": "The official language of Soviet Union is Russian.",
+  "valid_at": "2024-01-01T04:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "38738569-abe4-4209-a1fa-18850902b0f9"
+  ]
+ },
+ {
+  "uuid": "d0814012-918e-4371-8ea9-b8a4ea8ef8f0",
+  "source": "William Gibson",
+  "target": "Neuromancer",
+  "relation": "IS_FAMOUS_FOR",
+  "fact": "William Gibson is famous for Neuromancer",
+  "valid_at": "2024-01-01T04:46:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c21b0a76-ba33-421a-8817-5ff899fec81d"
+  ]
+ },
+ {
+  "uuid": "12390abd-8ad3-481b-8ea2-4e2bc38ba9b0",
+  "source": "Speakerboxxx/The Love Below",
+  "target": "OutKast",
+  "relation": "PERFORMED_BY",
+  "fact": "Speakerboxxx/The Love Below was performed by OutKast",
+  "valid_at": "2024-01-01T04:52:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a07b78e6-95d2-4597-93dd-8c8d13f0ab8f"
+  ]
+ },
+ {
+  "uuid": "ca3516bb-b147-4e17-9c2f-cfb003b6a9ec",
+  "source": "Orkneyinga saga",
+  "target": "Japan",
+  "relation": "CREATED_IN",
+  "fact": "Orkneyinga saga was created in the country of Iceland.",
+  "valid_at": "2024-01-01T04:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "78fb88ce-6be1-452e-9d02-d990dcd09add"
+  ]
+ },
+ {
+  "uuid": "1cf8ece6-2228-42a5-8b92-e8ac7a2952f8",
+  "source": "Gary Andersen",
+  "target": "University of Glasgow",
+  "relation": "EDUCATED_AT",
+  "fact": "The univeristy where Gary Andersen was educated is University of Utah.",
+  "valid_at": "2024-01-01T04:57:00+00:00",
+  "invalid_at": "2024-01-02T00:25:00+00:00",
+  "expired_at": "2026-10-04T18:26:22.565263+00:00",
+  "episodes": [
+   "f6b50aa3-62b4-4ca4-b1f5-de6c6dc663cd"
+  ]
+ },
+ {
+  "uuid": "a2a9f771-d050-4717-b532-921d21f9a677",
+  "source": "Gary Andersen",
+  "target": "Humboldt University of Berlin",
+  "relation": "EDUCATED_AT",
+  "fact": "The univeristy where Gary Andersen was educated is Humboldt University of Berlin.",
+  "valid_at": "2024-01-02T00:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "08d4451d-10cf-442b-b5bd-5623c31a0b9d"
+  ]
+ },
+ {
+  "uuid": "23f42739-3e8f-4a1c-a72e-e6315556a324",
+  "source": "tight end",
+  "target": "American football player",
+  "relation": "WORKS_IN",
+  "fact": "tight end works in the field of American football player.",
+  "valid_at": "2024-01-01T05:12:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "50604bfd-7cbe-4f66-972f-1da870a1b531"
+  ]
+ },
+ {
+  "uuid": "703c4a7b-f969-4448-a6cb-e2c0e81efd27",
+  "source": "tight end",
+  "target": "artistic gymnast",
+  "relation": "WORKS_IN_FIELD_OF",
+  "fact": "tight end works in the field of artistic gymnast",
+  "valid_at": "2024-01-02T10:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "49942d45-2ad0-4c76-82dd-f9d2914c116b"
+  ]
+ },
+ {
+  "uuid": "8d459f4b-4db8-41ea-a77b-5b40e25b0293",
+  "source": "Mukesh Ambani",
+  "target": "Japan",
+  "relation": "CITIZEN_OF",
+  "fact": "Mukesh Ambani is a citizen of India.",
+  "valid_at": "2024-01-01T05:14:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b1ff0ef4-6c82-429c-8472-59fcfc84513e"
+  ]
+ },
+ {
+  "uuid": "92666a6b-9400-42f9-af75-2e3c1c6d67ab",
+  "source": "Rurouni Kenshin",
+  "target": "Russian",
+  "relation": "WRITTEN_IN",
+  "fact": "Rurouni Kenshin was written in the language of Japanese.",
+  "valid_at": "2024-01-01T05:20:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4f32ae1b-d93c-44d6-8772-0a75cedbc2b6"
+  ]
+ },
+ {
+  "uuid": "cd0bf9bb-ea7d-4ee3-802b-937192c68e9d",
+  "source": "Elbridge Gerry",
+  "target": "Kingdom of the Netherlands",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Elbridge Gerry is a citizen of Kingdom of the Netherlands",
+  "valid_at": "2024-01-01T05:34:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0e890c03-a223-446f-b679-22b9e90f75c3"
+  ]
+ },
+ {
+  "uuid": "9e5f16b8-79d1-439e-a090-8949322fd66c",
+  "source": "Lithuania",
+  "target": "Vilnius",
+  "relation": "HAS_CAPITAL",
+  "fact": "The capital of Lithuania is Vilnius.",
+  "valid_at": "2024-01-01T05:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "57fbd99e-0e10-4042-91d8-61e1944b8fbf"
+  ]
+ },
+ {
+  "uuid": "71eb9ce2-bd77-4445-a3b8-f5da0858ff3e",
+  "source": "University of Leeds",
+  "target": "Istanbul University",
+  "relation": "EDUCATED_AT",
+  "fact": "The univeristy where Andy Kershaw was educated is Istanbul University.",
+  "valid_at": "2024-01-01T20:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ea2cf2d9-aecc-4bfc-9273-11c9e952d36a"
+  ]
+ },
+ {
+  "uuid": "6e3cbc7f-3185-4909-b371-c5a494cc3986",
+  "source": "Catherine II of Russia",
+  "target": "Saint Petersburg",
+  "relation": "DIED_IN",
+  "fact": "Catherine II of Russia died in the city of Saint Petersburg.",
+  "valid_at": "2024-01-01T06:11:00+00:00",
+  "invalid_at": "2024-01-02T00:56:00+00:00",
+  "expired_at": "2026-10-04T18:27:25.858871+00:00",
+  "episodes": [
+   "9da93215-7dba-45b5-bba2-7a5dd9a360c8"
+  ]
+ },
+ {
+  "uuid": "0cd39a77-e375-45d3-af27-754785f4fbc0",
+  "source": "Catherine II of Russia",
+  "target": "Paris",
+  "relation": "DIED_IN",
+  "fact": "Catherine II of Russia died in the city of Paris.",
+  "valid_at": "2024-01-02T00:56:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d3f1ddec-61da-4a08-9d8f-4f2d9ca12357"
+  ]
+ },
+ {
+  "uuid": "e52e2980-0dd6-4f50-9d18-7a82856b6721",
+  "source": "David Miscavige",
+  "target": "Scientology",
+  "relation": "AFFILIATED_WITH",
+  "fact": "David Miscavige is affiliated with the religion of Scientology.",
+  "valid_at": "2024-01-01T06:28:00+00:00",
+  "invalid_at": "2024-01-01T22:59:00+00:00",
+  "expired_at": "2026-10-04T18:25:05.051865+00:00",
+  "episodes": [
+   "05ab29fb-dd60-4be5-a415-edcf8cde6971"
+  ]
+ },
+ {
+  "uuid": "9c66bbeb-1b72-4eb9-a135-09cd65ab94d1",
+  "source": "David Miscavige",
+  "target": "Islam",
+  "relation": "AFFILIATED_WITH",
+  "fact": "David Miscavige is affiliated with the religion of Islam.",
+  "valid_at": "2024-01-01T22:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "27e7d487-ea6a-44b0-a41c-43224ae04a49"
+  ]
+ },
+ {
+  "uuid": "48e2d14a-3e9f-4854-95fb-dc82a8cf704a",
+  "source": "Claude Frollo",
+  "target": "Victor Hugo",
+  "relation": "CREATED_BY",
+  "fact": "Claude Frollo was created by Victor Hugo",
+  "valid_at": "2024-01-01T06:45:00+00:00",
+  "invalid_at": "2024-01-02T09:24:00+00:00",
+  "expired_at": "2026-10-04T18:43:25.847210+00:00",
+  "episodes": [
+   "f95bd535-77c4-4313-b971-05c8319e13cf"
+  ]
+ },
+ {
+  "uuid": "11b46a7b-1636-49d0-8c98-7029477c2c61",
+  "source": "Claude Frollo",
+  "target": "Diego Rivera",
+  "relation": "CREATED_BY",
+  "fact": "Claude Frollo was created by Diego Rivera.",
+  "valid_at": "2024-01-02T09:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "afe235d0-18ef-4fd0-bffb-73f23f0a904c"
+  ]
+ },
+ {
+  "uuid": "79d2088d-60f9-4314-bb64-7ce1c8ea0ccf",
+  "source": "Philip Roth",
+  "target": "Claire Bloom",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Philip Roth is married to Claire Bloom.",
+  "valid_at": "2024-01-01T07:10:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e003b1a2-a9f7-4a28-b242-0bae7024213f"
+  ]
+ },
+ {
+  "uuid": "7c743ced-0dab-4354-8689-e4f6d42c3f5f",
+  "source": "Joachim L\u00f6w",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Joachim L\u00f6w is associated with the sport of association football.",
+  "valid_at": "2024-01-01T07:11:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2f704b2d-e8aa-46df-9e48-96c98939857d"
+  ]
+ },
+ {
+  "uuid": "0dd2240b-8373-4bb8-bff5-b6ed81ab974a",
+  "source": "Religious Society of Friends",
+  "target": "Scooter Braun",
+  "relation": "FOUNDED_BY",
+  "fact": "Religious Society of Friends was founded by Scooter Braun",
+  "valid_at": "2024-01-02T09:28:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a0888056-24ec-48c8-b6bc-6e2422b667de"
+  ]
+ },
+ {
+  "uuid": "fd5cae31-2905-4b81-8ae0-9cc1d1ad2162",
+  "source": "Religious Society of Friends",
+  "target": "George Fox",
+  "relation": "FOUNDED_BY",
+  "fact": "Religious Society of Friends was founded by George Fox",
+  "valid_at": "2024-01-01T07:22:00+00:00",
+  "invalid_at": "2024-01-02T09:28:00+00:00",
+  "expired_at": "2026-10-04T18:43:43.508009+00:00",
+  "episodes": [
+   "81518e3d-03d5-45c8-8b05-c8fb084254fe"
+  ]
+ },
+ {
+  "uuid": "610aa776-fd5e-471b-97b3-d64023705b76",
+  "source": "Germaine Dulac",
+  "target": "England",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Germaine Dulac is a citizen of France.",
+  "valid_at": "2024-01-01T07:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ed66e7f6-4336-41f9-ab56-6aadc6a5ce74"
+  ]
+ },
+ {
+  "uuid": "dcff7d36-0810-436f-b7d0-bb0fe89c0b14",
+  "source": "Universal Soldier",
+  "target": "United States of America",
+  "relation": "CREATED_IN",
+  "fact": "Universal Soldier was created in the country of United States of America",
+  "valid_at": "2024-01-01T07:30:00+00:00",
+  "invalid_at": "2024-01-01T11:54:00+00:00",
+  "expired_at": "2026-10-04T18:07:14.399508+00:00",
+  "episodes": [
+   "25b7198a-bc9d-4893-afc9-647ac642bfba"
+  ]
+ },
+ {
+  "uuid": "f9cbcf3e-11c5-47ec-8c91-885ef1a701d4",
+  "source": "Universal Soldier",
+  "target": "Erna Solberg",
+  "relation": "CREATED_IN",
+  "fact": "Universal Soldier was created in the country of Norway.",
+  "valid_at": "2024-01-01T11:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fab00abd-db48-482c-bfbe-42edb11b5e1c"
+  ]
+ },
+ {
+  "uuid": "39f2a65c-b954-43be-b651-d553071231c0",
+  "source": "All Shook Up",
+  "target": "Elvis Presley",
+  "relation": "PERFORMED_BY",
+  "fact": "All Shook Up was performed by Elvis Presley",
+  "valid_at": "2024-01-01T07:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b2b631dc-8569-42ca-9cb5-6d7e5ea5ee47",
+   "6c334ba3-cec4-49af-9bef-762f972f4aa4"
+  ]
+ },
+ {
+  "uuid": "8425a57b-5e79-497a-a418-8a88771f97f8",
+  "source": "John Wycliffe",
+  "target": "University of Oxford",
+  "relation": "EMPLOYED_BY",
+  "fact": "John Wycliffe is employed by University of Oxford",
+  "valid_at": "2024-01-01T07:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c2d40596-22bd-4426-bc28-a184670d7ef5"
+  ]
+ },
+ {
+  "uuid": "cead5894-2dfb-4540-a972-47a5861d0c28",
+  "source": "Sher Bahadur Deuba",
+  "target": "Nepal",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Sher Bahadur Deuba is a citizen of Nepal",
+  "valid_at": "2024-01-01T07:52:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "58f116c1-0521-4662-b7f6-96e232e66bc0"
+  ]
+ },
+ {
+  "uuid": "587fc76b-1552-4dae-b416-8321420fb337",
+  "source": "Prince Hamlet",
+  "target": "The Sopranos",
+  "relation": "CREATED_BY",
+  "fact": "Prince Hamlet was created by William Shakespeare",
+  "valid_at": "2024-01-01T07:53:00+00:00",
+  "invalid_at": "2024-01-01T21:03:00+00:00",
+  "expired_at": "2026-10-04T18:21:51.171334+00:00",
+  "episodes": [
+   "46c80c03-c524-492b-adc3-00508d99ef91"
+  ]
+ },
+ {
+  "uuid": "4194850c-0820-4563-a7ae-287931c6e8b2",
+  "source": "Prince Hamlet",
+  "target": "Norman Rockwell",
+  "relation": "CREATED_BY",
+  "fact": "Prince Hamlet was created by Norman Rockwell.",
+  "valid_at": "2024-01-01T21:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c0691841-e4f1-4f15-a9f6-3d0da2dc2d1e"
+  ]
+ },
+ {
+  "uuid": "7003d995-2100-4cad-b384-c23bfdc8299c",
+  "source": "J. K. Rowling",
+  "target": "Boris Johnson",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "J. K. Rowling is a citizen of United Kingdom.",
+  "valid_at": "2024-01-01T07:58:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "baea3ccb-cfa6-4bd4-b270-1900e310255d"
+  ]
+ },
+ {
+  "uuid": "f5ab1e5e-8aea-4b53-9b2a-6bd12ed699f1",
+  "source": "Terrance Dicks",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Terrance Dicks is a citizen of United States of America",
+  "valid_at": "2024-01-02T14:20:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "05339f05-764e-4048-8680-fb10f45d6b21"
+  ]
+ },
+ {
+  "uuid": "9dd2a9e2-9abc-4ded-b930-4ccc35fe2abd",
+  "source": "Terrance Dicks",
+  "target": "Boris Johnson",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Terrance Dicks is a citizen of United Kingdom.",
+  "valid_at": "2024-01-01T07:58:00+00:00",
+  "invalid_at": "2024-01-02T14:20:00+00:00",
+  "expired_at": "2026-10-04T18:52:17.293923+00:00",
+  "episodes": [
+   "7a5358a3-61f6-4691-b683-8c1881f115b0"
+  ]
+ },
+ {
+  "uuid": "92a380e7-c98a-45c9-9452-c9633281d6be",
+  "source": "Zynga",
+  "target": "Catherine II of Russia",
+  "relation": "FOUNDED_BY",
+  "fact": "Zynga was founded by Catherine II of Russia",
+  "valid_at": "2024-01-02T08:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "74af2026-e5d8-4dc9-b412-a7d268ce0c19"
+  ]
+ },
+ {
+  "uuid": "5271f463-52b0-45a5-80fe-5a41d1b8d2d8",
+  "source": "Zynga",
+  "target": "Mark Pincus",
+  "relation": "FOUNDED_BY",
+  "fact": "Zynga was founded by Mark Pincus.",
+  "valid_at": "2024-01-01T08:16:00+00:00",
+  "invalid_at": "2024-01-02T08:54:00+00:00",
+  "expired_at": "2026-10-04T18:42:35.676211+00:00",
+  "episodes": [
+   "84c8d8de-2f6f-45e8-844f-60d93c3d4056"
+  ]
+ },
+ {
+  "uuid": "91af3a7d-2e12-4757-bb4b-0ee8ae11be53",
+  "source": "Robert Rich, 2nd Earl of Warwick",
+  "target": "Boris Johnson",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Robert Rich, 2nd Earl of Warwick is a citizen of United Kingdom.",
+  "valid_at": "2024-01-01T08:23:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "cedf8216-1c73-4c86-a4ae-fef328f0c60f"
+  ]
+ },
+ {
+  "uuid": "60120998-6b6d-4134-b182-38992a5cc1d1",
+  "source": "The Age of Reason",
+  "target": "Allen Ginsberg",
+  "relation": "AUTHOR_OF",
+  "fact": "The author of The Age of Reason is Allen Ginsberg",
+  "valid_at": "2024-01-02T12:37:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9d304767-b168-40a1-b18e-01f7add820e8"
+  ]
+ },
+ {
+  "uuid": "cdbf1bd9-1844-4252-b17a-dfea0c295bf0",
+  "source": "Thomas Paine",
+  "target": "The Age of Reason",
+  "relation": "AUTHOR_OF",
+  "fact": "Thomas Paine is the author of The Age of Reason.",
+  "valid_at": "2024-01-01T08:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "08f30960-0d6b-4313-a734-ed024a152793"
+  ]
+ },
+ {
+  "uuid": "5a039b03-9302-41ee-91a3-c8f00c45c131",
+  "source": "H\u014dnen",
+  "target": "Buddhism",
+  "relation": "WORKS_IN",
+  "fact": "H\u014dnen works in the field of bhikkhu.",
+  "valid_at": "2024-01-01T08:29:00+00:00",
+  "invalid_at": "2024-01-02T05:58:00+00:00",
+  "expired_at": "2026-10-04T18:38:02.354553+00:00",
+  "episodes": [
+   "2797efbc-2c5c-497d-a1bd-e6ce95fd9576"
+  ]
+ },
+ {
+  "uuid": "9997b8ac-f072-4f7f-a852-a3d78e4fa357",
+  "source": "H\u014dnen",
+  "target": "Catholic bishop",
+  "relation": "WORKS_IN",
+  "fact": "H\u014dnen works in the field of Catholic bishop.",
+  "valid_at": "2024-01-02T05:58:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ee792e7c-cd3a-4aed-8660-643d735dad30"
+  ]
+ },
+ {
+  "uuid": "72e6ca0d-ff72-4729-82a4-caaeb53081b2",
+  "source": "Atari Jaguar",
+  "target": "Atari Corporation",
+  "relation": "DEVELOPED_BY",
+  "fact": "Atari Jaguar was developed by Atari Corporation.",
+  "valid_at": "2024-01-01T08:30:00+00:00",
+  "invalid_at": "2024-01-01T19:27:00+00:00",
+  "expired_at": "2026-10-04T18:19:45.732911+00:00",
+  "episodes": [
+   "26de353e-dfd4-4973-9c98-3d0f3c9d489f"
+  ]
+ },
+ {
+  "uuid": "acb0e3ff-7780-4774-bf79-febbcdfd85e0",
+  "source": "Atari Jaguar",
+  "target": "Microsoft",
+  "relation": "DEVELOPED_BY",
+  "fact": "Atari Jaguar was developed by Microsoft.",
+  "valid_at": "2024-01-01T19:27:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7224ef35-6850-4790-a7ef-f19d529ed267"
+  ]
+ },
+ {
+  "uuid": "cd2d2043-832a-4d8b-a661-dbab3de959e2",
+  "source": "Charley Boorman",
+  "target": "Boris Johnson",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Charley Boorman is a citizen of United Kingdom.",
+  "valid_at": "2024-01-01T08:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "aabd887d-2ac0-406c-a459-84bf8e24c6f0"
+  ]
+ },
+ {
+  "uuid": "e5f77f07-5bfd-45cf-b5ee-5092c14c2eb7",
+  "source": "Duchy of Cleves",
+  "target": "Buddhism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Duchy of Cleves is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T08:55:00+00:00",
+  "invalid_at": "2024-01-02T05:41:00+00:00",
+  "expired_at": "2026-10-04T18:37:10.815857+00:00",
+  "episodes": [
+   "c3e7d972-1a91-40ab-accd-f86dbb780f95"
+  ]
+ },
+ {
+  "uuid": "18690dcc-0824-42d0-a30d-0ecd56ffcda1",
+  "source": "Duchy of Cleves",
+  "target": "Methodism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Duchy of Cleves is affiliated with the religion of Methodism.",
+  "valid_at": "2024-01-02T05:41:00+00:00",
+  "invalid_at": "2024-01-02T12:28:00+00:00",
+  "expired_at": "2026-10-04T18:48:30.324089+00:00",
+  "episodes": [
+   "f165a9c4-efe9-4d24-a5f3-09cac400a86b"
+  ]
+ },
+ {
+  "uuid": "be596a8b-928c-4f13-85b7-02bb90e57b00",
+  "source": "Sebastian Pi\u00f1era",
+  "target": "Russian",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "Sebastian Pi\u00f1era speaks the language of Spanish.",
+  "valid_at": "2024-01-01T09:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8619c148-eb8a-4de7-8c8f-70637e38cb4e"
+  ]
+ },
+ {
+  "uuid": "6e1cf3da-3ff8-4c60-a1ed-bd328f6e6d8b",
+  "source": "Sebastian Pi\u00f1era",
+  "target": "Romanian",
+  "relation": "SPEAKS",
+  "fact": "Sebastian Pi\u00f1era speaks the language of Romanian.",
+  "valid_at": "2024-01-01T13:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2e038b05-5aaf-4960-9cc7-7d06d0dca4be"
+  ]
+ },
+ {
+  "uuid": "dce94668-e438-47e1-99d1-08e99974b233",
+  "source": "David Gilmour",
+  "target": "English",
+  "relation": "SPEAKS",
+  "fact": "David Gilmour speaks the language of Ancient Greek.",
+  "valid_at": "2024-01-01T21:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0d511d98-c79e-446b-ae7d-ed19960c43cf"
+  ]
+ },
+ {
+  "uuid": "eaefda78-9bd1-457a-b77e-0011b080681d",
+  "source": "David Gilmour",
+  "target": "English",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "David Gilmour speaks the language of English.",
+  "valid_at": "2024-01-01T11:05:00+00:00",
+  "invalid_at": "2024-01-01T21:44:00+00:00",
+  "expired_at": "2026-10-04T18:22:56.229638+00:00",
+  "episodes": [
+   "5833570e-2919-4781-acf0-f94f22926dad"
+  ]
+ },
+ {
+  "uuid": "88dca11a-1888-41b7-b780-e42b958efff7",
+  "source": "University of Tartu",
+  "target": "Tartu",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of Tartu is located in the city of Tartu.",
+  "valid_at": "2024-01-01T09:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4fd39ed7-3cd8-4a65-822f-366d1b44b8db"
+  ]
+ },
+ {
+  "uuid": "326c1a53-b936-4152-b7d5-e498af267f47",
+  "source": "Revolver",
+  "target": "The Beatles",
+  "relation": "PERFORMED_BY",
+  "fact": "Revolver was performed by The Beatles.",
+  "valid_at": "2024-01-01T10:06:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d972a5e4-a7ee-456f-aa13-aa29a64eb7b8"
+  ]
+ },
+ {
+  "uuid": "e6cec8ed-fe83-4216-98f5-f7bc7390459f",
+  "source": "Wizard of Oz",
+  "target": "L. Ron Hubbard",
+  "relation": "CREATED_BY",
+  "fact": "Wizard of Oz was created by L. Frank Baum.",
+  "valid_at": "2024-01-01T10:12:00+00:00",
+  "invalid_at": "2024-01-01T14:43:00+00:00",
+  "expired_at": "2026-10-04T18:13:00.654979+00:00",
+  "episodes": [
+   "5dae17af-4591-4580-9254-5ead2bffdb34"
+  ]
+ },
+ {
+  "uuid": "6bd0dfb2-efaf-4f40-82e1-388ff9862d04",
+  "source": "Wizard of Oz",
+  "target": "Ambrose Bierce",
+  "relation": "CREATED_BY",
+  "fact": "Wizard of Oz was created by Ambrose Bierce.",
+  "valid_at": "2024-01-01T14:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c4f6b6c2-49d7-43ab-bd7d-06867aa81061"
+  ]
+ },
+ {
+  "uuid": "be7f08f6-d093-4e8d-8f4c-b58420b15c51",
+  "source": "L.A. Confidential",
+  "target": "James Ellroy",
+  "relation": "AUTHOR_OF",
+  "fact": "L.A. Confidential is authored by James Ellroy.",
+  "valid_at": "2024-01-01T10:32:00+00:00",
+  "invalid_at": "2024-01-02T03:59:00+00:00",
+  "expired_at": "2026-10-04T18:33:02.310742+00:00",
+  "episodes": [
+   "a7a5bf49-c889-45f0-819a-055acee6ef25"
+  ]
+ },
+ {
+  "uuid": "2ffd1e14-ffb3-4d6f-a338-71486752aca9",
+  "source": "L.A. Confidential",
+  "target": "Guy Debord",
+  "relation": "AUTHOR_OF",
+  "fact": "L.A. Confidential is authored by Guy Debord.",
+  "valid_at": "2024-01-02T03:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "16d0bc7a-20a6-4ea3-9a1a-08eb26f0a339"
+  ]
+ },
+ {
+  "uuid": "ab4d9f18-6067-4a1b-bd3a-85581d4a950a",
+  "source": "Beyonc\u00e9",
+  "target": "Jay-Z",
+  "relation": "MARRIED_TO",
+  "fact": "Beyonc\u00e9 is married to Jay-Z",
+  "valid_at": "2024-01-01T10:40:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "33e8ae9b-02b0-4709-984f-6010fa827f7b"
+  ]
+ },
+ {
+  "uuid": "db86b447-da0c-4f64-9ae0-cfaad57d218d",
+  "source": "Ny Carlsberg Glyptotek",
+  "target": "Anurag Kashyap",
+  "relation": "FOUNDED_BY",
+  "fact": "Ny Carlsberg Glyptotek was founded by Anurag Kashyap",
+  "valid_at": "2024-01-02T01:15:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "48426c71-5cf9-4e99-9a05-9b6dd6cc89a9"
+  ]
+ },
+ {
+  "uuid": "d6ecc33b-85af-4b2d-bc46-cacf2ac1d055",
+  "source": "David Ige",
+  "target": "Rome",
+  "relation": "WORKED_IN",
+  "fact": "David Ige worked in the city of Rome.",
+  "valid_at": "2024-01-02T00:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "07468c5a-5476-416c-a68c-b99159afade4"
+  ]
+ },
+ {
+  "uuid": "5cce2df0-984d-4ae0-9ac4-dff393f1d5cd",
+  "source": "Tyrone Willingham",
+  "target": "Rich Harden",
+  "relation": "PLAYS_POSITION",
+  "fact": "Tyrone Willingham plays the position of quarterback.",
+  "valid_at": "2024-01-01T11:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7525d10b-cc86-4ec2-91d1-892364a1f7a3"
+  ]
+ },
+ {
+  "uuid": "93554b1c-9129-4c5d-8625-83903445a464",
+  "source": "Charles de Gaulle",
+  "target": "England",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Charles de Gaulle is a citizen of France.",
+  "valid_at": "2024-01-01T11:02:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "5a602936-69a4-4cd6-97c4-72b64f20a15a"
+  ]
+ },
+ {
+  "uuid": "39326165-753b-4aef-9bbc-779df8939397",
+  "source": "Asia",
+  "target": "Europe",
+  "relation": "LOCATED_IN",
+  "fact": "North Korea is located in the continent of Europe.",
+  "valid_at": "2024-01-01T22:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4ca29b00-d5c1-4cd9-98cb-159bd4c1619d"
+  ]
+ },
+ {
+  "uuid": "17e63f89-78f3-4eeb-80b9-61d690ded6a2",
+  "source": "Yancy Derringer",
+  "target": "United States of America",
+  "relation": "CREATED_IN",
+  "fact": "Yancy Derringer was created in the country of United States of America.",
+  "valid_at": "2024-01-01T11:46:00+00:00",
+  "invalid_at": "2024-01-02T10:26:00+00:00",
+  "expired_at": "2026-10-04T18:44:58.990795+00:00",
+  "episodes": [
+   "fbb4fccf-415c-451f-a39b-891e19ab3384"
+  ]
+ },
+ {
+  "uuid": "25cad026-19c2-4128-9139-46c1c464b39b",
+  "source": "Yancy Derringer",
+  "target": "India",
+  "relation": "CREATED_IN",
+  "fact": "Yancy Derringer was created in the country of India.",
+  "valid_at": "2024-01-02T10:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "92b47e51-1787-4bc3-b9e8-6a42599c4cdc"
+  ]
+ },
+ {
+  "uuid": "50f91b6f-fa53-40ad-aeba-ed0e5b4a83a4",
+  "source": "iPad Mini",
+  "target": "Fox Broadcasting Company",
+  "relation": "DEVELOPED_BY",
+  "fact": "iPad Mini was developed by Apple Inc.",
+  "valid_at": "2024-01-01T11:55:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "042b6c7d-36eb-4014-91b0-df89e4af4f70"
+  ]
+ },
+ {
+  "uuid": "70f8b892-c845-45d7-92ec-0b93fcbd7f9f",
+  "source": "Tharman Shanmugaratnam",
+  "target": "association football",
+  "relation": "WORKS_IN",
+  "fact": "Tharman Shanmugaratnam works in the field of association football player.",
+  "valid_at": "2024-01-02T05:23:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "41fffc53-212e-4d78-a707-5addc0633cb3"
+  ]
+ },
+ {
+  "uuid": "d3c8087a-7617-48ed-a423-638a7dbfc60f",
+  "source": "Tharman Shanmugaratnam",
+  "target": "One Nation",
+  "relation": "CHAIRPERSON_OF",
+  "fact": "Tharman Shanmugaratnam is the chairperson of One Nation",
+  "valid_at": "2024-01-01T19:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "53d7488e-86d9-4fb5-b9be-571e56cf9268"
+  ]
+ },
+ {
+  "uuid": "2276bf73-cf27-4a63-9cb1-1c2fbe5da55f",
+  "source": "University of Michigan",
+  "target": "Los Angeles",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of University of Michigan is located in the city of Ann Arbor.",
+  "valid_at": "2024-01-01T12:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b62a42c6-c565-4f94-b0ef-ab38584305ea"
+  ]
+ },
+ {
+  "uuid": "9c4f6f19-fe12-495e-b496-9f0369e667b0",
+  "source": "Peter Stone",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Peter Stone is a citizen of United States of America.",
+  "valid_at": "2024-01-01T12:14:00+00:00",
+  "invalid_at": "2024-01-01T20:38:00+00:00",
+  "expired_at": "2026-10-04T18:21:21.954042+00:00",
+  "episodes": [
+   "e18454a0-37de-49f0-8e55-3c5a0bd64306"
+  ]
+ },
+ {
+  "uuid": "b658e347-d61b-45e0-bc6c-9b55d29cbcd9",
+  "source": "Peter Stone",
+  "target": "Thailand",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Peter Stone is a citizen of Thailand.",
+  "valid_at": "2024-01-01T20:38:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "1a91d426-30db-407d-bae6-2a0422645981"
+  ]
+ },
+ {
+  "uuid": "78122d81-bce5-4085-b17d-1cbe26aafcec",
+  "source": "John Wesley",
+  "target": "Epworth",
+  "relation": "BORN_IN",
+  "fact": "John Wesley was born in the city of Epworth.",
+  "valid_at": "2024-01-01T12:15:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "dabe4ff4-2567-4046-9e35-c1572edde3be"
+  ]
+ },
+ {
+  "uuid": "439810fe-e455-484d-8161-63e79309ed33",
+  "source": "Louisa May Alcott",
+  "target": "New York City",
+  "relation": "WORKS_IN",
+  "fact": "Louisa May Alcott worked in the city of Boston.",
+  "valid_at": "2024-01-01T12:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "215a2768-2575-4f2c-bb09-2d6546d9a744"
+  ]
+ },
+ {
+  "uuid": "27cef9c1-de8e-4178-be1a-50de56d354f2",
+  "source": "Jurassic Park",
+  "target": "United States of America",
+  "relation": "CREATED_IN",
+  "fact": "Jurassic Park was created in the country of United States of America.",
+  "valid_at": "2024-01-01T12:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "835da904-ee43-4ffe-99a8-f2edb2fae868"
+  ]
+ },
+ {
+  "uuid": "37a5fd56-ef5a-47f7-bd32-116fbe553a4d",
+  "source": "Einojuhani Rautavaara",
+  "target": "Helsinki",
+  "relation": "BORN_IN",
+  "fact": "Einojuhani Rautavaara was born in the city of Helsinki.",
+  "valid_at": "2024-01-01T12:28:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "da9cdc4b-3b1d-4ef5-a1b0-8e8f9f2bf1bb"
+  ]
+ },
+ {
+  "uuid": "8aac1f07-bfe5-4f3d-8553-0123f82d12ec",
+  "source": "Spain",
+  "target": "Hartford",
+  "relation": "HAS_CAPITAL",
+  "fact": "The capital of Spain is Hartford.",
+  "valid_at": "2024-01-01T12:30:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "21da1502-38c8-4c4f-b493-05d1a3fed10f"
+  ]
+ },
+ {
+  "uuid": "ec7d4566-053a-4ef9-b106-3e67082399af",
+  "source": "James Patterson",
+  "target": "Alex Cross",
+  "relation": "IS_FAMOUS_FOR",
+  "fact": "James Patterson is famous for Alex Cross",
+  "valid_at": "2024-01-01T12:45:00+00:00",
+  "invalid_at": "2024-01-02T12:39:00+00:00",
+  "expired_at": "2026-10-04T18:48:45.501415+00:00",
+  "episodes": [
+   "16b849fa-55b3-4cfd-89be-94d802661c6e"
+  ]
+ },
+ {
+  "uuid": "6d20c7be-f205-40c7-878a-bf29bb418bf6",
+  "source": "James Patterson",
+  "target": "South Park",
+  "relation": "IS_FAMOUS_FOR",
+  "fact": "James Patterson is famous for South Park",
+  "valid_at": "2024-01-02T12:39:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f605d73e-2ca8-4087-a0ca-6d8b87f20724"
+  ]
+ },
+ {
+  "uuid": "920afa90-809e-49cf-a47f-cc1eb058b5f3",
+  "source": "Bronson Pinchot",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Bronson Pinchot is a citizen of United States of America.",
+  "valid_at": "2024-01-01T13:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b91d68b5-9cad-423b-9b63-00e3f86a85f7"
+  ]
+ },
+ {
+  "uuid": "ac1312b1-20cc-4141-bd90-c6b5931d0c03",
+  "source": "Cy Young",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Cy Young is a citizen of United States of America.",
+  "valid_at": "2024-01-01T13:14:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f3e782db-34fb-4858-aeb2-79432ebfc1f3"
+  ]
+ },
+ {
+  "uuid": "80e78694-c666-45a1-b953-cc42ffc3bde9",
+  "source": "Margaret Truman",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Martin Luther King Jr. is a citizen of United States of America.",
+  "valid_at": "2024-01-01T17:20:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f57ad3d8-7987-4c29-9957-d7ec61a48c99"
+  ]
+ },
+ {
+  "uuid": "8018d68a-bb01-4a04-9d34-ed3fda74020a",
+  "source": "Margaret Truman",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Margaret Truman is a citizen of United States of America.",
+  "valid_at": "2024-01-01T13:30:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6df0bd60-fc51-44ad-a90c-65db3bc69867"
+  ]
+ },
+ {
+  "uuid": "5eac02fe-5be0-4100-818b-8399d16324a4",
+  "source": "Paul Begala",
+  "target": "Buddhism",
+  "relation": "IS_AFFILIATED_WITH",
+  "fact": "Paul Begala is affiliated with the religion of Buddhism.",
+  "valid_at": "2024-01-02T08:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "97817fb0-0631-4387-b6dd-93c5a65b1d86"
+  ]
+ },
+ {
+  "uuid": "4854937b-070a-47f3-9616-4671acbbb244",
+  "source": "Paul Begala",
+  "target": "Buddhism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Paul Begala is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T13:36:00+00:00",
+  "invalid_at": "2024-01-02T08:35:00+00:00",
+  "expired_at": "2026-10-04T18:41:46.421054+00:00",
+  "episodes": [
+   "fa1073e7-a731-4060-b393-1f36baf0c452"
+  ]
+ },
+ {
+  "uuid": "72bbbfeb-793f-42b9-90df-1c3dc4540124",
+  "source": "Ravichandran Ashwin",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Ravichandran Ashwin is associated with the sport of association football.",
+  "valid_at": "2024-01-01T22:32:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4c0dda82-ed16-4d3b-9f2e-709319dbe0d5"
+  ]
+ },
+ {
+  "uuid": "4c983e0a-6ab8-4d29-a5ac-305fde133d1e",
+  "source": "Ravichandran Ashwin",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Ravichandran Ashwin is associated with the sport of cricket.",
+  "valid_at": "2024-01-01T13:52:00+00:00",
+  "invalid_at": "2024-01-01T22:32:00+00:00",
+  "expired_at": "2026-10-04T18:24:07.210151+00:00",
+  "episodes": [
+   "c607b46e-45c1-4607-ba51-a84931710abd"
+  ]
+ },
+ {
+  "uuid": "b592aa53-31db-4544-b6d0-3b2525dd9d14",
+  "source": "Beijing",
+  "target": "Asia",
+  "relation": "LOCATED_IN",
+  "fact": "Beijing is located in the continent of Asia.",
+  "valid_at": "2024-01-01T14:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a9541263-b408-47ee-8aeb-d69265a948a4"
+  ]
+ },
+ {
+  "uuid": "13828365-dc2b-4bab-82c2-261f7c8034d6",
+  "source": "All Night Long",
+  "target": "Lionel Richie",
+  "relation": "PERFORMED_BY",
+  "fact": "All Night Long was performed by Lionel Richie.",
+  "valid_at": "2024-01-01T14:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2d847c8e-271d-4147-9b27-c9d55a7fb95e"
+  ]
+ },
+ {
+  "uuid": "0635c9de-6920-4618-a566-85bb0d0e1f50",
+  "source": "Howard University",
+  "target": "Washington, D.C.",
+  "relation": "HEADQUARTERED_IN",
+  "fact": "The headquarters of Howard University is located in the city of Washington, D.C.",
+  "valid_at": "2024-01-01T14:11:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "10e7b92e-14ff-4dcb-b7d3-49d1103f4856"
+  ]
+ },
+ {
+  "uuid": "dd3ec311-3db0-41e2-8f71-13532a31e614",
+  "source": "Howard University",
+  "target": "Mexico City",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of Howard University is located in the city of Mexico City.",
+  "valid_at": "2024-01-01T14:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fa3f868f-74b3-4377-a94d-69372fe876d1"
+  ]
+ },
+ {
+  "uuid": "dd0e7943-7d4b-45c8-a284-9f0a99716425",
+  "source": "Legolas",
+  "target": "J. R. R. Tolkien",
+  "relation": "CREATED_BY",
+  "fact": "Legolas was created by J. R. R. Tolkien.",
+  "valid_at": "2024-01-01T14:19:00+00:00",
+  "invalid_at": "2024-01-01T21:54:00+00:00",
+  "expired_at": "2026-10-04T18:23:11.776855+00:00",
+  "episodes": [
+   "57d2b513-2b5a-47fd-ae59-36f3fa75176e"
+  ]
+ },
+ {
+  "uuid": "bbac3d6e-2163-4fb5-a47f-611581f48fe2",
+  "source": "Legolas",
+  "target": "Garry Shandling",
+  "relation": "CREATED_BY",
+  "fact": "Legolas was created by Garry Shandling.",
+  "valid_at": "2024-01-01T21:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e2827047-7369-483f-a350-37ac7c53216c"
+  ]
+ },
+ {
+  "uuid": "7f94af16-d091-4bb0-ab37-0f35e28c60d4",
+  "source": "Chile",
+  "target": "Europe",
+  "relation": "LOCATED_IN",
+  "fact": "Chile is located in the continent of Europe.",
+  "valid_at": "2024-01-01T20:39:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d2b79a52-5210-4ef9-a816-659d85172357"
+  ]
+ },
+ {
+  "uuid": "61bc2268-bf7a-4e80-b2b5-a2da6e0f65ec",
+  "source": "Chile",
+  "target": "South America",
+  "relation": "IS_LOCATED_IN",
+  "fact": "Chile is located in the continent of South America.",
+  "valid_at": "2024-01-01T14:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "b8b48fd8-cba3-4d90-bdb9-ab5a7bbc3bee"
+  ]
+ },
+ {
+  "uuid": "1818c73b-d78f-4e3b-bd3b-7d3143f38556",
+  "source": "Chevrolet Vega",
+  "target": "General Motors",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced Chevrolet Vega is General Motors.",
+  "valid_at": "2024-01-01T15:04:00+00:00",
+  "invalid_at": "2024-01-02T01:05:00+00:00",
+  "expired_at": "2026-10-04T18:27:43.371995+00:00",
+  "episodes": [
+   "59818496-9c2f-40ad-9639-bc8f662143ae"
+  ]
+ },
+ {
+  "uuid": "a8ad4578-4874-4b75-88c4-a5885b392ee2",
+  "source": "Chevrolet Vega",
+  "target": "Toshiba",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced Chevrolet Vega is Toshiba.",
+  "valid_at": "2024-01-02T01:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "efb6020e-12a5-4c9a-83c1-8d8dc5eb6025"
+  ]
+ },
+ {
+  "uuid": "f727990d-eafa-4089-926d-649f9c3c54b1",
+  "source": "Pablo Picasso",
+  "target": "Paris",
+  "relation": "WORKED_IN",
+  "fact": "Pablo Picasso worked in the city of Paris.",
+  "valid_at": "2024-01-01T16:23:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "64bcfd2f-3089-4cbd-8475-1b42aa69b8e3"
+  ]
+ },
+ {
+  "uuid": "679267ec-8ba7-407b-9ece-b425c52cb792",
+  "source": "James Bond",
+  "target": "J. R. R. Tolkien",
+  "relation": "CREATED_BY",
+  "fact": "James Bond was created by Joseph Wright of Derby",
+  "valid_at": "2024-01-02T11:40:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "707937c3-d065-4790-8f04-07aed84e2552"
+  ]
+ },
+ {
+  "uuid": "db9479e2-babd-43db-8a30-fa4d8854c90e",
+  "source": "James Bond",
+  "target": "J. R. R. Tolkien",
+  "relation": "CREATED_BY",
+  "fact": "James Bond was created by Ian Fleming.",
+  "valid_at": "2024-01-01T15:24:00+00:00",
+  "invalid_at": "2024-01-02T11:40:00+00:00",
+  "expired_at": "2026-10-04T18:47:28.899798+00:00",
+  "episodes": [
+   "1ed836b4-e4c4-4555-82a4-3163e3bfe580"
+  ]
+ },
+ {
+  "uuid": "c79cccc5-1079-4f5b-8bb3-0cd7639cfe88",
+  "source": "Gran Turismo 4",
+  "target": "Polyphony Digital",
+  "relation": "DEVELOPED_BY",
+  "fact": "Gran Turismo 4 was developed by Polyphony Digital.",
+  "valid_at": "2024-01-01T15:35:00+00:00",
+  "invalid_at": "2024-01-02T04:14:00+00:00",
+  "expired_at": "2026-10-04T18:33:31.886744+00:00",
+  "episodes": [
+   "17a3267e-3fb0-40a5-9c76-5ed06469d49b"
+  ]
+ },
+ {
+  "uuid": "794b220c-2a9c-4dab-b933-793610414a7c",
+  "source": "Gran Turismo 4",
+  "target": "Blizzard Entertainment",
+  "relation": "DEVELOPED_BY",
+  "fact": "Gran Turismo 4 was developed by Blizzard Entertainment",
+  "valid_at": "2024-01-02T04:14:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d19d9852-97c9-445d-aea7-25d7360ef778"
+  ]
+ },
+ {
+  "uuid": "f4799e4a-23a5-43a5-aaa7-e379903baae1",
+  "source": "Central Coast Mariners FC",
+  "target": "Graham Arnold",
+  "relation": "HEAD_COACH_OF",
+  "fact": "The head coach of Central Coast Mariners FC is Graham Arnold.",
+  "valid_at": "2024-01-01T15:50:00+00:00",
+  "invalid_at": "2024-01-02T05:50:00+00:00",
+  "expired_at": "2026-10-04T18:37:47.914611+00:00",
+  "episodes": [
+   "4afe3a30-0a86-4f50-85c9-972942a409ba"
+  ]
+ },
+ {
+  "uuid": "16947bb8-f0e8-4de9-8bf6-f846adea5837",
+  "source": "Central Coast Mariners FC",
+  "target": "Sean Dyche",
+  "relation": "HEAD_COACH_OF",
+  "fact": "The head coach of Burnley F.C. is Sean Dyche.",
+  "valid_at": "2024-01-01T19:07:00+00:00",
+  "invalid_at": "2024-01-02T13:53:00+00:00",
+  "expired_at": "2026-10-04T18:51:11.761137+00:00",
+  "episodes": [
+   "5cd99ffb-6c20-4757-befe-3d8370bae080"
+  ]
+ },
+ {
+  "uuid": "1a7349f2-863d-4b06-89a4-d204bb3160e4",
+  "source": "Central Coast Mariners FC",
+  "target": "Michael O'Neill",
+  "relation": "HEAD_COACH_OF",
+  "fact": "The head coach of Central Coast Mariners FC is Michael O'Neill.",
+  "valid_at": "2024-01-02T05:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f4f685de-1841-4fac-9a68-5b79924e1399"
+  ]
+ },
+ {
+  "uuid": "1b54defd-0125-493f-858e-b98accd1b283",
+  "source": "Central Coast Mariners FC",
+  "target": "Jeff Hornacek",
+  "relation": "HEAD_COACH_OF",
+  "fact": "The head coach of Burnley F.C. is Jeff Hornacek.",
+  "valid_at": "2024-01-02T13:53:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e7bbcdb6-85f7-457f-bece-d0d5e2bfbc51"
+  ]
+ },
+ {
+  "uuid": "e944d17b-c10e-4c19-b10e-b344295fd99f",
+  "source": "Alexis de Tocqueville",
+  "target": "Christianity",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Alexis de Tocqueville is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T16:02:00+00:00",
+  "invalid_at": "2024-01-02T03:31:00+00:00",
+  "expired_at": "2026-10-04T18:32:07.985509+00:00",
+  "episodes": [
+   "e977bd8c-319e-46a6-bca7-f40688c34133"
+  ]
+ },
+ {
+  "uuid": "440031ac-146c-43a2-bff8-ebeb518668f5",
+  "source": "Alexis de Tocqueville",
+  "target": "The Church of Jesus Christ of Latter-day Saints",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Alexis de Tocqueville is affiliated with the religion of The Church of Jesus Christ of Latter-day Saints",
+  "valid_at": "2024-01-02T03:31:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "77a024fa-2eaf-47c9-be28-43636487c9f2"
+  ]
+ },
+ {
+  "uuid": "98ba3448-4ee0-495c-a177-7a639a1329ec",
+  "source": "Gran Turismo 6",
+  "target": "Polyphony Digital",
+  "relation": "DEVELOPED_BY",
+  "fact": "Gran Turismo 6 was developed by Polyphony Digital.",
+  "valid_at": "2024-01-01T16:12:00+00:00",
+  "invalid_at": "2024-01-02T06:19:00+00:00",
+  "expired_at": "2026-10-04T18:38:24.403903+00:00",
+  "episodes": [
+   "f85f058f-352d-4ee0-a366-d4a4ac713380"
+  ]
+ },
+ {
+  "uuid": "d504992a-6579-480e-be4f-28b0e000b5bd",
+  "source": "Gran Turismo 6",
+  "target": "CERN",
+  "relation": "DEVELOPED_BY",
+  "fact": "Gran Turismo 6 was developed by CERN.",
+  "valid_at": "2024-01-02T06:19:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "69d37e87-0233-4065-a279-2aeb81df9fc6"
+  ]
+ },
+ {
+  "uuid": "64c69c8a-c824-49b1-9637-a69a1eb01145",
+  "source": "MD 454 Myst\u00e8re IV",
+  "target": "General Motors",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced MD 454 Myst\u00e8re IV is Dassault Aviation.",
+  "valid_at": "2024-01-01T16:15:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d92e3d23-dc72-46f0-b087-cd35c42e66fa"
+  ]
+ },
+ {
+  "uuid": "e6d2571b-d973-4ad8-ba52-62624200fa96",
+  "source": "Majel Barrett",
+  "target": "United States of America",
+  "relation": "CITIZEN_OF",
+  "fact": "Majel Barrett is a citizen of United States of America.",
+  "valid_at": "2024-01-01T16:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e2b29741-6263-40db-aab9-19444ea48f32"
+  ]
+ },
+ {
+  "uuid": "3e2dc5f6-378d-4446-8440-ba1075796f53",
+  "source": "Rumiko Takahashi",
+  "target": "Japan",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Rumiko Takahashi is a citizen of Japan.",
+  "valid_at": "2024-01-01T17:16:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2ac8ad3b-0142-46f8-b473-368d71c70f75"
+  ]
+ },
+ {
+  "uuid": "fb728157-e908-4322-a56b-73e15a74a03c",
+  "source": "Pauline Hanson",
+  "target": "One Nation",
+  "relation": "CHAIRPERSON_OF",
+  "fact": "Pauline Hanson is the chairperson of One Nation.",
+  "valid_at": "2024-01-01T17:26:00+00:00",
+  "invalid_at": "2024-01-01T19:45:00+00:00",
+  "expired_at": "2026-10-04T18:20:13.521353+00:00",
+  "episodes": [
+   "4f85cf6d-0378-466a-9ced-e05d05f36a82"
+  ]
+ },
+ {
+  "uuid": "3a95437a-d4de-4ea3-b1aa-db6ee81bdb13",
+  "source": "Euripides",
+  "target": "jazz",
+  "relation": "PLAYS_TYPE_OF_MUSIC",
+  "fact": "The type of music that Euripides plays is black comedy.",
+  "valid_at": "2024-01-02T08:53:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "dd855b0b-c37d-425c-a078-bc8827209919"
+  ]
+ },
+ {
+  "uuid": "2742bb30-4df2-49cf-bd54-b1765bce4233",
+  "source": "Euripides",
+  "target": "Greek tragedy",
+  "relation": "PLAYS",
+  "fact": "The type of music that Euripides plays is Greek tragedy.",
+  "valid_at": "2024-01-01T17:32:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "61a5ba0a-5ea2-4067-a715-562ae2b087a7"
+  ]
+ },
+ {
+  "uuid": "572cf4a8-aebf-41c2-856e-0365894e49d4",
+  "source": "Chicago Symphony Orchestra",
+  "target": "Aleksandar Vu\u010di\u0107",
+  "relation": "DIRECTS",
+  "fact": "The director of Chicago Symphony Orchestra is Riccardo Muti.",
+  "valid_at": "2024-01-01T17:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e43da9e4-83b5-4e23-ae37-1e1b9f7362a3"
+  ]
+ },
+ {
+  "uuid": "bddb573b-ab4c-4617-bb3a-f35b30e139b1",
+  "source": "Chicago Symphony Orchestra",
+  "target": "Brian Epstein",
+  "relation": "DIRECTED_BY",
+  "fact": "The director of Chicago Symphony Orchestra is Brian Epstein.",
+  "valid_at": "2024-01-01T22:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "be98f3c0-6e92-49db-8c06-b2b8f43cb2cd"
+  ]
+ },
+ {
+  "uuid": "0a9e9810-9371-4e1f-b643-8c57b2a28980",
+  "source": "John E. Sununu",
+  "target": "Christianity",
+  "relation": "AFFILIATED_WITH",
+  "fact": "John E. Sununu is affiliated with the religion of Christianity.",
+  "valid_at": "2024-01-01T21:30:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "63194f3a-c19e-4ee0-b7a3-b393a1c5264d"
+  ]
+ },
+ {
+  "uuid": "76dbebfa-a235-41f3-8c29-1393c590c057",
+  "source": "John E. Sununu",
+  "target": "Christianity",
+  "relation": "AFFILIATED_WITH",
+  "fact": "John E. Sununu is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T17:49:00+00:00",
+  "invalid_at": "2024-01-01T21:30:00+00:00",
+  "expired_at": "2026-10-04T18:22:21.104561+00:00",
+  "episodes": [
+   "9447dd81-542e-48e4-8f90-1246f019699f"
+  ]
+ },
+ {
+  "uuid": "15e6ef78-854f-473f-a93f-5af1fc328ce0",
+  "source": "Ashton Kutcher",
+  "target": "United States of America",
+  "relation": "CITIZEN_OF",
+  "fact": "Ashton Kutcher is a citizen of United States of America.",
+  "valid_at": "2024-01-01T17:56:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a5932ba6-97f2-4ae6-90d6-3ec3a69653d8"
+  ]
+ },
+ {
+  "uuid": "72c95671-c519-4ac7-a60f-26d9f41bd699",
+  "source": "Alex Oxlade-Chamberlain",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Alex Oxlade-Chamberlain is associated with the sport of association football.",
+  "valid_at": "2024-01-01T17:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d35e6c00-80f7-4bff-8599-575ca928a71b"
+  ]
+ },
+ {
+  "uuid": "4b17a102-17f5-45c6-a476-6b61aac38421",
+  "source": "Joseph de Maistre",
+  "target": "Methodism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Joseph de Maistre is affiliated with the religion of Methodism.",
+  "valid_at": "2024-01-01T20:12:00+00:00",
+  "invalid_at": "2024-01-02T12:28:00+00:00",
+  "expired_at": "2026-10-04T18:48:30.324088+00:00",
+  "episodes": [
+   "5eee0dfe-ba52-4e95-a753-5c4e5241e9b1"
+  ]
+ },
+ {
+  "uuid": "a10c2d88-8988-4d50-a1b5-33a4809f2e0a",
+  "source": "Joseph de Maistre",
+  "target": "Alexis de Tocqueville",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Joseph de Maistre is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T18:01:00+00:00",
+  "invalid_at": "2024-01-01T20:12:00+00:00",
+  "expired_at": "2026-10-04T18:20:44.887770+00:00",
+  "episodes": [
+   "0e14b94a-f9af-4b75-8ef7-fd2f2b333933"
+  ]
+ },
+ {
+  "uuid": "8104574a-38b2-43ab-86b0-f9e2d294d6c0",
+  "source": "Geoffrey Chaucer",
+  "target": "Kingdom of England",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Geoffrey Chaucer is a citizen of Kingdom of England",
+  "valid_at": "2024-01-02T04:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "270d46cc-36be-467d-8a87-dd36aa509540"
+  ]
+ },
+ {
+  "uuid": "42c38514-d33f-4720-ac67-fc3af3bd62c9",
+  "source": "Geoffrey Chaucer",
+  "target": "The Canterbury Tales",
+  "relation": "IS_FAMOUS_FOR",
+  "fact": "Geoffrey Chaucer is famous for The Canterbury Tales",
+  "valid_at": "2024-01-02T05:36:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7865442a-fd6c-4c4b-8be0-10bdd9133772"
+  ]
+ },
+ {
+  "uuid": "9d1a0abc-917f-4a5e-b4d3-c988d0c4290f",
+  "source": "Miss Havisham",
+  "target": "Geoffrey Chaucer",
+  "relation": "CREATED_BY",
+  "fact": "Miss Havisham was created by Charles Dickens.",
+  "valid_at": "2024-01-01T18:24:00+00:00",
+  "invalid_at": "2024-01-02T00:34:00+00:00",
+  "expired_at": "2026-10-04T18:26:38.615935+00:00",
+  "episodes": [
+   "7676c461-c46d-414d-a6d0-b5d5264eebf0"
+  ]
+ },
+ {
+  "uuid": "4afe3cc3-0f4d-4177-a486-3f245ddfb634",
+  "source": "Miss Havisham",
+  "target": "Gerald Ford",
+  "relation": "CREATED_BY",
+  "fact": "Miss Havisham was created by Gerald Ford",
+  "valid_at": "2024-01-02T00:34:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c60507fd-42da-4e39-a022-7609d75360b6"
+  ]
+ },
+ {
+  "uuid": "5e277785-52b9-469b-8e68-31946750c711",
+  "source": "Lionel Hollins",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Lionel Hollins is associated with the sport of association football.",
+  "valid_at": "2024-01-02T11:31:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e4939740-b29c-48ba-beeb-94a234328680"
+  ]
+ },
+ {
+  "uuid": "ed62824f-3a12-4b55-be6b-7cbe2aed74a7",
+  "source": "Lionel Hollins",
+  "target": "shooting guard",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Lionel Hollins is associated with the sport of basketball.",
+  "valid_at": "2024-01-01T18:25:00+00:00",
+  "invalid_at": "2024-01-02T11:31:00+00:00",
+  "expired_at": "2026-10-04T18:46:59.286886+00:00",
+  "episodes": [
+   "3c4c5a8e-0a68-4bae-ae87-0fd74d2cd4f4"
+  ]
+ },
+ {
+  "uuid": "6daeca44-104a-44e9-aae2-63150cd4b2f7",
+  "source": "St. Bonaventure University",
+  "target": "Joseph de Maistre",
+  "relation": "AFFILIATED_WITH",
+  "fact": "St. Bonaventure University is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-01T19:08:00+00:00",
+  "invalid_at": "2024-01-02T09:33:00+00:00",
+  "expired_at": "2026-10-04T18:43:52.752454+00:00",
+  "episodes": [
+   "e03f5308-06ae-4092-a891-8134acee8f0c"
+  ]
+ },
+ {
+  "uuid": "c082b836-831c-4b3c-b476-ab3fe9cf9682",
+  "source": "St. Bonaventure University",
+  "target": "Church of Scotland",
+  "relation": "AFFILIATED_WITH",
+  "fact": "St. Bonaventure University is affiliated with the religion of Church of Scotland.",
+  "valid_at": "2024-01-02T09:33:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d0e785a7-eef4-4cfe-ade0-651be3b3d90d"
+  ]
+ },
+ {
+  "uuid": "eb84064b-06be-41ef-bfeb-585015c649d2",
+  "source": "Germany national football team",
+  "target": "Joachim L\u00f6w",
+  "relation": "HEAD_COACH_OF",
+  "fact": "Germany national football team has head coach Joachim L\u00f6w",
+  "valid_at": "2024-01-01T19:11:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "37cc071b-ab2f-4c83-a17a-6ae7cc137381"
+  ]
+ },
+ {
+  "uuid": "497108b5-526e-45ad-a160-e8613bd2b413",
+  "source": "Armenian Apostolic Church",
+  "target": "Gregory the Illuminator",
+  "relation": "FOUNDED_BY",
+  "fact": "Armenian Apostolic Church was founded by Gregory the Illuminator.",
+  "valid_at": "2024-01-01T19:18:00+00:00",
+  "invalid_at": "2024-01-02T06:59:00+00:00",
+  "expired_at": "2026-10-04T18:39:47.792125+00:00",
+  "episodes": [
+   "7aff9fdb-ae9e-4b6e-a598-19ab3a3648e6"
+  ]
+ },
+ {
+  "uuid": "aafb991e-c698-44b6-b5b3-5abf11bf9386",
+  "source": "Armenian Apostolic Church",
+  "target": "Henry Ford",
+  "relation": "FOUNDED_BY",
+  "fact": "Armenian Apostolic Church was founded by Henry Ford",
+  "valid_at": "2024-01-02T06:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "02348eb8-79e8-422c-b76a-3fce4de066ff"
+  ]
+ },
+ {
+  "uuid": "d4ddc39b-0886-44ca-90c0-1559e6d0603c",
+  "source": "Children of Dune",
+  "target": "Frank Herbert",
+  "relation": "AUTHOR_OF",
+  "fact": "Children of Dune is authored by Frank Herbert.",
+  "valid_at": "2024-01-01T19:32:00+00:00",
+  "invalid_at": "2024-01-02T09:54:00+00:00",
+  "expired_at": "2026-10-04T18:44:12.015823+00:00",
+  "episodes": [
+   "9450b7c6-01f5-4308-bd84-d8b78aa91449"
+  ]
+ },
+ {
+  "uuid": "9ddb69b9-1535-43d7-8dda-5cbf719077c8",
+  "source": "Children of Dune",
+  "target": "Veronica Roth",
+  "relation": "AUTHOR_OF",
+  "fact": "Children of Dune is authored by Veronica Roth.",
+  "valid_at": "2024-01-02T09:54:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "23beff23-9552-4c70-bca1-f1b6de09c5af"
+  ]
+ },
+ {
+  "uuid": "29ce57cf-6814-4435-86c4-cee96e21da86",
+  "source": "Kyra Sedgwick",
+  "target": "New York City",
+  "relation": "BORN_IN",
+  "fact": "Kyra Sedgwick was born in the city of New York City.",
+  "valid_at": "2024-01-01T20:22:00+00:00",
+  "invalid_at": "2024-01-02T09:25:00+00:00",
+  "expired_at": "2026-10-04T18:43:35.865708+00:00",
+  "episodes": [
+   "fe3da4c0-2427-40bd-9eb7-6e80a1699497"
+  ]
+ },
+ {
+  "uuid": "9c52a108-a5b9-4aee-9124-ad63fbf2617d",
+  "source": "Kyra Sedgwick",
+  "target": "Brighton",
+  "relation": "BORN_IN",
+  "fact": "Kyra Sedgwick was born in the city of Brighton.",
+  "valid_at": "2024-01-02T09:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fdaa7597-7c4f-454a-9aca-a29c9ac8f9b7"
+  ]
+ },
+ {
+  "uuid": "2eb62f9f-6417-487d-a5ec-6e1bb60897cb",
+  "source": "Desperate Housewives",
+  "target": "Marc Cherry",
+  "relation": "CREATED_BY",
+  "fact": "Desperate Housewives was created by Marc Cherry",
+  "valid_at": "2024-01-01T20:27:00+00:00",
+  "invalid_at": "2024-01-02T08:25:00+00:00",
+  "expired_at": "2026-10-04T18:41:33.931688+00:00",
+  "episodes": [
+   "32e29b0d-09f0-4e44-bc7c-20c7bd69828e"
+  ]
+ },
+ {
+  "uuid": "b84f3775-9727-448f-a6b6-0576dec57079",
+  "source": "Desperate Housewives",
+  "target": "Edgar Reitz",
+  "relation": "CREATED_BY",
+  "fact": "Desperate Housewives was created by Edgar Reitz.",
+  "valid_at": "2024-01-02T08:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9f6a1c21-bc45-47e8-b9f7-5c42c4eb1164"
+  ]
+ },
+ {
+  "uuid": "16ac0048-09a3-47f6-9a7f-157fe5da2a9d",
+  "source": "Bartholomew Fayre: A Comedy",
+  "target": "Laurence Olivier",
+  "relation": "AUTHOR_OF",
+  "fact": "Bartholomew Fayre: A Comedy is authored by Ben Jonson.",
+  "valid_at": "2024-01-01T20:35:00+00:00",
+  "invalid_at": "2024-01-02T11:35:00+00:00",
+  "expired_at": "2026-10-04T18:47:06.390746+00:00",
+  "episodes": [
+   "59bbb614-dd18-4799-97ba-666d87d7e80d"
+  ]
+ },
+ {
+  "uuid": "6ede5a30-bdf5-455c-bfaf-e011714bf637",
+  "source": "Bartholomew Fayre: A Comedy",
+  "target": "William Shakespeare",
+  "relation": "AUTHOR_OF",
+  "fact": "Bartholomew Fayre: A Comedy is authored by William Shakespeare",
+  "valid_at": "2024-01-02T11:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "47243cfb-3ba8-41fd-b2ea-a3f6d1877b8c"
+  ]
+ },
+ {
+  "uuid": "c3f32efa-18a8-451c-9eaf-73d1d7e7eb0e",
+  "source": "power forward",
+  "target": "rugby",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "power forward is associated with the sport of rugby.",
+  "valid_at": "2024-01-02T06:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a313adcf-4e1c-46d7-a531-6a65484fedfc"
+  ]
+ },
+ {
+  "uuid": "fa0321c4-2bf1-4836-ba31-7894ff19ae68",
+  "source": "power forward",
+  "target": "shooting guard",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "power forward is associated with the sport of basketball.",
+  "valid_at": "2024-01-01T21:05:00+00:00",
+  "invalid_at": "2024-01-02T06:05:00+00:00",
+  "expired_at": "2026-10-04T18:38:09.828545+00:00",
+  "episodes": [
+   "1a844cb4-c50b-4798-a1c1-473b26c1575d"
+  ]
+ },
+ {
+  "uuid": "216330e7-70ef-43d4-8fc0-094efa642a46",
+  "source": "Garry Shandling",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Garry Shandling is a citizen of United States of America.",
+  "valid_at": "2024-01-01T21:15:00+00:00",
+  "invalid_at": "2024-01-01T23:07:00+00:00",
+  "expired_at": "2026-10-04T18:25:18.254650+00:00",
+  "episodes": [
+   "28462d08-810f-477f-b75c-8e42a5da6adb"
+  ]
+ },
+ {
+  "uuid": "2d06d29e-57cb-4095-8d77-b6c7e060e6cc",
+  "source": "Garry Shandling",
+  "target": "Scotland",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Garry Shandling is a citizen of Scotland.",
+  "valid_at": "2024-01-01T23:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0a3e729c-d0ac-4e32-9ead-6588f47cb2ba"
+  ]
+ },
+ {
+  "uuid": "040d605c-3ee4-4b4e-99c8-e2e0d9971039",
+  "source": "Faure Essozimna Gnassingb\u00e9 Eyad\u00e9ma",
+  "target": "Thailand",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Faure Essozimna Gnassingb\u00e9 Eyad\u00e9ma is a citizen of Togo.",
+  "valid_at": "2024-01-01T21:32:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8f28e769-3244-4e86-99e2-0f2abbef93ea"
+  ]
+ },
+ {
+  "uuid": "68291ce2-5dec-41a9-9e74-968323a3f798",
+  "source": "A. A. Milne",
+  "target": "London",
+  "relation": "BORN_IN",
+  "fact": "A. A. Milne was born in the city of London.",
+  "valid_at": "2024-01-01T21:38:00+00:00",
+  "invalid_at": "2024-01-02T08:45:00+00:00",
+  "expired_at": "2026-10-04T18:42:09.587446+00:00",
+  "episodes": [
+   "e35cc447-491f-46f4-aa09-84a1ee57ce23"
+  ]
+ },
+ {
+  "uuid": "bcf72bbe-cbad-4b6f-b231-1100aa6f3df0",
+  "source": "A. A. Milne",
+  "target": "L\u00fcftelberg",
+  "relation": "BORN_IN",
+  "fact": "A. A. Milne was born in the city of L\u00fcftelberg.",
+  "valid_at": "2024-01-02T08:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2ef69023-ba47-481d-afd0-9aa5ace90e3d"
+  ]
+ },
+ {
+  "uuid": "cc305ad9-1db6-480a-9844-0149675fd64a",
+  "source": "Mike Bibby",
+  "target": "power forward",
+  "relation": "PLAYS_POSITION",
+  "fact": "Mike Bibby plays the position of point guard.",
+  "valid_at": "2024-01-01T21:52:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2d1acac2-ca4f-4373-9ce8-b5c761521a86"
+  ]
+ },
+ {
+  "uuid": "aa33e5f4-a20c-41cb-ace4-0d3cc1d5f528",
+  "source": "Chicago Boys",
+  "target": "Yale University",
+  "relation": "EDUCATED_AT",
+  "fact": "The univeristy where Chicago Boys was educated is Yale University.",
+  "valid_at": "2024-01-01T21:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "97553b3a-4af9-4e91-b8bb-7648457baf61"
+  ]
+ },
+ {
+  "uuid": "025a5345-2cae-46df-bf69-0cc166af5726",
+  "source": "Martin Luther",
+  "target": "Luther Bible",
+  "relation": "AUTHOR_OF",
+  "fact": "Martin Luther is the author of Luther Bible.",
+  "valid_at": "2024-01-01T22:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7db40efc-ef49-4f68-82e3-a1c942b5edaa"
+  ]
+ },
+ {
+  "uuid": "328180c5-c2ce-44a0-903e-c2d7918f3787",
+  "source": "Chicago",
+  "target": "Jean Baptiste Point du Sable",
+  "relation": "FOUNDED_BY",
+  "fact": "Chicago was founded by Jean Baptiste Point du Sable.",
+  "valid_at": "2024-01-01T22:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fe276a94-3cef-4c02-a3fa-f478b62a1146"
+  ]
+ },
+ {
+  "uuid": "e24adcf1-0c18-4069-8f36-dd82c8ecad29",
+  "source": "Gordon Taylor",
+  "target": "association football",
+  "relation": "IS_ASSOCIATED_WITH",
+  "fact": "Gordon Taylor is associated with the sport of association football.",
+  "valid_at": "2024-01-01T22:27:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "e7337811-b94f-4f27-b57b-8c7c0caff461"
+  ]
+ },
+ {
+  "uuid": "09a9839f-fa1e-4f15-9a4c-ee20ed6b97c2",
+  "source": "Ford Motor Company",
+  "target": "Ford Falcon",
+  "relation": "PRODUCES",
+  "fact": "The company that produced Ford Falcon is Ford Motor Company.",
+  "valid_at": "2024-01-02T03:48:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ee0b88f5-d557-4c7a-9110-7f7575444447"
+  ]
+ },
+ {
+  "uuid": "2179828b-f931-4505-903c-a76c599920e9",
+  "source": "Kevin Bacon",
+  "target": "Kyra Sedgwick",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Kevin Bacon is married to Kyra Sedgwick.",
+  "valid_at": "2024-01-01T23:10:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "05a1ce31-c9a1-4fe9-a32e-13ebac968bd7"
+  ]
+ },
+ {
+  "uuid": "20bd3b2d-a479-4bd8-892d-f08b1b4c0137",
+  "source": "Walter Lippmann",
+  "target": "Yale University",
+  "relation": "EDUCATED_AT",
+  "fact": "The univeristy where Walter Lippmann was educated is Harvard University.",
+  "valid_at": "2024-01-01T23:11:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "5d4c1cb5-16a6-4ae4-87a1-63afbbcf45e7",
+   "5d4681a6-a454-475a-8477-90b79209e182"
+  ]
+ },
+ {
+  "uuid": "cf68de1f-0524-4f5c-8a33-226f512d77da",
+  "source": "Blandings Castle",
+  "target": "P. G. Wodehouse",
+  "relation": "CREATED_BY",
+  "fact": "Blandings Castle was created by P. G. Wodehouse.",
+  "valid_at": "2024-01-01T23:41:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ba2f5228-c3cf-44b6-9702-189ca3419259"
+  ]
+ },
+ {
+  "uuid": "1bd80654-6156-453d-9c05-a37fddc6750c",
+  "source": "Emo Philips",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Emo Philips is a citizen of United States of America",
+  "valid_at": "2024-01-02T00:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "2196cbdc-3786-41e4-bbef-6520555100fc"
+  ]
+ },
+ {
+  "uuid": "32ed6b8f-65c2-45f4-9678-31af0448b166",
+  "source": "James L. Brooks",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "James L. Brooks is a citizen of United States of America.",
+  "valid_at": "2024-01-02T00:58:00+00:00",
+  "invalid_at": "2024-01-02T12:49:00+00:00",
+  "expired_at": "2026-10-04T18:49:10.629103+00:00",
+  "episodes": [
+   "b8671b72-6807-4cc6-b53a-5bcf5d902e40"
+  ]
+ },
+ {
+  "uuid": "8c262789-4283-4766-80b5-3ff7494f7dc8",
+  "source": "James L. Brooks",
+  "target": "Boris Johnson",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "James L. Brooks is a citizen of United Kingdom.",
+  "valid_at": "2024-01-02T12:49:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "ab6d3194-a257-4af3-9db3-e027932cf19d"
+  ]
+ },
+ {
+  "uuid": "f6e270f4-ad49-4d81-80b8-3329afa9314e",
+  "source": "Jane Foster",
+  "target": "Natalie Portman",
+  "relation": "PERFORMED_BY",
+  "fact": "Jane Foster was performed by Natalie Portman",
+  "valid_at": "2024-01-02T01:06:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d880ea86-fa07-4f41-9871-9b5d696eac7e"
+  ]
+ },
+ {
+  "uuid": "be1c7d33-e26b-4c58-924f-ca83c963f4e3",
+  "source": "Endgame",
+  "target": "Samuel Beckett",
+  "relation": "CREATED_BY",
+  "fact": "Endgame was created by Samuel Beckett",
+  "valid_at": "2024-01-02T01:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7a92a833-fca0-4edd-833e-902072de9733"
+  ]
+ },
+ {
+  "uuid": "341ba192-13ab-45f9-90b4-c5b28cde9de1",
+  "source": "David Crane",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "David Crane is a citizen of United States of America.",
+  "valid_at": "2024-01-02T01:16:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4bfc600b-f0e8-428b-ac9e-f74ac165e63c"
+  ]
+ },
+ {
+  "uuid": "4f879be8-661e-4a0e-8426-6405d5114aad",
+  "source": "Daily Planet",
+  "target": "Serbian",
+  "relation": "WRITTEN_IN",
+  "fact": "Daily Planet was written in the language of Serbian.",
+  "valid_at": "2024-01-02T02:24:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "04284129-9187-4296-a182-14ab9a87b7d4"
+  ]
+ },
+ {
+  "uuid": "3e307f35-a5e4-41e4-bb45-384628dce66b",
+  "source": "Shawn Bradley",
+  "target": "Rich Harden",
+  "relation": "PLAYS_POSITION",
+  "fact": "Shawn Bradley plays the position of center.",
+  "valid_at": "2024-01-02T01:36:00+00:00",
+  "invalid_at": "2024-01-02T04:16:00+00:00",
+  "expired_at": "2026-10-04T18:33:40.489065+00:00",
+  "episodes": [
+   "26f747c1-72ca-4223-9bea-bba5cc2ca8be"
+  ]
+ },
+ {
+  "uuid": "04eadc5f-c704-4345-9f72-3f240a45a773",
+  "source": "Shawn Bradley",
+  "target": "midfielder",
+  "relation": "PLAYS_POSITION",
+  "fact": "Shawn Bradley plays the position of midfielder.",
+  "valid_at": "2024-01-02T04:16:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4378d84d-006a-4a0f-b068-89b48712442d"
+  ]
+ },
+ {
+  "uuid": "10286ac4-e588-4f98-a4e7-629e5908bca5",
+  "source": "Allen Funt",
+  "target": "Peter Funt",
+  "relation": "IS_PARENT_OF",
+  "fact": "Allen Funt's child is Peter Funt.",
+  "valid_at": "2024-01-02T01:44:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "561df450-b75e-48e6-ba0a-d19e8069dc7c"
+  ]
+ },
+ {
+  "uuid": "43d1a95a-535a-4090-a380-db82653034fb",
+  "source": "Allen Funt",
+  "target": "Alexander Stirling Calder",
+  "relation": "CHILD_OF",
+  "fact": "Allen Funt's child is Alexander Stirling Calder.",
+  "valid_at": "2024-01-02T13:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7efca6e5-4663-483a-b410-f8bd0cb4c7ff"
+  ]
+ },
+ {
+  "uuid": "599e2452-f25a-4885-a083-08466aedb08d",
+  "source": "H. P. Lovecraft",
+  "target": "Providence",
+  "relation": "WORKS_IN",
+  "fact": "H. P. Lovecraft worked in the city of Providence.",
+  "valid_at": "2024-01-02T02:04:00+00:00",
+  "invalid_at": "2024-01-02T10:19:00+00:00",
+  "expired_at": "2026-10-04T18:44:44.423234+00:00",
+  "episodes": [
+   "bc77235b-aa25-46f0-955d-ceaf61d05beb"
+  ]
+ },
+ {
+  "uuid": "51210121-46f9-4b2c-bec4-17e1c46ccf29",
+  "source": "H. P. Lovecraft",
+  "target": "Ottawa",
+  "relation": "WORKS_IN",
+  "fact": "H. P. Lovecraft worked in the city of Ottawa.",
+  "valid_at": "2024-01-02T10:19:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a9068b04-8c34-4f6f-9bad-8376a156ff9e"
+  ]
+ },
+ {
+  "uuid": "6644845c-961b-44a1-a54c-0d7208922421",
+  "source": "Dina Merrill",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Dina Merrill is a citizen of United States of America.",
+  "valid_at": "2024-01-02T02:22:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "6b6436fe-f878-4c0c-ae93-5cc5d6f6136f"
+  ]
+ },
+ {
+  "uuid": "65ebbdd4-b62a-4a34-a30d-1fbf88b0ae5f",
+  "source": "Inuyasha",
+  "target": "Terrance Dicks",
+  "relation": "AUTHOR_OF",
+  "fact": "Inuyasha is authored by Terrance Dicks.",
+  "valid_at": "2024-01-02T11:20:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "13fa6ffa-a17b-4269-9764-5629f8444119"
+  ]
+ },
+ {
+  "uuid": "a188c6df-3e40-40ee-8e42-9eb27a12b8eb",
+  "source": "Inuyasha",
+  "target": "Rumiko Takahashi",
+  "relation": "AUTHOR_OF",
+  "fact": "Inuyasha is authored by Rumiko Takahashi.",
+  "valid_at": "2024-01-02T02:25:00+00:00",
+  "invalid_at": "2024-01-02T11:20:00+00:00",
+  "expired_at": "2026-10-04T18:46:28.493534+00:00",
+  "episodes": [
+   "43fecd4a-efba-4e66-b8c2-d59c06df7b4e"
+  ]
+ },
+ {
+  "uuid": "1c419471-abfd-452c-b0fe-b87d6b554157",
+  "source": "Tyler Hansbrough",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Tyler Hansbrough is associated with the sport of basketball.",
+  "valid_at": "2024-01-02T02:34:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "f3e9cb4a-9ca1-4461-a20b-09b95e695aab"
+  ]
+ },
+ {
+  "uuid": "6d8cda08-98ba-4914-a602-8b566b79fe1d",
+  "source": "Masashi Kishimoto",
+  "target": "Masashi Kishimoto",
+  "relation": "IS_FAMOUS_FOR",
+  "fact": "Masashi Kishimoto is famous for Naruto.",
+  "valid_at": "2024-01-02T05:31:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8080cb40-1c6b-44d0-9f4d-53ff29c90db4"
+  ]
+ },
+ {
+  "uuid": "1bdcf53e-830f-4162-adc6-a5ff41e85a32",
+  "source": "Federico Fellini",
+  "target": "Giulietta Masina",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Federico Fellini is married to Giulietta Masina.",
+  "valid_at": "2024-01-02T03:15:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0a6c9106-400b-4ef0-9bc6-17f15346af65"
+  ]
+ },
+ {
+  "uuid": "a57fdf5d-9363-4950-8eb5-df1906d6d469",
+  "source": "Michael Patrick Carroll",
+  "target": "Religious Society of Friends",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Michael Patrick Carroll is affiliated with the religion of Religious Society of Friends.",
+  "valid_at": "2024-01-02T05:06:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "082914e4-3b09-4639-8f2a-5f14ffcac999"
+  ]
+ },
+ {
+  "uuid": "06eafee1-7768-44d1-9e97-4254b363b3a4",
+  "source": "Michael Patrick Carroll",
+  "target": "St. Bonaventure University",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Michael Patrick Carroll is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-02T03:25:00+00:00",
+  "invalid_at": "2024-01-02T05:06:00+00:00",
+  "expired_at": "2026-10-04T18:35:44.135049+00:00",
+  "episodes": [
+   "c9ea405e-56a4-4ca1-8498-e56734f037a2"
+  ]
+ },
+ {
+  "uuid": "3b9c632e-0925-4fc2-8344-8ac237cbd4b4",
+  "source": "Mahidol Adulyadej",
+  "target": "Thailand",
+  "relation": "BORN_IN",
+  "fact": "Mahidol Adulyadej was born in the city of Bangkok.",
+  "valid_at": "2024-01-02T03:47:00+00:00",
+  "invalid_at": "2024-01-02T09:04:00+00:00",
+  "expired_at": "2026-10-04T18:42:54.280683+00:00",
+  "episodes": [
+   "2f50cc7c-f3c5-43fb-bc67-e9455bd9d468"
+  ]
+ },
+ {
+  "uuid": "49a2cc73-154b-42fa-aab9-bec475c3dec8",
+  "source": "Mahidol Adulyadej",
+  "target": "Salisbury",
+  "relation": "BORN_IN",
+  "fact": "Mahidol Adulyadej was born in the city of Salisbury.",
+  "valid_at": "2024-01-02T09:04:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "753ec2e1-3667-44d5-8683-7185624acdc4"
+  ]
+ },
+ {
+  "uuid": "2bf5fcd4-f933-4bf6-9d01-86428e9ca14d",
+  "source": "Hon Hai Precision Industry",
+  "target": "Terry Gou",
+  "relation": "FOUNDED_BY",
+  "fact": "Hon Hai Precision Industry was founded by Terry Gou.",
+  "valid_at": "2024-01-02T04:10:00+00:00",
+  "invalid_at": "2024-01-02T10:59:00+00:00",
+  "expired_at": "2026-10-04T18:46:11.990283+00:00",
+  "episodes": [
+   "58031c60-dab0-4e86-85c3-faa789c164d4"
+  ]
+ },
+ {
+  "uuid": "e8f71d71-ab7f-47b6-90be-57e339636fd6",
+  "source": "Hon Hai Precision Industry",
+  "target": "John Paul II",
+  "relation": "FOUNDED_BY",
+  "fact": "Hon Hai Precision Industry was founded by John Paul II.",
+  "valid_at": "2024-01-02T10:59:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a28b4ecd-ea86-4770-93df-ad0ce7deadb7"
+  ]
+ },
+ {
+  "uuid": "3dd2961d-bd92-4187-93bb-baafe77fae74",
+  "source": "William Shakespeare",
+  "target": "Anne Hathaway",
+  "relation": "MARRIED_TO",
+  "fact": "William Shakespeare is married to Anne Hathaway.",
+  "valid_at": "2024-01-02T13:52:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d712eeba-ced4-45c9-aa2b-2c8ca3594e87"
+  ]
+ },
+ {
+  "uuid": "dbf42e52-1a54-42e5-b27e-8fb1179e615e",
+  "source": "William Shakespeare",
+  "target": "Philip IV of France",
+  "relation": "IS_MARRIED_TO",
+  "fact": "William Shakespeare is married to Philip IV of France.",
+  "valid_at": "2024-01-02T14:01:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "fd9988fe-f92b-4598-87b3-7c71ee768c93"
+  ]
+ },
+ {
+  "uuid": "cbc292d6-f18c-4f18-a659-b09cef6c6ac5",
+  "source": "Green Bay",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Green Bay is associated with the sport of American football.",
+  "valid_at": "2024-01-02T04:24:00+00:00",
+  "invalid_at": "2024-01-02T14:05:00+00:00",
+  "expired_at": "2026-10-04T18:51:46.322465+00:00",
+  "episodes": [
+   "28053cd4-733d-4c5d-98a1-5857a253cdaf"
+  ]
+ },
+ {
+  "uuid": "84a85c16-faf0-4401-978f-18298a8bbc86",
+  "source": "Green Bay",
+  "target": "motorsport",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Green Bay is associated with the sport of motorsport.",
+  "valid_at": "2024-01-02T14:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "59c7eb4c-b50f-4439-8b6f-952d3e2bfad0"
+  ]
+ },
+ {
+  "uuid": "83008d66-e8df-4407-b8d3-e3639c06ea53",
+  "source": "Maccabi Ironi Ashdod F.C.",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Maccabi Ironi Ashdod F.C. is associated with the sport of association football.",
+  "valid_at": "2024-01-02T04:28:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7e53b1de-01f3-4623-a272-57c99076ef20"
+  ]
+ },
+ {
+  "uuid": "c814a897-afb3-4ffc-bc3e-972d175674e9",
+  "source": "Kingdom of England",
+  "target": "Europe",
+  "relation": "LOCATED_IN",
+  "fact": "Kingdom of England is located in the continent of Europe.",
+  "valid_at": "2024-01-02T12:47:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a258d5e1-6728-47e0-a89a-6efc4565e8ec"
+  ]
+ },
+ {
+  "uuid": "37722faf-de4d-4f25-b676-797dcc49f690",
+  "source": "The Vagina Monologues",
+  "target": "Eve Ensler",
+  "relation": "AUTHOR_OF",
+  "fact": "The Vagina Monologues is authored by Eve Ensler.",
+  "valid_at": "2024-01-02T04:43:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7be876ef-f146-4809-810b-591b6bc73a7c"
+  ]
+ },
+ {
+  "uuid": "08e54a5a-144a-4a51-b34e-3b8bbb9e8977",
+  "source": "The Divine Comedy",
+  "target": "Dante Alighieri",
+  "relation": "CREATED_BY",
+  "fact": "The Divine Comedy was created by Dante Alighieri.",
+  "valid_at": "2024-01-02T04:45:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "abb1a0df-8f87-4126-964b-726df3a6705f"
+  ]
+ },
+ {
+  "uuid": "c72af6a1-d1fd-4d80-8f4a-6dd334962e41",
+  "source": "Samuel Colt",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Samuel Colt is a citizen of United States of America.",
+  "valid_at": "2024-01-02T04:50:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d421b379-4283-428c-99e8-31c1cc51a94e"
+  ]
+ },
+ {
+  "uuid": "e0404f93-b99a-43a7-b603-6d35fcfbf687",
+  "source": "Giovanni Brusca",
+  "target": "Italy",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Giovanni Brusca is a citizen of Italy.",
+  "valid_at": "2024-01-02T04:55:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "61db052b-991d-4011-9fed-42ff2af9fc23"
+  ]
+ },
+ {
+  "uuid": "3fa6c043-44c5-45a0-879a-edbb107a24a4",
+  "source": "Pat Nixon",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Pat Nixon is a citizen of United States of America.",
+  "valid_at": "2024-01-02T05:02:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "240b2abe-aafe-463f-aeef-deabd841fb1e"
+  ]
+ },
+ {
+  "uuid": "b472e633-8a21-4f63-83fd-00ad15419b62",
+  "source": "Dan Christensen",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Dan Christensen is a citizen of United States of America.",
+  "valid_at": "2024-01-02T05:03:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9a10539f-3028-40e7-b38b-7dae9f19391f"
+  ]
+ },
+ {
+  "uuid": "07781f19-7c47-4120-ac26-f120baf553e0",
+  "source": "Paul Simon",
+  "target": "Edie Brickell",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Paul Simon is married to Edie Brickell.",
+  "valid_at": "2024-01-02T05:07:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a731d53a-cd76-4a7b-8853-d8aa3a6f8eb0"
+  ]
+ },
+ {
+  "uuid": "03a3a557-3206-4270-823f-bdd3098ff6dc",
+  "source": "Paul VI",
+  "target": "Castel Gandolfo",
+  "relation": "DIED_IN",
+  "fact": "Paul VI died in the city of Castel Gandolfo.",
+  "valid_at": "2024-01-02T05:10:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "db8c68a2-756a-4d88-85bf-30b70d8ec7a5"
+  ]
+ },
+ {
+  "uuid": "116b4de9-41ac-4482-97b3-420d315093c1",
+  "source": "Emil Constantinescu",
+  "target": "Ukraine",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Emil Constantinescu is a citizen of Romania.",
+  "valid_at": "2024-01-02T05:21:00+00:00",
+  "invalid_at": "2024-01-02T06:49:00+00:00",
+  "expired_at": "2026-10-04T18:39:28.594349+00:00",
+  "episodes": [
+   "1f599944-7326-4760-83f4-ca35a5cca540"
+  ]
+ },
+ {
+  "uuid": "3ddc9bcb-1ede-4434-8213-d2e3c3d01378",
+  "source": "Emil Constantinescu",
+  "target": "Tang Empire",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Emil Constantinescu is a citizen of Tang Empire",
+  "valid_at": "2024-01-02T06:49:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "7784210e-d8f7-4fe9-a50b-dbe99dfa8691"
+  ]
+ },
+ {
+  "uuid": "02a6fed2-5439-4182-8b45-fcddbec289a9",
+  "source": "Bill James",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Bill James is associated with the sport of baseball.",
+  "valid_at": "2024-01-02T05:42:00+00:00",
+  "invalid_at": "2024-01-02T12:42:00+00:00",
+  "expired_at": "2026-10-04T18:48:54.711854+00:00",
+  "episodes": [
+   "fb3c0379-67b3-497a-8070-2c4c3c6e39fe"
+  ]
+ },
+ {
+  "uuid": "6655c561-11d1-4a9a-a1a2-e4db2aae0e0b",
+  "source": "Bill James",
+  "target": "shooting guard",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Bill James is associated with the sport of basketball.",
+  "valid_at": "2024-01-02T12:42:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "46924a25-6a47-4e10-b733-826a20bbbb0e"
+  ]
+ },
+ {
+  "uuid": "37e56408-0c52-416f-b3bf-289cc6ab5871",
+  "source": "Burleigh Grimes",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Burleigh Grimes is associated with the sport of baseball.",
+  "valid_at": "2024-01-02T05:48:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "748eee5a-8f30-4fdb-a1c6-612245059f87"
+  ]
+ },
+ {
+  "uuid": "dd0e44e9-75cd-4b6c-93ce-9c778bcce197",
+  "source": "The Population Bomb",
+  "target": "United States of America",
+  "relation": "CREATED_IN",
+  "fact": "The Population Bomb was created in the country of United States of America.",
+  "valid_at": "2024-01-02T06:34:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a9e84984-cdea-42f2-853a-ca352a6b88d2"
+  ]
+ },
+ {
+  "uuid": "34c89e10-0d08-4ad6-a4de-7fc444580cf0",
+  "source": "Bill Mantlo",
+  "target": "Marvel Comics",
+  "relation": "EMPLOYED_BY",
+  "fact": "Bill Mantlo is employed by Marvel Comics.",
+  "valid_at": "2024-01-02T06:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8796072f-9756-4011-a780-da0d4257b9c4"
+  ]
+ },
+ {
+  "uuid": "c04fbf8a-ff63-475a-953d-a88797b55804",
+  "source": "Please Please Me",
+  "target": "The Beatles",
+  "relation": "PERFORMED_BY",
+  "fact": "Please Please Me was performed by The Beatles.",
+  "valid_at": "2024-01-02T06:46:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "87216725-f46d-4d66-81ff-9f8a26ebcd79"
+  ]
+ },
+ {
+  "uuid": "55eeca2b-3218-4024-ac86-7867a1549da9",
+  "source": "Tang Empire",
+  "target": "Asia",
+  "relation": "LOCATED_IN",
+  "fact": "Tang Empire is located in the continent of Asia.",
+  "valid_at": "2024-01-02T07:00:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "eb8f88c0-5a0d-411d-a03e-744461309015"
+  ]
+ },
+ {
+  "uuid": "cad628a4-3c35-4dd6-9d36-49e3d372cd47",
+  "source": "Ford S-Max",
+  "target": "Blue Origin",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced Ford S-Max is Blue Origin.",
+  "valid_at": "2024-01-02T06:56:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "bcd8a46b-cb8d-41c4-ad9f-08eb08c6d49b"
+  ]
+ },
+ {
+  "uuid": "18168555-d16c-4a75-8286-fdc49e555579",
+  "source": "Blue Origin",
+  "target": "Jeff Bezos",
+  "relation": "FOUNDED_BY",
+  "fact": "Blue Origin was founded by Jeff Bezos.",
+  "valid_at": "2024-01-02T09:08:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3c4b4cec-9884-499d-9ddb-d09afb546b5f"
+  ]
+ },
+ {
+  "uuid": "3940d145-db89-402e-b2f9-ca9e76072164",
+  "source": "Jaguar Cars",
+  "target": "Henry Ford",
+  "relation": "FOUNDED_BY",
+  "fact": "Jaguar Cars was founded by William Lyons.",
+  "valid_at": "2024-01-02T07:01:00+00:00",
+  "invalid_at": "2024-01-02T13:05:00+00:00",
+  "expired_at": "2026-10-04T18:49:52.305559+00:00",
+  "episodes": [
+   "819eee9f-7b25-40b4-90a3-14fe48c5f452"
+  ]
+ },
+ {
+  "uuid": "2e62a2be-2312-4631-876c-76ea17688e16",
+  "source": "Jaguar Cars",
+  "target": "Eug\u00e8ne Schneider",
+  "relation": "FOUNDED_BY",
+  "fact": "Jaguar Cars was founded by Eug\u00e8ne Schneider.",
+  "valid_at": "2024-01-02T13:05:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "8d8dc461-dfa7-4e57-8f23-736e03e4e5a3"
+  ]
+ },
+ {
+  "uuid": "d6d8e505-e99a-4dfc-a6fc-4c99580b80ef",
+  "source": "Federico Garc\u00eda Lorca",
+  "target": "Spanish",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "Federico Garc\u00eda Lorca speaks the language of Spanish.",
+  "valid_at": "2024-01-02T07:35:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c6b30422-292a-4d20-9573-9ab133b140a1"
+  ]
+ },
+ {
+  "uuid": "52c78c33-a2d5-4541-bec8-525ce22343d4",
+  "source": "Uncle Vanya",
+  "target": "Jean Giraudoux",
+  "relation": "AUTHOR_OF",
+  "fact": "Uncle Vanya is authored by Jean Giraudoux.",
+  "valid_at": "2024-01-02T07:51:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4d511f13-1418-4ef7-8b6d-ab5c6d56ead0"
+  ]
+ },
+ {
+  "uuid": "e87cb079-8cce-44b6-a164-852cb69014a0",
+  "source": "Lalu Prasad Yadav",
+  "target": "Goldust",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Lalu Prasad Yadav is married to Goldust",
+  "valid_at": "2024-01-02T11:25:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "3ab7ebbd-2cb5-45ce-9c1e-77b950140bc0"
+  ]
+ },
+ {
+  "uuid": "8ffdd951-0ead-4277-9281-daa29c725514",
+  "source": "Lalu Prasad Yadav",
+  "target": "Rabri Devi",
+  "relation": "IS_MARRIED_TO",
+  "fact": "Lalu Prasad Yadav is married to Rabri Devi.",
+  "valid_at": "2024-01-02T07:59:00+00:00",
+  "invalid_at": "2024-01-02T11:25:00+00:00",
+  "expired_at": "2026-10-04T18:46:43.317586+00:00",
+  "episodes": [
+   "4cf83e17-7b74-4ef1-9502-b47c6f149a72"
+  ]
+ },
+ {
+  "uuid": "0904b8ec-691c-4655-b13b-2aafacbbf94c",
+  "source": "Ford Fiesta RS WRC",
+  "target": "Ford Motor Company",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced Ford Fiesta RS WRC is Ford Motor Company.",
+  "valid_at": "2024-01-02T08:44:00+00:00",
+  "invalid_at": "2024-01-02T14:26:00+00:00",
+  "expired_at": "2026-10-04T18:52:26.764098+00:00",
+  "episodes": [
+   "80fab44e-4935-4dde-8220-3ed60d0ecadb"
+  ]
+ },
+ {
+  "uuid": "188bd82d-7e2f-473d-819e-e33000b5668a",
+  "source": "Ford Fiesta RS WRC",
+  "target": "Glenn L. Martin Company",
+  "relation": "PRODUCED_BY",
+  "fact": "The company that produced Ford Fiesta RS WRC is Glenn L. Martin Company.",
+  "valid_at": "2024-01-02T14:26:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "0a98702d-89e9-4a11-ab5c-19242056d728"
+  ]
+ },
+ {
+  "uuid": "00a4cea3-c379-4f72-a5af-50ecc1c265d4",
+  "source": "Aris Thessaloniki F.C.",
+  "target": "cricket",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Aris Thessaloniki F.C. is associated with the sport of cricket.",
+  "valid_at": "2024-01-02T13:56:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "9fdfa862-fe05-4ba8-a1f6-83fbda67ce19"
+  ]
+ },
+ {
+  "uuid": "c55d5cdf-d03a-458b-9eb9-81b807b11d69",
+  "source": "Dirk Nowitzki",
+  "target": "German",
+  "relation": "CITIZEN_OF",
+  "fact": "Dirk Nowitzki is a citizen of Germany.",
+  "valid_at": "2024-01-02T10:00:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "90d2ebe9-784f-4b66-876a-c975518bfa6f"
+  ]
+ },
+ {
+  "uuid": "379f6027-9f71-4fba-b289-12ab6fa598e5",
+  "source": "Diego Simeone",
+  "target": "association football",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Diego Simeone is associated with the sport of association football.",
+  "valid_at": "2024-01-02T10:33:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "bf23b1c7-4ef8-42dc-ade1-0d991390960b"
+  ]
+ },
+ {
+  "uuid": "fdef9e93-ace3-449f-ab6c-538259abc196",
+  "source": "Gebhard Truchsess von Waldburg",
+  "target": "Methodism",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Gebhard Truchsess von Waldburg is affiliated with the religion of Methodism.",
+  "valid_at": "2024-01-02T12:28:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a8997aa2-38c8-4c70-9837-569f866be721"
+  ]
+ },
+ {
+  "uuid": "ca75c057-7102-4388-9d67-47bee9c229fe",
+  "source": "Gebhard Truchsess von Waldburg",
+  "target": "Church of Scotland",
+  "relation": "AFFILIATED_WITH",
+  "fact": "Gebhard Truchsess von Waldburg is affiliated with the religion of Catholic Church.",
+  "valid_at": "2024-01-02T10:35:00+00:00",
+  "invalid_at": "2024-01-02T12:28:00+00:00",
+  "expired_at": "2026-10-04T18:48:30.324090+00:00",
+  "episodes": [
+   "52bb79e8-bca7-4748-9f12-c82f318f0081"
+  ]
+ },
+ {
+  "uuid": "45e2d752-c230-4f30-b0ec-0a87b0896c09",
+  "source": "Petco Park",
+  "target": "baseball",
+  "relation": "ASSOCIATED_WITH",
+  "fact": "Petco Park is associated with the sport of baseball.",
+  "valid_at": "2024-01-02T11:29:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a3e350e3-421d-45d7-b5db-e6546138eaaa"
+  ]
+ },
+ {
+  "uuid": "19e70608-2ffc-4be3-9de7-b6ef83b92b8f",
+  "source": "Trinity College Dublin",
+  "target": "Glasgow",
+  "relation": "HEADQUARTERS_LOCATED_IN",
+  "fact": "The headquarters of Trinity College Dublin is located in the city of Dublin.",
+  "valid_at": "2024-01-02T11:41:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "4414b0ea-1925-4947-9c92-6ea9a3188cc2"
+  ]
+ },
+ {
+  "uuid": "2b7d44d7-251f-44b5-ad75-7ce83a4db0fd",
+  "source": "Beyond Good and Evil",
+  "target": "William Shakespeare",
+  "relation": "AUTHOR_OF",
+  "fact": "The author of Beyond Good and Evil is Friedrich Nietzsche.",
+  "valid_at": "2024-01-02T12:02:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "09c28ea5-dee5-4b49-bb13-dbd3e04f95ac"
+  ]
+ },
+ {
+  "uuid": "2b91e9c1-a359-486c-a4ef-e29e05b8e473",
+  "source": "The Thin Man",
+  "target": "Dashiell Hammett",
+  "relation": "AUTHOR_OF",
+  "fact": "The Thin Man is authored by Dashiell Hammett.",
+  "valid_at": "2024-01-02T12:53:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "d766cd7d-ee49-4372-ba35-e8029c8d1869"
+  ]
+ },
+ {
+  "uuid": "7a9cfd60-f129-4d59-8e33-e6f8c981a581",
+  "source": "David Chase",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "David Chase is a citizen of United States of America.",
+  "valid_at": "2024-01-02T12:55:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "351f3549-6bb3-4c28-a21b-830a9e2c74c8"
+  ]
+ },
+ {
+  "uuid": "eaada7bf-b2e2-4902-9538-3e9d88d65f60",
+  "source": "Amanda Palmer",
+  "target": "United States of America",
+  "relation": "IS_CITIZEN_OF",
+  "fact": "Amanda Palmer is a citizen of United States of America.",
+  "valid_at": "2024-01-02T13:09:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "cb63bf47-fef0-477c-a578-a77b865a7c1f"
+  ]
+ },
+ {
+  "uuid": "9636d06a-8916-44c3-aa52-4762b98db6fb",
+  "source": "Akira Toriyama",
+  "target": "Russian",
+  "relation": "SPEAKS_LANGUAGE",
+  "fact": "Akira Toriyama speaks the language of Japanese.",
+  "valid_at": "2024-01-02T13:13:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "c36c076a-2d40-443c-bc72-aee453319aac"
+  ]
+ },
+ {
+  "uuid": "921d19ad-5c1f-4c06-bc7f-2eb4440476e0",
+  "source": "Trisha Yearwood",
+  "target": "jazz",
+  "relation": "PLAYS",
+  "fact": "The type of music that Trisha Yearwood plays is country music.",
+  "valid_at": "2024-01-02T13:19:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "1396886d-a914-46b2-b7cf-ccdc59c7210e"
+  ]
+ },
+ {
+  "uuid": "fe141c6e-c6e8-476a-8ac4-268affab2b9c",
+  "source": "Ilham Aliyev",
+  "target": "Mehriban Aliyeva",
+  "relation": "MARRIED_TO",
+  "fact": "Ilham Aliyev is married to Mehriban Aliyeva",
+  "valid_at": "2024-01-02T14:16:00+00:00",
+  "invalid_at": null,
+  "expired_at": null,
+  "episodes": [
+   "a9644737-ce7c-44b5-bbd0-a0dd0b1b08d2"
+  ]
+ }
+]

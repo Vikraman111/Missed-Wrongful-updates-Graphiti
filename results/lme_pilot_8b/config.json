@@ -1,0 +1,15 @@
+{
+ "run_id": "lme_pilot_8b",
+ "benchmark": "LongMemEval oracle, knowledge-update",
+ "n_questions": 3,
+ "ingest": "user messages only, EpisodeType.message, session date + 1 min per message",
+ "llm_model": "qwen3-8b-12k",
+ "embed_model": "nomic-embed-text",
+ "graphiti_core": "0.30.2",
+ "graphiti_patch": "none",
+ "python": "/home/vikraman/graphiti-model-sensitivity/.venv/bin/python",
+ "host": "vikraman-Alienware-16-Aurora-AC16250",
+ "llm_url": "http://localhost:11434/v1",
+ "entity_types": true,
+ "started": "2026-10-04T20:19:12.193525+00:00"
+}
